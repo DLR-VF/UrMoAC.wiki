@@ -5,7 +5,7 @@ A tool for computing accessibility measures, supporting aggregation, variable li
 * Installation
 * [Usage](Usage) (incomplete)
 * Contributing
-* Credits
+* [Credits](Credits)
 * License
 * Disclaimer
 * [Publications / Literature](Bibliography)
