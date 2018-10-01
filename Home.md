@@ -8,3 +8,5 @@ A tool for computing accessibility measures, supporting aggregation, variable li
 * Credits
 * License
 * Disclaimer
+* Publications / Literature
+
