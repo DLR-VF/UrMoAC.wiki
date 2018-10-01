@@ -1,2 +1,17 @@
 "Urban Mobility Accessibility Computer" or "UrMoAC" is a tool for computing accessibility measures.
 
+While a large variety of accessibility measures exists, the tool computes only so-called "contour measures". Basically, contour measures describe how many activity places can be accessed starting at a given location within a given amount of time. Even though the tools includes different limits and options, the computed measures still belong to the class of contour measures.
+
+Some features:
+* input is read from databases
+* variable sources / destinations
+* variable aggregation options
+* flexible limits for search: max. time, max. distance, max. number, max. seen value, nearest only
+* GTFS-based public transport accessibility computation
+* support for data preparation and visualisation
+
+The tool has been developed at the Institute of Transport Research of the German Aerospace Center.
+
+Its methods are comprehensively described in [1]. We hope to include further documentation at these pages.
+
+
