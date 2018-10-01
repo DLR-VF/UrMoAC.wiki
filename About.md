@@ -12,6 +12,6 @@ Some features:
 
 The tool has been developed at the Institute of Transport Research of the German Aerospace Center.
 
-Its methods are comprehensively described in [Bibliography#1]([1]). We hope to include further documentation at these pages.
+Its methods are comprehensively described in [1](Bibliography#1). We hope to include further documentation at these pages.
 
 
