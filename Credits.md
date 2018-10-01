@@ -2,6 +2,7 @@ The tool was written within the scope of the project "Urbane Mobilität", financ
 
 Authors:
 * [Daniel Krajzewicz](http://github.com/dkrajzew) (design, implementation)
+
 Co-authors:
 * Benjamin Heldt (requirements, evaluation)
 * Simon Nieland (testing, execution, evaluation)
