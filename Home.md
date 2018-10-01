@@ -6,7 +6,7 @@ A tool for computing accessibility measures, supporting aggregation, variable li
 * [Usage](Usage) (incomplete)
 * Contributing
 * [Credits](Credits)
-* License
+* [License](https://github.com/DLR-VF/UrMoAC/blob/master/LICENSE)
 * Disclaimer
 * [Publications / Literature](Bibliography)
 
