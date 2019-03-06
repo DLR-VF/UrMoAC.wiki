@@ -1,9 +1,9 @@
 # Input Options
 | Option  | Default | Explanation |
 | ---- | ---- | ---- |
-| --from &lt;OBJECT_SOURCE&gt;<br>-f &lt;OBJECT_SOURCE&gt; | N/A (mandatory) | Defines the source of origins |
-| --to &lt;OBJECT_SOURCE&gt;<br>-t &lt;OBJECT_SOURCE&gt; | N/A (mandatory) | Defines the source of destinations |
-| --from-agg &lt;OBJECT_SOURCE&gt; | N/A (optional) | Defines the source of origin aggregation areas |
-| --to-agg &lt;OBJECT_SOURCE&gt; | N/A (optional) | Defines the source of destination aggregation areas |
+| --from _&lt;OBJECT_SOURCE&gt;_<br>-f _&lt;OBJECT_SOURCE&gt;_ | N/A (mandatory) | Defines the source of origins |
+| --to _&lt;OBJECT_SOURCE&gt;_<br>-t _&lt;OBJECT_SOURCE&gt;_ | N/A (mandatory) | Defines the source of destinations |
+| --from-agg _&lt;OBJECT_SOURCE&gt;_ | N/A (optional) | Defines the source of origin aggregation areas |
+| --to-agg _&lt;OBJECT_SOURCE&gt;_ | N/A (optional) | Defines the source of destination aggregation areas |
 
 
