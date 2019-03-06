@@ -1,3 +1,7 @@
+Below, you may find the command line options the tool uses, sorted by their scope.
+
+Please note that some options may be defined using an abbreviation; non-abbreviated option names start with '--`'; abbreviated option names are only one character long and start with '-'.
+
 # Input Options
 | Option  | Default | Explanation |
 | ---- | ---- | ---- |
