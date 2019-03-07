@@ -13,7 +13,7 @@ Please note that some options may be defined using an abbreviation; non-abbrevia
 | --to-agg _&lt;OBJECT_SOURCE&gt;_ | N/A (optional) | Defines the data source of destination aggregation areas. |
 | --pt _&lt;GTFS_TABLES_PREFIX&gt;_<br>-p _&lt;GTFS_TABLES_PREFIX&gt;_ | N/A (optional) | Defines the GTFS-based public transport representation. |
 | --traveltimes _&lt;TT_SOURCE&gt;_ | N/A (optional) | Defines the data source of traveltimes. |
-| --epsg _&lt;EPSG_NUMBER&gt;_ | N/A (!!!) | The EPSG projection to use. |
+| --epsg _&lt;EPSG_NUMBER&gt;_ | N/A (mandatory) | The EPSG projection to use. |
 
 ## Input Adaptation
 | Option  | Default | Explanation |
@@ -34,8 +34,8 @@ Please note that some options may be defined using an abbreviation; non-abbrevia
 # Routing Options
 | Option  | Default | Explanation |
 | ---- | ---- | ---- |
-| --time _&lt;TIMES&gt;_ | N/A (!!!) | The time the trips start at in seconds. |
-| --date _&lt;DATE&gt;_ | N/A (!!!) | The date for which the accessibilities shall be computed. |
+| --time _&lt;TIMES&gt;_ | N/A (mandatory) | The time the trips start at in seconds. |
+| --date _&lt;DATE&gt;_ | N/A (optional) | The date for which the accessibilities shall be computed. |
 | --mode _['passenger', 'foot', 'bicycle']_ | N/A (mandatory) | The mode to use. |
 | --max-number _&lt;INTEGER&gt;_ | N/A (optional) | The maximum number of destinations to visit. |
 | --max-distance _&lt;DOUBLE&gt;_ | N/A (optional) | The maximum distance to check. |
@@ -58,8 +58,8 @@ Please note that some options may be defined using an abbreviation; non-abbrevia
 # Reporting Options
 | Option  | Default | Explanation |
 | ---- | ---- | ---- |
-| --verbose<br>-v | N/A (optional) | !!! |
-| --help<br>-? | N/A (optional) | !!! |
+| --verbose<br>-v | N/A (optional) | Prints what is being done. |
+| --help<br>-? | N/A (optional) | Prints the help screen. |
 
 
 
