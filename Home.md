@@ -6,7 +6,7 @@ Krajzewicz, Daniel und Heinrichs, Dirk und Cyganski, Rita (2017) [_Intermodal Co
 * [About](About)
 * Installation
 * [Usage](Usage) (incomplete)
-  * [Options](Options) (incomplete)
+  * [Options](Options)
 * [Use Cases](Use Cases) (incomplete)
 * [Contributing](Contributing)
 * [Credits](Credits)
