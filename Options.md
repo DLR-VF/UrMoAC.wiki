@@ -55,6 +55,18 @@ Please note that some options may be defined using an abbreviation; non-abbrevia
 | --requirespt | N/A (optional) | When set, only information that contains a PT part are stored. |
 | --threads _&lt;INTEGER&gt;_ | N/A (optional) | The number of threads to use. |
 
+# Output Options
+| Option  | Default | Explanation |
+| ---- | ---- | ---- |
+| --nm-output _&lt;OUTPUT&gt;_<br>-o _&lt;OUTPUT&gt;_ | N/A (optional) | Defines the n:m output. |
+| --ext-nm-output _&lt;OUTPUT&gt;_ | N/A (optional) | Defines the extended n:m output. |
+| --stat-nm-output _&lt;OUTPUT&gt;_ | N/A (optional) | Defines the n:m statistics output. |
+| --interchanges-output _&lt;OUTPUT&gt;_<br>-i _&lt;OUTPUT&gt;_ | N/A (optional) | Defines the interchanges output. |
+| --edges-output _&lt;OUTPUT&gt;_<br>-e _&lt;OUTPUT&gt;_ | N/A (optional) | Defines the edges output. |
+| --pt-output _&lt;OUTPUT&gt;_ | N/A (optional) | Defines the public transport output. |
+| --direct-output _&lt;OUTPUT&gt;_<br>-d _&lt;OUTPUT&gt;_ | N/A (optional) | Defines the direct output. |
+| --dropprevious | N/A (optional) | When set, previous output with the same name is replaced. |
+
 # Reporting Options
 | Option  | Default | Explanation |
 | ---- | ---- | ---- |
