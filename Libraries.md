@@ -3,23 +3,3 @@ UrMoAC uses some external libraries, namely:
 | ---- | ---- | ---- |
 | [commons-cli](https://commons.apache.org/proper/commons-cli/) | parses command line options | Apache V2.0 |
 | [commons-pool](https://commons.apache.org/proper/commons-pool/) | ? recheck ? | Apache V2.0 |
-| [gt-api](http://docs.geotools.org/latest/userguide/library/api/index.html) | GeoTools: API to GeoTools | LGPL |
-| [gt-data](http://docs.geotools.org/latest/userguide/library/data/index.html) | GeoTools: Access to data | LGPL |
-| [gt-main](http://docs.geotools.org/latest/userguide/library/main/index.html) | GeoTools: Main API implementations | LGPL |
-| [gt-metadata](http://docs.geotools.org/latest/userguide/library/metadata/index.html) | GeoTools: information and service descriptions | LGPL |
-| [gt-opengis](http://docs.geotools.org/latest/userguide/library/opengis/index.html) | GeoTools: interfaces to geospatial concepts | LGPL |
-| [gt-referencing](http://docs.geotools.org/latest/userguide/library/referencing/index.html) | GeoTools: references of geocoded information, includeing CoordinateReferenceSystem  implementation | LGPL |
-| [gt-shapefile](http://docs.geotools.org/stable/userguide/library/data/shape.html) | GeoTools: shapefile I/O | LGPL |
-| [jai_core](https://www.oracle.com/technetwork/java/javasebusiness/downloads/java-archive-downloads-java-client-419417.html) | Java Advanced Imaging | Oracle Binary Code License Agreement for Java SE |
-| [jdom](http://www.jdom.org/) | XML processing | Apache-style |
-| [jgridshift](http://jgridshift.sourceforge.net/index.html) | Transformations | LGPL |
-| [jsi](http://jsi.sourceforge.net/) | Java Spatial INdex (RTree) | LGPL |
-| [jsr-275] | Measures | ? |
-| [jts](https://projects.eclipse.org/projects/locationtech.jts) | Topology Suite | Eclipse Distribution Licence |
-| [log4j](https://logging.apache.org/log4j/) | Logging framework | Apache V2.0 |
-| [postgis](http://postgis.net//) | PostGIS JDBC driver | LGPL |
-| [postgresql](https://jdbc.postgresql.org/) | PostgreSQL JDBC driver | ? |
-| [slf4j](https://www.slf4j.org/) | ? Logging Facade ? | MIT |
-| [trove4j](https://bitbucket.org/trove4j/trove) | Fast collections | LGPL |
-| [vecmath] ? | Vector computation? | ? |
-
