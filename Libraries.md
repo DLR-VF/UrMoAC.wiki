@@ -1,5 +1,6 @@
 UrMoAC uses some external libraries, namely:
 | Library | Purpose | Licence |
+| ---- | ---- | ---- |
 | [commons-cli](https://commons.apache.org/proper/commons-cli/) | parses command line options | Apache V2.0 |
 | [commons-pool](https://commons.apache.org/proper/commons-pool/) | ? recheck ? | Apache V2.0 |
 | [gt-api](http://docs.geotools.org/latest/userguide/library/api/index.html) | GeoTools: API to GeoTools | LGPL |
