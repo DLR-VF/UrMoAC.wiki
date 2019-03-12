@@ -1,8 +1,12 @@
 ## Installation:
-These installation instructions are suitable for windows and are tested under windows 7 and java sdk1.8.0_201. Ensure that a java development kit (preferably version 1.8.) is installed and that your the folder containing the java.exe file is in your path environment variable.
 
+
+These installation instructions are suitable for windows and are tested under windows 7 and java sdk1.8.0_201. Ensure that a java development kit (preferably version 1.8.) is installed and that the folder containing the java.exe file is in your path environment variable.
+
+## Maven
 ### Step 1:
-Download the source code using "git clone https://github.com/DLR-VF/UrMoAC.git" on the command line in a folder of your choice.
+Be sure that you have installed git and
+download the source code using "git clone https://github.com/DLR-VF/UrMoAC.git" on the command line in a folder of your choice.
 
 ### Step 2:
 An executable jar file can be built with maven. Please install maven (https://maven.apache.org/install.html) on your computer and be sure that you include JAVA_HOME and M2_HOME in your environment variables.
@@ -13,3 +17,16 @@ Open the command line. Go to the directory you just cloned. Type:
 "mvn package"
 
 et voila. All dependencies will be downloaded and there will be a new folder called target which includes the executable UrMoAccessibilityComputer-[VERSION]-SNAPSHOT-executable.jar.
+
+
+## Eclipse import
+
+Install m2e plugin for eclipse.
+Be sure that you have installed git and
+download the source code using "git clone https://github.com/DLR-VF/UrMoAC.git" on the command line in a folder of your choice.
+
+Open Eclipse and use File->import. Click on Maven-> existing Maven Projects -> next
+
+The root directory on the next page should be your cloned folder. Select the pom.xml under projects and click on finish.
+
+Now you should have an eclipse Maven project where you can run and debug the java code.
