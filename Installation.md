@@ -1,6 +1,3 @@
-## Installation:
-
-
 These installation instructions are suitable for windows and are tested under windows 7 and java sdk1.8.0_201. Ensure that a java development kit (preferably version 1.8.) is installed and that the folder containing the java.exe file is in your path environment variable.
 
 ## Maven
