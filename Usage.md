@@ -6,4 +6,5 @@ The tool requires at least the following information:
 * a list of (at least one) destination
 * a road network
 * the mode of transport to use
-
+* the routing time
+* the projection
