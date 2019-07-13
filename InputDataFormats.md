@@ -9,4 +9,26 @@ A source or destination is represented using the following attributes:
 | Geometry/Position | PostGIS-Geometry | Defines the object's position in space | X | the_geom |
 | Value | double | Weights the object | | N/A (optional) |
 
+Please not that currently, UrMoAC uses the centroid of a given geometry as the repectively starting / ending position. This means, you the geometry of a source or destination may be any kind of geometry as long as it can be converted into a point using the PostGIS-function "ST_Centroid".
+
+# Aggregation Areas
+UrMoAC can aggregate the results by variable areas that are read from the database. The aggregation can be applied for the sources, the destinations, or both.
+
+An aggregation area is represented using the following attributes:
+
+| Attribute | Type | Purpose | Mandatory | default column name |
+| ---- | ---- | ---- | ---- | ---- | 
+| ID | int/long | Names the area | X | rid |
+| Geometry | PostGIS-Polygon | Defines the area's shape | X | the_geom |
+
+# Road Network
+!!!.
+
+An aggregation area is represented using the following attributes:
+
+| Attribute | Type | Purpose | Mandatory | default column name |
+| ---- | ---- | ---- | ---- | ---- | 
+| ID | int/long | Names the area | X | rid |
+| Geometry | PostGIS-Polygon | Defines the area's shape | X | the_geom |
+
 
