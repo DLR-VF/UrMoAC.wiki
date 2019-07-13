@@ -9,6 +9,7 @@ Krajzewicz, Daniel und Heinrichs, Dirk und Cyganski, Rita (2017) [_Intermodal Co
 * [Installation](Installation)
 * [Usage](Usage) (incomplete)
   * [Options](Options)
+  * [Input Data Formats](InputDataFormats)
 * [Use Cases](Use Cases) (incomplete)
 * [Support](Support)
 * [Contributing](Contributing)
