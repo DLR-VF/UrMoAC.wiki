@@ -2,6 +2,7 @@
 * [Installation](Installation)
 * [Usage](Usage) (incomplete)
   * [Options](Options)
+  * [Input Data Formats](InputDataFormats)
 * [Use Cases](Use Cases) (incomplete)
 * [Support](Support)
 * [Contributing](Contributing)
