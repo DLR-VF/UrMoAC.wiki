@@ -5,7 +5,8 @@ A source or destination is represented using the following attributes:
 
 | Attribute | Type | Purpose | Mandatory | default column name |
 | ---- | ---- | ---- | ---- | ---- | 
-| ID | int/long | Names the object | X | gid |
-| Geometry/Position | PostGIS-Geometry | Defines the object's position in space | X | geom |
+| ID | int/long | Names the object | X | rid |
+| Geometry/Position | PostGIS-Geometry | Defines the object's position in space | X | the_geom |
+| Value | double | Weights the object | | N/A (optional) |
 
 
