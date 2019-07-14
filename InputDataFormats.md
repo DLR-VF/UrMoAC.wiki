@@ -6,7 +6,7 @@ Usually, single buildings or other infrastructure (e.g. public transport halts) 
 A source or destination is represented using the following attributes:
 
 | Default Column Name | Type | Purpose |
-| ---- | ---- | ---- | ---- | ---- | 
+| ---- | ---- | ---- |
 | gid | int/long | Names the object |
 | the_geom | PostGIS-Geometry | Defines the object's position in space |
 | N/A (optional) | double | Weights the object |
