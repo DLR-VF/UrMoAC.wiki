@@ -2,6 +2,7 @@
 * [Installation](Installation)
 * [Usage](Usage) (incomplete)
   * [Input Data Formats](InputDataFormats)
+  * [Import Scripts](ImportScripts)
   * [Options](Options)
 * [Tutorials](Tutorials) (incomplete)
   * [Computing the accessibility to the next public transport halt](TutorialNextPTHalt)
