@@ -5,7 +5,6 @@
   * [Import Scripts](ImportScripts)
   * [Options](Options)
 * [Tutorials](Tutorials) (incomplete)
-  * [Computing the accessibility to the next public transport halt](TutorialNextPTHalt)
 * [Support](Support)
 * [Contributing](Contributing)
 * [Credits](Credits)
