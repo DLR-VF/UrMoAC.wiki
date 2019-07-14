@@ -7,7 +7,7 @@ A source or destination is represented using the following attributes:
 
 | Attribute | Type | Purpose | Mandatory | default column name |
 | ---- | ---- | ---- | ---- | ---- | 
-| ID | int/long | Names the object | X | rid |
+| ID | int/long | Names the object | X | gid |
 | Geometry/Position | PostGIS-Geometry | Defines the object's position in space | X | the_geom |
 | Value | double | Weights the object | | N/A (optional) |
 
@@ -20,7 +20,7 @@ An aggregation area is represented using the following attributes:
 
 | Attribute | Type | Purpose | Mandatory | default column name |
 | ---- | ---- | ---- | ---- | ---- | 
-| ID | int/long | Names the area | X | rid |
+| ID | int/long | Names the area | X | gid |
 | Geometry | PostGIS-Polygon | Defines the area's shape | X | the_geom |
 
 # Road Network
