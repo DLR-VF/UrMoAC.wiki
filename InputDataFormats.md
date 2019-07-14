@@ -24,9 +24,9 @@ An aggregation area is represented using the following attributes:
 | the_geom | PostGIS-Polygon | Defines the area's shape |
 
 # Road Network
-!!!.
+The road network is used to route between sources and destinations, taking into regard the maximum allowed speed as well as mode-related restrictions. UrMoAC uses an own road network database representation.
 
-An aggregation area is represented using the following attributes:
+A road network is defined by the roads it consists of, and each road is represented using the following attributes:
 
 | Column Name | Type | Purpose | 
 | ---- | ---- | ---- |
@@ -40,4 +40,5 @@ An aggregation area is represented using the following attributes:
 | vmax | double | The maximum speed allowed on this road in km/h | 
 | length | double | The length of this road | 
 
+We usually use road networks from [OpenStreetMap](http://www.openstreetmap.org). A tool for importing them is supported.
 
