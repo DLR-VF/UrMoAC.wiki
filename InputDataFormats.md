@@ -42,3 +42,30 @@ A road network is defined by the roads it consists of, and each road is represen
 
 We usually use road networks from [OpenStreetMap](http://www.openstreetmap.org). A tool for importing them is supported.
 
+# Speed Time Lines
+The average travel time when riding a vehicle depends on the current situation on the roads. Thereby, it is not sufficient to use the maximum allowed velocity. Instead, one should as well load speed time lines. Each entry in this data describes the average/current/maximum velocity at a road for a certain time span.
+
+A speed time line entry consists of the following data:
+
+| Column Name | Type | Purpose | 
+| ---- | ---- | ---- |
+| ibegin | float | The begin of the time interval in s | 
+| iend | float | The end of the time interval in s | 
+| eid | String| The name of the road as defined in the "oid" field of the road network | 
+| speed | float | The average/current/maximum speed at this road | 
+
+We use the !!! from SUMO for obtaining the speed time lines of a road network.
+
+# Entrainment Definitions
+There are different rules for entraining own mobility options within public transport. E.g., it is allowed to take a bike on board of a cityrail (S-Bahn) and metro (U-Bahn) as well as of a tram in Berlin, but not allowed to take it into a bus. The entrainment table contains entrainment possibilities.
+
+The definition of an entrainment possibility consists of the following data:
+
+| Column Name | Type | Purpose | 
+| ---- | ---- | ---- |
+| carrier | float | The major mode name | 
+| carrier_subtype | float | The subtype as defined in GTFS | 
+| carried | string | The name of the entrained mode, e.g. "bike" | 
+
+Please note that we do not have much experience in using the entrainment table.
+
