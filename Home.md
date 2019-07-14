@@ -9,6 +9,7 @@ Krajzewicz, Daniel und Heinrichs, Dirk und Cyganski, Rita (2017) [_Intermodal Co
 * [Installation](Installation)
 * [Usage](Usage) (incomplete)
   * [Input Data Formats](InputDataFormats)
+  * [Import Scripts](ImportScripts)
   * [Options](Options)
 * [Tutorials](Tutorials) (incomplete)
   * [Computing the accessibility to the next public transport halt](TutorialNextPTHalt)
