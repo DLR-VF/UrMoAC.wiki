@@ -28,9 +28,16 @@ An aggregation area is represented using the following attributes:
 
 An aggregation area is represented using the following attributes:
 
-| Attribute | Type | Purpose | Mandatory | default column name |
-| ---- | ---- | ---- | ---- | ---- | 
-| ID | int/long | Names the area | X | rid |
-| Geometry | PostGIS-Polygon | Defines the area's shape | X | the_geom |
+| Column Name | Type | Purpose | 
+| ---- | ---- | ---- |
+| oid | String | The name of the road | 
+| the_geom | PostGIS MultiLineString | The shape of the road | 
+| nodefrom | Long | The ID of the node the road starts at | 
+| nodeto | Long | The ID of the node the road ends at | 
+| mode_walk | Boolean | Whether the road can be used by the mode "walking"/"foot" | 
+| mode_bike | Boolean | Whether the road can be used by the mode "bicycling"/"bike" | 
+| mode_mit | Boolean | Whether the road can be used by the mode "motorised individual traffic"/"passenger"/"car" | 
+| vmax| Double | The maximum speed allowed on this road in km/h | 
+| length | Double | The length of this road | 
 
 
