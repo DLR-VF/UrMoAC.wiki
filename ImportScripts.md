@@ -40,6 +40,13 @@ Where:
 * &lt;USER&gt;: the name of the user who has access (can generate tables and write into them) the database
 * &lt;PASSWD&gt;: the password of the user
 
+# Importing [GTFS](https://developers.google.com/transit/gtfs/)
+If accessibilities for using public transport shall be computed, UrMoAC requires the representation of the public transport offer within the region in form of [GTFS](https://developers.google.com/transit/gtfs/) data.
+
+[GTFS](https://developers.google.com/transit/gtfs/) data comes as text files. For using it with UrMoAC, it has to be imported into the database. The scripts "importGTFS.py" and "extendStops.py" do this.
+
+!!!
+
 
 
 
