@@ -3,7 +3,7 @@
 * [Usage](Usage) (incomplete)
   * [Input Data Formats](InputDataFormats)
   * [Options](Options)
-* [Use Cases](Use Cases) (incomplete)
+* [Tutorials](Tutorials) (incomplete)
 * [Support](Support)
 * [Contributing](Contributing)
 * [Credits](Credits)
