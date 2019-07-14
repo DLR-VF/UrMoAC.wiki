@@ -5,11 +5,11 @@ Usually, single buildings or other infrastructure (e.g. public transport halts) 
 
 A source or destination is represented using the following attributes:
 
-| Attribute | Type | Purpose | Mandatory | default column name |
+| Default Column Name | Type | Purpose |
 | ---- | ---- | ---- | ---- | ---- | 
-| ID | int/long | Names the object | X | gid |
-| Geometry/Position | PostGIS-Geometry | Defines the object's position in space | X | the_geom |
-| Value | double | Weights the object | | N/A (optional) |
+| gid | int/long | Names the object |
+| the_geom | PostGIS-Geometry | Defines the object's position in space |
+| N/A (optional) | double | Weights the object |
 
 Please note that currently, UrMoAC uses the centroid of a given geometry as the repectively starting / ending position. This means, you the geometry of a source or destination may be any kind of geometry as long as it can be converted into a point using the PostGIS-function "ST_Centroid".
 
@@ -18,10 +18,10 @@ UrMoAC can aggregate the results by variable areas that are read from the databa
 
 An aggregation area is represented using the following attributes:
 
-| Attribute | Type | Purpose | Mandatory | default column name |
-| ---- | ---- | ---- | ---- | ---- | 
-| ID | int/long | Names the area | X | gid |
-| Geometry | PostGIS-Polygon | Defines the area's shape | X | the_geom |
+| Default Column Name | Type | Purpose |
+| ---- | ---- | ---- | 
+| gid | int/long | Names the area |
+| the_geom | PostGIS-Polygon | Defines the area's shape |
 
 # Road Network
 !!!.
@@ -32,12 +32,12 @@ An aggregation area is represented using the following attributes:
 | ---- | ---- | ---- |
 | oid | String | The name of the road | 
 | the_geom | PostGIS MultiLineString | The shape of the road | 
-| nodefrom | Long | The ID of the node the road starts at | 
-| nodeto | Long | The ID of the node the road ends at | 
-| mode_walk | Boolean | Whether the road can be used by the mode "walking"/"foot" | 
-| mode_bike | Boolean | Whether the road can be used by the mode "bicycling"/"bike" | 
-| mode_mit | Boolean | Whether the road can be used by the mode "motorised individual traffic"/"passenger"/"car" | 
-| vmax| Double | The maximum speed allowed on this road in km/h | 
-| length | Double | The length of this road | 
+| nodefrom | long | The ID of the node the road starts at | 
+| nodeto | long | The ID of the node the road ends at | 
+| mode_walk | boolean | Whether the road can be used by the mode "walking"/"foot" | 
+| mode_bike | boolean | Whether the road can be used by the mode "bicycling"/"bike" | 
+| mode_mit | boolean | Whether the road can be used by the mode "motorised individual traffic"/"passenger"/"car" | 
+| vmax | double | The maximum speed allowed on this road in km/h | 
+| length | double | The length of this road | 
 
 
