@@ -15,30 +15,30 @@ Consequently, the call is:
 ```python osm2db.py <HOST>;<DB>;<SCHEMA>.<PREFIX>;<USER>;<PASSWD> <FILE>```
 
 Where:
-* <HOST>: the name of your database server
-* <DB>: the name of your database
-* <SCHEMA>: the database schema to store the database tables at
-* <PREFIX>: a prefix for the database tables
-* <USER>: the name of the user who has access (can generate tables and write into them) the database
-* <PASSWD>: the password of the user
-* <FILE>: the name of the OSM XML file that shall be imported.
+* &lt;HOST&gt;: the name of your database server
+* &lt;DB&gt;: the name of your database
+* &lt;SCHEMA&gt;: the database schema to store the database tables at
+* &lt;PREFIX&gt;: a prefix for the database tables
+* &lt;USER&gt;: the name of the user who has access (can generate tables and write into them) the database
+* &lt;PASSWD&gt;: the password of the user
+* &lt;FILE&gt;: the name of the OSM XML file that shall be imported.
 
 The tool reads the OSM nodes, ways, and relations and stores them into generated database tables. The generated database tables are: !!!
 
 ## Building the road network from [OpenStreetMap](http://www.openstreetmap.org) data
-After inserting the data into the database using "osm2db", you may extract/build the transport network using this data. This is done using the "osmdb_buildWays.py" script. It reads the imported OSM data and builds a database table that matches the road network representation used by UrMoAC. The generated database table is called "<PREFIX>_network".
+After inserting the data into the database using "osm2db", you may extract/build the transport network using this data. This is done using the "osmdb_buildWays.py" script. It reads the imported OSM data and builds a database table that matches the road network representation used by UrMoAC. The generated database table is called "&lt;PREFIX&gt;_network".
 
 The call is:
 
 ```python osmdb_buildWays.py <HOST>;<DB>;<SCHEMA>.<PREFIX>;<USER>;<PASSWD>```
 
 Where:
-* <HOST>: the name of your database server
-* <DB>: the name of your database
-* <SCHEMA>: the database schema to store the database tables at
-* <PREFIX>: a prefix for the database tables
-* <USER>: the name of the user who has access (can generate tables and write into them) the database
-* <PASSWD>: the password of the user
+* &lt;HOST&gt;: the name of your database server
+* &lt;DB&gt;: the name of your database
+* &lt;SCHEMA&gt;: the database schema to store the database tables at
+* &lt;PREFIX&gt;: a prefix for the database tables
+* &lt;USER&gt;: the name of the user who has access (can generate tables and write into them) the database
+* &lt;PASSWD&gt;: the password of the user
 
 
 
