@@ -9,4 +9,4 @@ The osm2db tool gets two parameter on the command line:
 * The OSM XML file to get the data from
 
 Consequently, the call is:
-´´´osm2db <HOST>;<DB>;<SCHEMA>.<PREFIX>;<USER>;<PASSWD> <FILE>´´´
+'''osm2db <HOST>;<DB>;<SCHEMA>.<PREFIX>;<USER>;<PASSWD> <FILE>'''
