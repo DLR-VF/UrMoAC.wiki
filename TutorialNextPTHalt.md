@@ -25,17 +25,17 @@ As described in the section about [import scripts](ImportScripts), osmdb get the
 
 The tool builds the tables as given in [import scripts](ImportScripts) and report about inserting nodes, ways, and relations. It takes some time, for Berlin, with 7.5Mio nodes, 1.2Mio ways, and 20k relations, my computer needed about 25 minutes.
 
-# Step 2.2: prepare the road network
+### Step 2.2: prepare the road network
 As described in [import scripts](ImportScripts), you may use the [osmdb_buildWays.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osmdb_buildWays.py) script to build your road network from a previously imported OSM data. In our case, the call is: 
 
 ```...\tools>python osmdb_buildWays.py localhost;urmoac_tests;berlin.osm20181028;postgres;<PASSWD>```
 
 You may note that the tool reports about unknown highway or railway tags. Usually, these are yet unbuilt or even erased roads. For importing the road network of Berlin (!!! edges), the tool needed about !!! minutes.
 
-# Step 2.3: prepare the buildings (sources)
+### Step 2.3: prepare the buildings (sources)
 !!!
 
-# Step 2.4: prepare the destinations (public transport halts)
+### Step 2.4: prepare the destinations (public transport halts)
 !!!
 
 
