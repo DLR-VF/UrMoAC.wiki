@@ -33,7 +33,7 @@ The tool reads the OSM nodes, ways, and relations and stores them into generated
 * &lt;PREFIX&gt;_wtag: a way attribute (id, k - key as text, v - value as text)
 
 ## Building the road network from [OpenStreetMap](http://www.openstreetmap.org) data
-After inserting the data into the database using "[osm2db](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osm2db.py)", you may extract/build the transport network using this data. This is done using the "osmdb_buildWays.py" script. It reads the imported OSM data and builds a database table that matches the road network representation used by UrMoAC. The generated database table is called "&lt;PREFIX&gt;_network".
+After inserting the data into the database using "[osm2db.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osm2db.py)", you may extract/build the transport network using this data. This is done using the "osmdb_buildWays.py" script. It reads the imported OSM data and builds a database table that matches the road network representation used by UrMoAC. The generated database table is called "&lt;PREFIX&gt;_network".
 
 The call is:
 
