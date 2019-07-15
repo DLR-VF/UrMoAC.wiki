@@ -20,7 +20,7 @@ UrMoAC comes with a Python help script for importing [OpenStreetMap](http://www.
 
 ```...\tools>python osm2db.py localhost;urmoac_tests;berlin.osm;postgres;<PASSWD> E:\data\OpenStreetMap\berlin201810280052.osm```
 
-As described in the section about [import scripts](ImportScripts), osmdb get the definition of the database to generate as the first, and about the file to parse as the second parameter. The format of the first (see [import scripts](ImportScripts)) is &lt;HOST&gt;;&lt;DB&gt;;&lt;SCHEMA&gt;.&lt;PREFIX&gt;;&lt;USER&gt;;&lt;PASSWD&gt;.
+As described in the section about [import scripts](ImportScripts), osmdb get the definition of the database to generate as the first, and about the file to parse as the second parameter. The format of the first (see [import scripts](ImportScripts) ) is &lt;HOST&gt;;&lt;DB&gt;;&lt;SCHEMA&gt;.&lt;PREFIX&gt;;&lt;USER&gt;;&lt;PASSWD&gt;.
 
 The tool report about inserting nodes, ways, and relations.
 
