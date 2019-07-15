@@ -12,7 +12,7 @@ Download an area you are interested in from [OpenStreetMap](http://www.openstree
 
 As said, we will use the city of Berlin as an example. We use a data set download on the 28th of October 2018. It looks like this:
 
-[[https://github.com/DLR-VF/UrMoAC/blob/master/images/scr_berlin_adlershof.png|alt=berlin]]
+[[https://github.com/DLR-VF/UrMoAC/blob/master/images/scr_berlin.png|alt=berlin]]
 Fig. 1: The used Berlin data set (see the external article about [Generating scalable maps with OSM and SUMO](http://www.krajzewicz.de/blog/sumo-scalable-osm-maps.php) for more information)
 
 ## Step 2: import the data into a database
