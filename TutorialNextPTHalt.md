@@ -18,11 +18,12 @@ Fig. 1: The used Berlin data set (see the external article about [Generating sca
 ## Step 2: import the data into a database
 UrMoAC comes with a Python help script for importing [OpenStreetMap](http://www.openstreetmap.org) data into a database. My call, executed in UrMoAC's tools folder, looks like this:
 
-```...\tools>python osm2db.py localhost;urmoac_tests;berlin.osm;postgres;<PASSWD> E:\data\OpenStreetMap\berlin201810280052.osm```
+```...\tools>python osm2db.py localhost;urmoac_tests;berlin.osm20181028;postgres;<PASSWD> E:\data\OpenStreetMap\berlin201810280052.osm```
 
 As described in the section about [import scripts](ImportScripts), osmdb get the definition of the database to generate as the first, and about the file to parse as the second parameter. The format of the first (see [import scripts](ImportScripts) ) is &lt;HOST&gt;;&lt;DB&gt;;&lt;SCHEMA&gt;.&lt;PREFIX&gt;;&lt;USER&gt;;&lt;PASSWD&gt;.
 
-The tool report about inserting nodes, ways, and relations.
+The tool builds the tables as given in [import scripts](ImportScripts) and report about inserting nodes, ways, and relations. It takes some time, for Berlin, with !!! nodes, !!! ways, and !!! relations, my computer needed about !!!.
+
 
 ## Step 3: compute the accessibility
 After having imported our data, we can simply run UrMoAC for computing the access to the next public transport halt.
