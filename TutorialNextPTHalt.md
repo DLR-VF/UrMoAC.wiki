@@ -3,12 +3,16 @@ Computing the access to the next public transport halt within a region is a very
 
 # Prerequisites
 For the first, you will need:
-* tools and applications: UrMoAC, Java, Python
+* tools and applications: UrMoAC, [Java](https://java.com/), [Python](https://www.python.org/), [PostgreSQL](https://www.postgresql.org/) with [PostGIS](https://postgis.net/) extensions
 * data: the sources (buildings) and destinations (public transport halts) and the road network
 
 # Basic Computation
 ## Step 1: get the data
 Download an area you are interested in from [OpenStreetMap](http://www.openstreetmap.org). We will use a representation of the city of Berlin for our examples. This data already contains buildings, public transport halts, and a road network. Please note that the quality of [OpenStreetMap](http://www.openstreetmap.org) differs between regions. For Germany, the data is quite complete and up-to-date.
+
+As said, we will use the city of Berlin as an example. We use a data set download on the 28th of October 2018. It looks like this:
+
+Fig. 1: The used Berlin data set (see the external article about [Generating scalable maps with OSM and SUMO](http://www.krajzewicz.de/blog/sumo-scalable-osm-maps.php) for more information)
 
 ## Step 2: import the data into a database
 UrMoAC comes with a Python help script for importing [OpenStreetMap](http://www.openstreetmap.org) data into a database.
