@@ -18,7 +18,7 @@ Fig. 1: The used Berlin data set (see the external article about [Generating sca
 ## Step 2: import the data into a database
 UrMoAC comes with a Python help script for importing [OpenStreetMap](http://www.openstreetmap.org) data into a database. My call, executed in UrMoAC's tools folder, looks like this:
 
-```...\tools>python osm2db.py localhost;urmoac_tests;berlin.osm;postgres;&lt;PASSWD&gt; E:\data\OpenStreetMap\berlin201810280052.osm```
+```...\tools>python osm2db.py localhost;urmoac_tests;berlin.osm;postgres;<PASSWD> E:\data\OpenStreetMap\berlin201810280052.osm```
 
 The tool report about inserting nodes, ways, and relations.
 
