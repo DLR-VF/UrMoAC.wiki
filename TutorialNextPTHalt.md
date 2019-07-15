@@ -16,13 +16,27 @@ As said, we will use the city of Berlin as an example. We use a data set downloa
 Fig. 1: The used Berlin data set (see the external article about [Generating scalable maps with OSM and SUMO](http://www.krajzewicz.de/blog/sumo-scalable-osm-maps.php) for more information)
 
 ## Step 2: import the data into a database
-UrMoAC comes with a Python help script for importing [OpenStreetMap](http://www.openstreetmap.org) data into a database. My call, executed in UrMoAC's tools folder, looks like this:
+### Step 2.1: import OSM data
+UrMoAC comes with a Python help script for importing [OpenStreetMap](http://www.openstreetmap.org) data into a database. My call, executed in UrMoAC's tools folder, looks like shown in Fig. 1.
 
 ```...\tools>python osm2db.py localhost;urmoac_tests;berlin.osm20181028;postgres;<PASSWD> E:\data\OpenStreetMap\berlin201810280052.osm```
 
 As described in the section about [import scripts](ImportScripts), osmdb get the definition of the database to generate as the first, and about the file to parse as the second parameter. The format of the first (see [import scripts](ImportScripts) ) is &lt;HOST&gt;;&lt;DB&gt;;&lt;SCHEMA&gt;.&lt;PREFIX&gt;;&lt;USER&gt;;&lt;PASSWD&gt;.
 
-The tool builds the tables as given in [import scripts](ImportScripts) and report about inserting nodes, ways, and relations. It takes some time, for Berlin, with !!! nodes, !!! ways, and !!! relations, my computer needed about !!!.
+The tool builds the tables as given in [import scripts](ImportScripts) and report about inserting nodes, ways, and relations. It takes some time, for Berlin, with 7.5Mio nodes, 1.2Mio ways, and 20k relations, my computer needed about 25 minutes.
+
+# Step 2.2: prepare the road network
+As described in [import scripts](ImportScripts), you may use the [osmdb_buildWays.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osmdb_buildWays.py) script to build your road network from a previously imported OSM data. In our case, the call is: 
+
+```...\tools>python osmdb_buildWays.py localhost;urmoac_tests;berlin.osm20181028;postgres;<PASSWD>```
+
+You may note that the tool reports about unknown highway or railway tags. Usually, these are yet unbuilt or even erased roads. For importing the road network of Berlin (!!! edges), the tool needed about !!! minutes.
+
+# Step 2.3: prepare the buildings (sources)
+!!!
+
+# Step 2.4: prepare the destinations (public transport halts)
+!!!
 
 
 ## Step 3: compute the accessibility
