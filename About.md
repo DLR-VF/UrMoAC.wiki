@@ -17,6 +17,6 @@ Some features:
 
 The tool has been developed at the [Institute of Transport Research](http://www.dlr.de/vf) of the [German Aerospace Center](http://www.dlr.de).
 
-Its methods are comprehensively described in [[1]](Bibliography#1). We hope to include further documentation at these pages.
+Its methods are comprehensively described in [[1]](Bibliography#1), yet they might be outdated. We hope to include further documentation at these pages.
 
 
