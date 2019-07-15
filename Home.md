@@ -14,11 +14,8 @@ Krajzewicz, Daniel und Heinrichs, Dirk und Cyganski, Rita (2017) [_Intermodal Co
   * [Output Formats](OutputFormats)
 * [Tutorials](Tutorials)
   * [Computing the accessibility to the next public transport halt](TutorialNextPTHalt)
-* [Support](Support)
-* [Contributing](Contributing)
-* [Credits](Credits)
+* [Legal](Legal) - Support, Contributing, Credits, used Libararies
 * [License](https://github.com/DLR-VF/UrMoAC/blob/master/LICENSE) (GPL v3.0)
-* [Libraries](Libraries)
 * [Disclaimer](Disclaimer)
 * [Publications / Literature](Bibliography)
 * [Todo](Todo)
