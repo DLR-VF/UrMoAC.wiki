@@ -1,4 +1,5 @@
-ss
+Please find some legality information below.
+
 # Support 
 Please note that we cannot offer any support beyond a co-development or application within projects.
 
