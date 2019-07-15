@@ -8,6 +8,7 @@ Some features:
 * input is read from databases;
 * variable sources / destinations;
 * variable aggregation options;
+* weights for sources and destinations;
 * flexible limits for search: max. time, max. distance, max. number, max. seen value, nearest only;
 * support for different transport modes, as well as intermodal accessibilities;
 * GTFS-based public transport accessibility computation;
