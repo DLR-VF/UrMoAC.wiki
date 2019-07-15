@@ -1,7 +1,7 @@
 # Importing [OpenStreetMap](http://www.openstreetmap.org)
 We assume you have downloaded the area of your interest as a plain OSM XML file. Other formats are currently not supported.
 
-In a first step, you have to write this data into a database. This is done using the script "[osm2db.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osm2db.py)". Then, you probably want to build a road network from this data. This is done using the script "osmdb_buildWays.py".
+In a first step, you have to write this data into a database. This is done using the script "[osm2db.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osm2db.py)". Then, you probably want to build a road network from this data. This is done using the script "[osmdb_buildWays.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osmdb_buildWays.py)".
 
 ## Importing [OpenStreetMap](http://www.openstreetmap.org) into the database
 The purpose of the [osm2db.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osm2db.py) tool is to store the contents of a given OSM XML file into a PostGIS-enabled PostgreSQL database.
@@ -33,7 +33,7 @@ The tool reads the OSM nodes, ways, and relations and stores them into generated
 * &lt;PREFIX&gt;_wtag: a way attribute (id, k - key as text, v - value as text)
 
 ## Building the road network from [OpenStreetMap](http://www.openstreetmap.org) data
-After inserting the data into the database using "[osm2db.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osm2db.py)", you may extract/build the transport network using this data. This is done using the "osmdb_buildWays.py" script. It reads the imported OSM data and builds a database table that matches the road network representation used by UrMoAC. The generated database table is called "&lt;PREFIX&gt;_network".
+After inserting the data into the database using [osm2db.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osm2db.py), you may extract/build the transport network using this data. This is done using the [osmdb_buildWays.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osmdb_buildWays.py) script. It reads the imported OSM data and builds a database table that matches the road network representation used by UrMoAC. The generated database table is called "&lt;PREFIX&gt;_network".
 
 The call is:
 
