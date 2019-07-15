@@ -23,7 +23,14 @@ Where:
 * &lt;PASSWD&gt;: the password of the user
 * &lt;FILE&gt;: the name of the OSM XML file that shall be imported.
 
-The tool reads the OSM nodes, ways, and relations and stores them into generated database tables. The generated database tables are: !!!
+The tool reads the OSM nodes, ways, and relations and stores them into generated database tables. The generated database tables are:
+* &lt;PREFIX&gt;_member: an OSM relation member (rid - relation id, elemid - the element id, type - the element's type as text, role - the element's role as text, idx - the element's index)
+* &lt;PREFIX&gt;_node: an OSM node (id, pos - the position in WGS84)
+* &lt;PREFIX&gt;_ntag: a node attribute (id, k - key as text, v - value as text)
+* &lt;PREFIX&gt;_rel: an OSM relation (id)
+* &lt;PREFIX&gt;_rtag: a relation attribute (id, k - key as text, v - value as text)
+* &lt;PREFIX&gt;_way: an OSM way (id, refs - list of geometry node ids)
+* &lt;PREFIX&gt;_wtag: a way attribute (id, k - key as text, v - value as text)
 
 ## Building the road network from [OpenStreetMap](http://www.openstreetmap.org) data
 After inserting the data into the database using "osm2db", you may extract/build the transport network using this data. This is done using the "osmdb_buildWays.py" script. It reads the imported OSM data and builds a database table that matches the road network representation used by UrMoAC. The generated database table is called "&lt;PREFIX&gt;_network".
