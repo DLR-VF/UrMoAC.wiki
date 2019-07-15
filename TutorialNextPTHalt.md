@@ -16,8 +16,11 @@ As said, we will use the city of Berlin as an example. We use a data set downloa
 Fig. 1: The used Berlin data set (see the external article about [Generating scalable maps with OSM and SUMO](http://www.krajzewicz.de/blog/sumo-scalable-osm-maps.php) for more information)
 
 ## Step 2: import the data into a database
-UrMoAC comes with a Python help script for importing [OpenStreetMap](http://www.openstreetmap.org) data into a database.
-!!!
+UrMoAC comes with a Python help script for importing [OpenStreetMap](http://www.openstreetmap.org) data into a database. My call, executed in UrMoAC's tools folder, looks like this:
+
+```...\tools>python osm2db.py localhost;urmoac_tests;berlin.osm;postgres;&lt;PASSWD&gt; E:\data\OpenStreetMap\berlin201810280052.osm```
+
+The tool report about inserting nodes, ways, and relations.
 
 ## Step 3: compute the accessibility
 After having imported our data, we can simply run UrMoAC for computing the access to the next public transport halt.
