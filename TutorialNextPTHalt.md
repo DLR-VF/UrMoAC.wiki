@@ -30,7 +30,7 @@ As described in [import scripts](ImportScripts), you may use the [osmdb_buildWay
 
 ```...\tools>python osmdb_buildWays.py localhost;urmoac_tests;berlin.osm20181028;postgres;<PASSWD>```
 
-You may note that the tool reports about unknown highway or railway tags. Usually, these are yet unbuilt or even erased roads. For importing the road network of Berlin (!!! edges), the tool needed about !!! minutes.
+You may note that the tool reports about unknown highway or railway tags. Usually, these are yet unbuilt or even erased roads. For importing the road network of Berlin (about 1Mio edges), the tool needed about six minutes.
 
 ### Step 2.3: prepare the buildings (sources)
 !!!
