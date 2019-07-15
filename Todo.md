@@ -3,11 +3,7 @@
 * entrainment
 * network prunning
 * aggregation, including prunning
-* Formats
-  * origins/destinations
-  * aggregation areas
-  * the road network
-  * entrainment map
+* Formats description
   * GTFS-fields
 * GTFS
   * rechecking connections
