@@ -1,1 +1,0 @@
-We do not have any formal guidelines for extending the tool. Just drop us a mail if You want to have Your changes being included.
