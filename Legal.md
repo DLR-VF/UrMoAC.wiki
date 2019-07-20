@@ -16,7 +16,7 @@ Authors:
 
 Co-authors:
 * Benjamin Heldt (requirements, evaluation)
-* Simon Nieland (testing, execution, evaluation)
+* [Simon Nieland](https://github.com/SimonNieland) (testing, execution, evaluation)
 
 # Libraries
 UrMoAC uses some external libraries, namely:
