@@ -46,5 +46,5 @@ UrMoAC uses some external libraries, namely:
 | [trove4j](https://bitbucket.org/trove4j/trove) | Fast collections | LGPL |
 | [vecmath] ? | Vector computation? | ? |
 
-We would like all the contributors to the named libraries. Without you, this work would be not possible.
+We would like to thank all the contributors to the named libraries. Without you, this work would be not possible.
 
