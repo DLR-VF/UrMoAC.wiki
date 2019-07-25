@@ -120,3 +120,39 @@ The generated database table has the following format:
 | line_to | text | The name of the line that was entered at the described interchange |
 | num | bigint | The number of interchanges of this type |
 | tt | real | The avergae travel time needed for these interchanges |
+
+# Edge Use output
+This output is enabled using the --!!! option.
+The generated database table has the following format:
+
+| Column Name | Type | Content |
+| ---- | ---- | ---- |
+| fid | bigint | The ID of the origin object |
+| sid | bigint | The ID of the destination object |
+| eid | text | The id of the described edge |
+| num | real | The number of times this edge was used |
+
+# Direct output
+This output is enabled using the --!!! option.
+The generated database table has the following format:
+
+| Column Name | Type | Content |
+| ---- | ---- | ---- |
+| fid | bigint | The ID of the origin object |
+| sid | bigint | The ID of the destination object |
+| line | text | The ID of the line used to pass this edge |
+| mode | text | The mode used to pass this edge |
+| tt | real | The travel time needed to pass this edge |
+| node | text | The node !!! |
+| idx | text | The index of this element within this route |
+| geom | PostGIS LINESTRING | The shape of this edge |
+
+# Direct output
+This output is enabled using the --!!! option.
+The generated database table has the following format:
+
+| Column Name | Type | Content |
+| ---- | ---- | ---- |
+| gid | bigint | The ID origin/destination |
+| rid | varchar(40) | The ID of the edge this origin/destination is attached to |
+| pos!!! | PostGIS LINESTRING | The line between the origin/destination and the edge as a geometry |
