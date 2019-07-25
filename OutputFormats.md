@@ -9,8 +9,8 @@ The generated database table has the following format:
 
 | Column Name | Type | Content |
 | ---- | ---- | ---- |
-| fid | bigint| The ID of the origin object |
-| sid | bigint| The ID of the destination object |
+| fid | bigint | The ID of the origin object |
+| sid | bigint | The ID of the destination object |
 | avg_distance | real| The average distance between the origin(s) and the destination(s) |
 | avg_tt | real| The average travel time to get from the origin(s) to the destination(s) |
 | avg_num | real| The average number of collected destinations |
@@ -22,8 +22,8 @@ The generated database table has the following format:
 
 | Column Name | Type | Content |
 | ---- | ---- | ---- |
-| fid | bigint| The ID of the origin object |
-| sid | bigint| The ID of the destination object |
+| fid | bigint | The ID of the origin object |
+| sid | bigint | The ID of the destination object |
 | avg_distance | real| The average distance between the origin(s) and the origin(s) |
 | avg_tt | real | The average travel time to get from the origin(s) to the origin(s) |
 | avg_v | real | The average velocity when travelling from the origin(s) to the destination(s) |
@@ -45,9 +45,9 @@ The generated database table has the following format:
 
 | Column Name | Type | Content |
 | ---- | ---- | ---- |
-| fid | bigint| The ID of the origin object |
-| sid | bigint| The ID of the destination object |
-| num | bigint| The number of described connections |
+| fid | bigint | The ID of the origin object |
+| sid | bigint | The ID of the destination object |
+| num | bigint | The number of described connections |
 | avg_distance | real| The average distance between the origin(s) and the destination(s) |
 | avg_tt | real | The average travel time to get from the origin(s) to the destination(s) |
 | avg_value | real | The average value of the collected destination(s) |
@@ -85,14 +85,14 @@ The generated database table has the following format:
 | p85_price | real | The 85 percentile of the prices of travelling from the origin(s) to the destination(s) |
 | p85_co2 | real | The 85 percentile of the CO2 emissions emitted when travelling from the origin(s) to the destination(s) |
 
-# Publi Transport output
+# Public Transport output
 This output is enabled using the --!!! option.
 The generated database table has the following format:
 
 | Column Name | Type | Content |
 | ---- | ---- | ---- |
-| fid | bigint| The ID of the origin object |
-| sid | bigint| The ID of the destination object |
+| fid | bigint | The ID of the origin object |
+| sid | bigint | The ID of the destination object |
 | avg_access_distance | real | The average access distance between the origin(s) and the first public transport halt(s) |
 | avg_access_tt | real | The average access travel time to get from the origin(s) to the first public transport halt(s) |
 | avg_egress_distance | real | The average distance from the last public transport halt(s) to the destination(s) |
@@ -107,3 +107,16 @@ The generated database table has the following format:
 | avg_num | real | The average number of collected destination(s) |
 | avg_value | real | The average value of the collected destination(s) |
 
+# Interchanges output
+This output is enabled using the --!!! option.
+The generated database table has the following format:
+
+| Column Name | Type | Content |
+| ---- | ---- | ---- |
+| fid | bigint | The ID of the origin object |
+| sid | bigint | The ID of the destination object |
+| halt | text | The name (ID) of the described halt |
+| line_from | text | The name of the line that was left at the described interchange |
+| line_to | text | The name of the line that was entered at the described interchange |
+| num | bigint | The number of interchanges of this type |
+| tt | real | The avergae travel time needed for these interchanges |
