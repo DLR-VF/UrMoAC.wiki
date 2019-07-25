@@ -13,6 +13,7 @@ The tool was written within the scope of the project "Urbane Mobilität", financ
 
 Authors:
 * [Daniel Krajzewicz](http://github.com/dkrajzew) (design, implementation)
+* [Alain Schengen](https://github.com/motaa) (gui, implementation)
 
 Co-authors:
 * Benjamin Heldt (requirements, evaluation)
