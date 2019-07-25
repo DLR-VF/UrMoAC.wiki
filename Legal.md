@@ -14,10 +14,10 @@ The tool was written within the scope of the project "Urbane Mobilität", financ
 Authors:
 * [Daniel Krajzewicz](http://github.com/dkrajzew) (design, implementation)
 * [Alain Schengen](https://github.com/motaa) (gui, implementation)
-
-Co-authors:
-* Benjamin Heldt (requirements, evaluation)
 * [Simon Nieland](https://github.com/SimonNieland) (testing, execution, evaluation)
+
+Co-authors and Users:
+* Benjamin Heldt (requirements, evaluation)
 
 # Libraries
 UrMoAC uses some external libraries, namely:
