@@ -54,17 +54,36 @@ Some structures can be represented in different ways within [OpenStreetMap](http
 
 For this purpose, [osmdb_buildStructures.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osmdb_buildStructures.py) reads a definition file that describes which nodes, ways, or relations, defined by their tags, belong to a specific kind of structures. This is done by reading a definitions file. The format of the definitions file is:
 ```
-[&lt;OSM_DATATYPE&gt;]
-&lt;KEY&gt;=&lt;VALUE&gt;
-&lt;KEY&gt;=&lt;VALUE&gt;&&lt;KEY&gt;=&lt;VALUE&gt;
+[<OSM_DATATYPE>]
+<FILTER>
+...
+<FILTER>
 ```
 
-The &lt;OSM_DATATYPE&gt; is one of "node", "way", and "relation". 
+The &lt;OSM_DATATYPE&gt; is one of "node", "way", and "relation". After this data type definition, the filtering options are given that describe which elements of this data type shall be included. Each line describes a single set and the sets will be merged. A &lt;FILTER&gt; includes one or more key/value pairs. If more than one is given, they are devided by a '&'. An element needs to match all of the key/value pairs within a line for being included.
+
+Some examples:
+
+```
+[node]
+public_transport=stop_position
+```
+
+All [OpenStreetMap](http://www.openstreetmap.org) nodes that have the combination key='public_transport' and value='stop_position' - all public transport stops - are included.
 
 
-The tool is currently under development and experimental.
+```
+[node]
+public_transport=stop_position&bus=yes
+```
 
+All [OpenStreetMap](http://www.openstreetmap.org) nodes that have the combination key='public_transport' and value='stop_position' and the combination key='bus' and value='yes' - all public transport stops where busses stop - are included.
 
+Currently, the following definition files are available:
+* [def_pt_halts.txt](https://github.com/DLR-VF/UrMoAC/blob/master/tools/structure_defs/def_pt_halts.txt): imports all public transport halts
+* [def_buildings.txt](https://github.com/DLR-VF/UrMoAC/blob/master/tools/structure_defs/def_buildings.txt): imports all buildings
+
+[osmdb_buildStructures.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osmdb_buildStructures.py) is currently under development and experimental.
 
 # Importing [GTFS](https://developers.google.com/transit/gtfs/)
 If accessibilities for using public transport shall be computed, UrMoAC requires the representation of the public transport offer within the region in form of [GTFS](https://developers.google.com/transit/gtfs/) data.
