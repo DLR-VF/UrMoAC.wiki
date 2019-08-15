@@ -47,6 +47,25 @@ Where:
 * &lt;USER&gt;: the name of the user who has access (can generate tables and write into them) the database
 * &lt;PASSWD&gt;: the password of the user
 
+## Using [OpenStreetMap](http://www.openstreetmap.org) data to build tables of certain structures
+The script [osmdb_buildStructures.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osmdb_buildStructures.py) builds a database table that can be used to read sources / destinations from by parsing the contents of an OSM representation imported using [osm2db.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osm2db.py).
+
+Some structures can be represented in different ways within [OpenStreetMap](http://www.openstreetmap.org). The script [osmdb_buildStructures.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osmdb_buildStructures.py) tries to offer a simple way to gather the information about all instances of specific structures and store them into a single table, independent to their original representation within [OpenStreetMap](http://www.openstreetmap.org).
+
+For this purpose, [osmdb_buildStructures.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osmdb_buildStructures.py) reads a definition file that describes which nodes, ways, or relations, defined by their tags, belong to a specific kind of structures. This is done by reading a definitions file. The format of the definitions file is:
+```
+[&lt;OSM_DATATYPE&gt;]
+&lt;KEY&gt;=&lt;VALUE&gt;
+&lt;KEY&gt;=&lt;VALUE&gt;&&lt;KEY&gt;=&lt;VALUE&gt;
+```
+
+The &lt;OSM_DATATYPE&gt; is one of "node", "way", and "relation". 
+
+
+The tool is currently under development and experimental.
+
+
+
 # Importing [GTFS](https://developers.google.com/transit/gtfs/)
 If accessibilities for using public transport shall be computed, UrMoAC requires the representation of the public transport offer within the region in form of [GTFS](https://developers.google.com/transit/gtfs/) data.
 
