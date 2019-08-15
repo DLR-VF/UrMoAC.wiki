@@ -33,11 +33,18 @@ As described in [import scripts](ImportScripts), you may use the [osmdb_buildWay
 You may note that the tool reports about unknown highway or railway tags. Usually, these are yet unbuilt or even erased roads. For importing the road network of Berlin (about 1Mio edges), the tool needed about six minutes.
 
 ### Step 2.3: prepare the buildings (sources)
-!!!
+Use the tool [osmdb_buildStructures.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osmdb_buildStructures.py) (see [import scripts](ImportScripts) ) to import buildings by calling:
+
+```...\tools>python osmdb_buildStructures.py localhost;urmoac_tests;berlin.osm20181028;postgres;<PASSWD> structure_defs/defs_buildings.txt localhost;urmoac_tests;berlin.osm20181028_buildings;postgres;<PASSWD>```
+
+You will obtain a table named "osm20181028_buildings" that includes the buildings.
 
 ### Step 2.4: prepare the destinations (public transport halts)
-!!!
+Again, you may use [osmdb_buildStructures.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osmdb_buildStructures.py) (see [import scripts](ImportScripts) ) to import public transport halts. The call is:
 
+```...\tools>python osmdb_buildStructures.py localhost;urmoac_tests;berlin.osm20181028;postgres;<PASSWD> structure_defs/def_pt_halts.txt localhost;urmoac_tests;berlin.osm20181028_pthalts;postgres;<PASSWD>```
+
+You will obtain a table named "osm20181028_pthalts" that includes the public transport halts.
 
 ## Step 3: compute the accessibility
 After having imported our data, we can simply run UrMoAC for computing the access to the next public transport halt.
