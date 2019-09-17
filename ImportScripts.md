@@ -3,7 +3,7 @@ Please notice that at first, you need a running PostgreSQL database with PostGIS
 # Importing Shapefiles
 Importing shapefiles is done using the tools brought by PostgreSQL:
 
-´´´shp2pgsql -s <SRID> -W <ENCODING> <SHAPEFILE> | psql -h <HOST> -d <DBNAME> -U <USERNAME>´´´
+```shp2pgsql -s <SRID> -W <ENCODING> <SHAPEFILE> | psql -h <HOST> -d <DBNAME> -U <USERNAME>```
 
 # Importing [OpenStreetMap](http://www.openstreetmap.org)
 We assume you have downloaded the area of your interest as a plain OSM XML file. Other formats are currently not supported.
