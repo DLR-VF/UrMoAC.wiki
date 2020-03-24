@@ -9,5 +9,6 @@
 * [Legal](Legal)
 * [License](https://github.com/DLR-VF/UrMoAC/blob/master/LICENSE) (GPL v3.0)
 * [Disclaimer](Disclaimer)
+* [Developer Docs](DeveloperDocs) (incomplete)
 * [Publications / Literature](Bibliography)
 * [Todo](Todo)
