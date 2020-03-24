@@ -18,5 +18,6 @@ Krajzewicz, Daniel und Heinrichs, Dirk und Cyganski, Rita (2017) [_Intermodal Co
 * [Legal](Legal) - Support, Contributing, Credits, used Libraries
 * [License](https://github.com/DLR-VF/UrMoAC/blob/master/LICENSE) (GPL v3.0)
 * [Disclaimer](Disclaimer)
+* [Developer Docs](DeveloperDocs) - How it works and how to extend it (incomplete)
 * [Publications / Literature](Bibliography)
 * [Todo](Todo)
