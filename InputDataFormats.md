@@ -54,7 +54,7 @@ A speed time line entry consists of the following data:
 | eid | String| The name of the road as defined in the "oid" field of the road network | 
 | speed | float | The average/current/maximum speed at this road | 
 
-We use the [edge-based traffic measures](https://sumo.dlr.de/wiki/Simulation/Output/Lane-_or_Edge-based_Traffic_Measures) output from [SUMO](http://sumo.dlr.de) for obtaining the speed time lines of a road network.
+We use the [edge-based traffic measures](https://sumo.dlr.de/wiki/Simulation/Output/Lane-_or_Edge-based_Traffic_Measures) output from [SUMO](http://sumo.dlr.de) for obtaining the speed time lines of a road network. A [tool for importing them](ImportScripts) is supported.
 
 # Entrainment Definitions
 There are different rules for entraining own mobility options within public transport. E.g., it is allowed to take a bike on board of a cityrail (S-Bahn) and metro (U-Bahn) as well as of a tram in Berlin, but not allowed to take it into a bus. The entrainment table contains entrainment possibilities.
