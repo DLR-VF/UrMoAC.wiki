@@ -2,7 +2,7 @@
 
 While a large variety of accessibility measures exists, the tool computes only so-called "contour measures". Basically, contour measures describe how many activity places can be accessed starting at a given location within a given amount of time. Even though the tool includes different limits and options, the computed measures still belong to the class of contour measures.
 
-What the tool basically does is to load a set of origins and a set of destinations as well as a road network and optionally a public transport description. Then, it iterates over all loaded origins and computes the respective accessibility measure for each of them by routing to all destinations within the defined limit. Optionally, further areas by which the origins and destinations shall be aggregated may be loaded.
+What the tool basically does is to load a set of origins and a set of destinations as well as a road network and optionally a description of the public transport offer. Then, it iterates over all loaded origins and computes the respective accessibility measure for each of them by routing to all destinations within the defined limit. Optionally, areas by which the origins and destinations shall be aggregated may be loaded.
 
 Some features:
 * input is read from databases;
