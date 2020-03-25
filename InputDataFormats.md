@@ -63,8 +63,8 @@ The definition of an entrainment possibility consists of the following data:
 
 | Column Name | Type | Purpose | 
 | ---- | ---- | ---- |
-| carrier | float | The major mode name | 
-| carrier_subtype | float | The subtype as defined in GTFS | 
+| carrier | string | The major mode name | 
+| carrier_subtype | string | The subtype as defined in GTFS | 
 | carried | string | The name of the entrained mode, e.g. "bike" | 
 
 Please note that we do not have much experience in using the entrainment table.
