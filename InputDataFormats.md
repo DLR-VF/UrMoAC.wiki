@@ -11,7 +11,7 @@ A source or destination is represented using the following attributes:
 | the_geom | PostGIS-Geometry | Defines the object's position in space |
 | N/A (optional) | double | Weights the object |
 
-Please note that currently, UrMoAC uses the centroid of a given geometry as the repectively starting / ending position. This means, you the geometry of a source or destination may be any kind of geometry as long as it can be converted into a point using the PostGIS-function "ST_Centroid".
+Please note that currently, UrMoAC uses the centroid of a given geometry as the repectively starting / ending position. This means, the geometry of a source or destination is arbitrary as long as it can be converted into a point using the PostGIS-function "ST_Centroid".
 
 # Aggregation Areas
 UrMoAC can aggregate the results by variable areas that are read from the database. The aggregation can be applied for the sources, the destinations, or both.
