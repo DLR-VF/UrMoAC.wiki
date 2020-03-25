@@ -1,7 +1,7 @@
 UrMoAC reads information about the sources, destinations, aggregation areas, the road network, the public transport system, as well as entrainment options from a database. Below, you may find the definitions of the data formats used for these data types.
 
 # Sources and Destinations
-Usually, single buildings or other infrastructure (e.g. public transport halts) are used as sources and destinations for computing accessibility measures when using UrMoAC. You may, for example, think about computing the accessibility to the next public transport halt. In this case, you would have single buildings as sources and public transport halts as destinations.
+Usually, single buildings or other infrastructure (e.g., shops, work places, public transport halts) are used as sources and destinations for computing accessibility measures when using UrMoAC. You may, for example, think about computing the accessibility to the next public transport halt. In this case, you would have single buildings as sources and public transport halts as destinations.
 
 A source or destination is represented using the following attributes:
 
