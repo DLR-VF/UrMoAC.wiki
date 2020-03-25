@@ -22,22 +22,22 @@ Consequently, the call is:
 ```python osm2db.py <HOST>;<DB>;<SCHEMA>.<PREFIX>;<USER>;<PASSWD> <FILE>```
 
 Where:
-* &lt;HOST&gt;: the name of your database server
-* &lt;DB&gt;: the name of your database
-* &lt;SCHEMA&gt;: the database schema to store the database tables at
-* &lt;PREFIX&gt;: a prefix for the database tables
-* &lt;USER&gt;: the name of the user who has access (can generate tables and write into them) the database
-* &lt;PASSWD&gt;: the password of the user
-* &lt;FILE&gt;: the name of the OSM XML file that shall be imported.
+* _&lt;HOST&gt;_: the name of your database server
+* _&lt;DB&gt;_: the name of your database
+* _&lt;SCHEMA&gt;_: the database schema to store the database tables at
+* _&lt;PREFIX&gt;_: a prefix for the database tables
+* _&lt;USER&gt;_: the name of the user who has access (can generate tables and write into them) the database
+* _&lt;PASSWD&gt;_: the password of the user
+* _&lt;FILE&gt;_: the name of the OSM XML file that shall be imported.
 
 The tool reads the OSM nodes, ways, and relations and stores them into generated database tables. The generated database tables are:
-* &lt;PREFIX&gt;_member: an OSM relation member (rid - relation id, elemid - the element id, type - the element's type as text, role - the element's role as text, idx - the element's index)
-* &lt;PREFIX&gt;_node: an OSM node (id, pos - the position in WGS84)
-* &lt;PREFIX&gt;_ntag: a node attribute (id, k - key as text, v - value as text)
-* &lt;PREFIX&gt;_rel: an OSM relation (id)
-* &lt;PREFIX&gt;_rtag: a relation attribute (id, k - key as text, v - value as text)
-* &lt;PREFIX&gt;_way: an OSM way (id, refs - list of geometry node ids)
-* &lt;PREFIX&gt;_wtag: a way attribute (id, k - key as text, v - value as text)
+* _&lt;PREFIX&gt;__member: an OSM relation member (rid - relation id, elemid - the element id, type - the element's type as text, role - the element's role as text, idx - the element's index)
+* _&lt;PREFIX&gt;__node: an OSM node (id, pos - the position in WGS84)
+* _&lt;PREFIX&gt;__ntag: a node attribute (id, k - key as text, v - value as text)
+* _&lt;PREFIX&gt;__rel: an OSM relation (id)
+* _&lt;PREFIX&gt;__rtag: a relation attribute (id, k - key as text, v - value as text)
+* _&lt;PREFIX&gt;__way: an OSM way (id, refs - list of geometry node ids)
+* _&lt;PREFIX&gt;__wtag: a way attribute (id, k - key as text, v - value as text)
 
 ## Building the road network from [OpenStreetMap](http://www.openstreetmap.org) data
 After inserting the data into the database using [osm2db.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osm2db.py), you may extract/build the transport network using this data. This is done using the [osmdb_buildWays.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osmdb_buildWays.py) script. It reads the imported OSM data and builds a database table that matches the road network representation used by UrMoAC. The generated database table is called "&lt;PREFIX&gt;_network".
@@ -47,12 +47,12 @@ The call is:
 ```python osmdb_buildWays.py <HOST>;<DB>;<SCHEMA>.<PREFIX>;<USER>;<PASSWD>```
 
 Where:
-* &lt;HOST&gt;: the name of your database server
-* &lt;DB&gt;: the name of your database
-* &lt;SCHEMA&gt;: the database schema to store the database tables at
-* &lt;PREFIX&gt;: a prefix for the database tables
-* &lt;USER&gt;: the name of the user who has access (can generate tables and write into them) the database
-* &lt;PASSWD&gt;: the password of the user
+* _&lt;HOST&gt;_: the name of your database server
+* _&lt;DB&gt;_: the name of your database
+* _&lt;SCHEMA&gt;_: the database schema to store the database tables at
+* _&lt;PREFIX&gt;_: a prefix for the database tables
+* _&lt;USER&gt;_: the name of the user who has access (can generate tables and write into them) the database
+* _&lt;PASSWD&gt;_: the password of the user
 
 ## Using [OpenStreetMap](http://www.openstreetmap.org) data to build tables of certain structures
 The script [osmdb_buildStructures.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osmdb_buildStructures.py) builds a database table that can be used to read sources / destinations from by parsing the contents of an OSM representation imported using [osm2db.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osm2db.py).
@@ -61,13 +61,13 @@ Some structures can be represented in different ways within [OpenStreetMap](http
 
 For this purpose, [osmdb_buildStructures.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osmdb_buildStructures.py) reads a definition file that describes which nodes, ways, or relations, defined by their tags, belong to a specific kind of structures. This is done by reading a definitions file. The format of the definitions file is:
 ```
-[<OSM_DATATYPE>]
-<FILTER>
+[_<OSM_DATATYPE>_]
+_<FILTER>_
 ...
-<FILTER>
+_<FILTER>_
 ```
 
-The &lt;OSM_DATATYPE&gt; is one of "node", "way", and "relation". After this data type definition, the filtering options are given that describe which elements of this data type shall be included. Each line describes a single set and the sets will be merged. A &lt;FILTER&gt; includes one or more key/value pairs. If more than one is given, they are devided by a '&'. An element needs to match all of the key/value pairs within a line for being included.
+The &lt;OSM_DATATYPE&gt; is one of "node", "way", and "relation". After this data type definition, the filtering options are given that describe which elements of this data type shall be included. Each line describes a single set and the sets will be merged. A _&lt;FILTER&gt;_ includes one or more key/value pairs. If more than one is given, they are devided by a '&'. An element needs to match all of the key/value pairs within a line for being included.
 
 Some examples:
 
@@ -98,12 +98,12 @@ If accessibilities for using public transport shall be computed, UrMoAC requires
 [importGTFS.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/importGTFS.py) is called like the other UrMoAC import scripts:
 ```python importGTFS.py <INPUT_PATH> <HOST>;<DB>;<SCHEMA>.<PREFIX>;<USER>;<PASSWD>```
 Where:
-* &lt;INPUT_PATH&gt;: the path to the folder the GTFS files are located within
-* &lt;HOST&gt;: the name of your database server
-* &lt;DB&gt;: the name of your database
-* &lt;SCHEMA&gt;: the database schema to store the database tables at
-* &lt;PREFIX&gt;: a prefix for the database tables
-* &lt;USER&gt;: the name of the user who has access (can generate tables and write into them) the database
-* &lt;PASSWD&gt;: the password of the user
+* _&lt;INPUT_PATH&gt;_: the path to the folder the GTFS files are located within
+* _&lt;HOST&gt;_: the name of your database server
+* _&lt;DB&gt;_: the name of your database
+* _&lt;SCHEMA&gt;_: the database schema to store the database tables at
+* _&lt;PREFIX&gt;_: a prefix for the database tables
+* _&lt;USER&gt;_: the name of the user who has access (can generate tables and write into them) the database
+* _&lt;PASSWD&gt;_: the password of the user
 
 Please notice that [importGTFS.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/importGTFS.py) only imports those parts of GTFS tables that are required by UrMoAC.
