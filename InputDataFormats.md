@@ -40,7 +40,7 @@ A road network is defined by the roads it consists of, and each road is represen
 | vmax | double | The maximum speed allowed on this road in km/h | 
 | length | double | The length of this road | 
 
-We usually use road networks from [OpenStreetMap](http://www.openstreetmap.org). A [ImportScripts] (tool for importing them) is supported.
+We usually use road networks from [OpenStreetMap](http://www.openstreetmap.org). A [tool for importing them](ImportScripts) is supported.
 
 # Speed Time Lines
 The average travel time when riding a vehicle depends on the current situation on the roads. Thereby, it is not sufficient to use the maximum allowed velocity. Instead, one should as well load speed time lines. Each entry in this data describes the average/current/maximum velocity at a road for a certain time span.
