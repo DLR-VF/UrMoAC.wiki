@@ -6,7 +6,7 @@ Please note that we cannot offer any support beyond a co-development or applicat
 If you find something not explained properly or if you have found a bug, please let us know. We are as well open to evaluate new possibilities for applying this tool, so don't hesitate to contact us in such cases.
 
 # Contributing
-We do not have any formal guidelines for extending the tool. Just drop us a mail if You want to have Your changes being included.
+We do not have any formal guidelines for extending the tool. Just drop us a mail if you want to have your changes being included.
 
 # Credits
 The tool was written within the scope of the project "Urbane Mobilität", financed by and performed at the [German Aerospace Center](http://www.dlr.de). The tool was written by staff members of the [Institute of Transport Research](http://www.dlr.de/ivf).
@@ -31,7 +31,7 @@ UrMoAC uses some external libraries, namely:
 | [gt-main](http://docs.geotools.org/latest/userguide/library/main/index.html) | GeoTools: Main API implementations | LGPL |
 | [gt-metadata](http://docs.geotools.org/latest/userguide/library/metadata/index.html) | GeoTools: information and service descriptions | LGPL |
 | [gt-opengis](http://docs.geotools.org/latest/userguide/library/opengis/index.html) | GeoTools: interfaces to geospatial concepts | LGPL |
-| [gt-referencing](http://docs.geotools.org/latest/userguide/library/referencing/index.html) | GeoTools: references of geocoded information, includeing CoordinateReferenceSystem  implementation | LGPL |
+| [gt-referencing](http://docs.geotools.org/latest/userguide/library/referencing/index.html) | GeoTools: references of geocoded information, including CoordinateReferenceSystem  implementation | LGPL |
 | [gt-shapefile](http://docs.geotools.org/stable/userguide/library/data/shape.html) | GeoTools: shapefile I/O | LGPL |
 | [jai_core](https://www.oracle.com/technetwork/java/javasebusiness/downloads/java-archive-downloads-java-client-419417.html) | Java Advanced Imaging | Oracle Binary Code License Agreement for Java SE |
 | [jdom](http://www.jdom.org/) | XML processing | Apache-style |
