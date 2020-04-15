@@ -67,7 +67,7 @@ For this purpose, [osmdb_buildStructures.py](https://github.com/DLR-VF/UrMoAC/bl
 <FILTER>
 ```
 
-The _&lt;OSM_DATATYPE&gt;_ is one of "node", "way", and "relation". After this data type definition, the filtering options are given that describe which elements of this data type shall be included. Each line describes a single set and the sets will be merged. A _&lt;FILTER&gt;_ includes one or more key/value pairs. If more than one is given, they are devided by a '&'. An element needs to match all of the key/value pairs within a line for being included.
+The _&lt;OSM_DATATYPE&gt;_ is one of "node", "way", and "relation". After this data type definition, the filtering options are given that describe which elements of this data type shall be included. Each line describes a single set and the sets will be merged. A _&lt;FILTER&gt;_ includes one or more key/value pairs. If more than one is given, they are divided by a '&'. An element needs to match all of the key/value pairs within a line for being included.
 
 Some examples:
 
