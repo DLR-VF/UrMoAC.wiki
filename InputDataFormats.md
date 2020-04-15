@@ -11,7 +11,7 @@ A source or destination is represented using the following attributes:
 | the_geom | PostGIS-Geometry | Defines the object's position in space |
 | N/A (optional) | double | Weights the object |
 
-Please note that currently, UrMoAC uses the centroid of a given geometry as the repectively starting / ending position. This means, the geometry of a source or destination is arbitrary as long as it can be converted into a point using the PostGIS-function "ST_Centroid".
+Please note that currently, UrMoAC uses the centroid of a given geometry as the respectively starting / ending position. This means, the geometry of a source or destination is arbitrary as long as it can be converted into a point using the PostGIS-function "ST_Centroid".
 
 # Aggregation Areas
 UrMoAC can aggregate the results by variable areas that are read from the database. The aggregation can be applied for the sources, the destinations, or both.
@@ -57,7 +57,7 @@ A speed time line entry consists of the following data:
 We use the [edge-based traffic measures](https://sumo.dlr.de/wiki/Simulation/Output/Lane-_or_Edge-based_Traffic_Measures) output from [SUMO](http://sumo.dlr.de) for obtaining the speed time lines of a road network. A [tool for importing them](ImportScripts) is supported.
 
 # Entrainment Definitions
-There are different rules for entraining own mobility options within public transport. E.g., it is allowed to take a bike on board of a cityrail (S-Bahn) and metro (U-Bahn) as well as of a tram in Berlin, but not allowed to take it into a bus. The entrainment table contains entrainment possibilities.
+There are different rules for entraining own mobility options within public transport. E.g., it is allowed to take a bike on board of a city rail (S-Bahn) and metro (U-Bahn) as well as of a tram in Berlin, but not allowed to take it into a bus. The entrainment table contains entrainment possibilities.
 
 The definition of an entrainment possibility consists of the following data:
 
