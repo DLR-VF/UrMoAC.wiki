@@ -119,7 +119,7 @@ The generated database table has the following format:
 | line_from | text | The name of the line that was left at the described interchange |
 | line_to | text | The name of the line that was entered at the described interchange |
 | num | bigint | The number of interchanges of this type |
-| tt | real | The avergae travel time needed for these interchanges |
+| tt | real | The average travel time needed for these interchanges |
 
 # Edge Use output
 This output is enabled using the --!!! option.
