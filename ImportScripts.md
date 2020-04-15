@@ -47,12 +47,12 @@ The call is:
 ```python osmdb_buildWays.py <HOST>;<DB>;<SCHEMA>.<PREFIX>;<USER>;<PASSWD>```
 
 Where:
-* &lt;HOST&gt;: the name of your database server
-* &lt;DB&gt;: the name of your database
-* &lt;SCHEMA&gt;: the database schema to store the database tables at
-* &lt;PREFIX&gt;: a prefix for the database tables
-* &lt;USER&gt;: the name of the user who has access (can generate tables and write into them) the database
-* &lt;PASSWD&gt;: the password of the user
+* _&lt;HOST&gt;_: the name of your database server
+* _&lt;DB&gt;_: the name of your database
+* _&lt;SCHEMA&gt;_: the database schema to store the database tables at
+* _&lt;PREFIX&gt;_: a prefix for the database tables
+* _&lt;USER&gt;_: the name of the user who has access (can generate tables and write into them) the database
+* _&lt;PASSWD&gt;_: the password of the user
 
 ## Using [OpenStreetMap](http://www.openstreetmap.org) data to build tables of certain structures
 The script [osmdb_buildStructures.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osmdb_buildStructures.py) builds a database table that can be used to read sources / destinations from by parsing the contents of an OSM representation imported using [osm2db.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osm2db.py).
@@ -67,7 +67,7 @@ For this purpose, [osmdb_buildStructures.py](https://github.com/DLR-VF/UrMoAC/bl
 <FILTER>
 ```
 
-The &lt;OSM_DATATYPE&gt; is one of "node", "way", and "relation". After this data type definition, the filtering options are given that describe which elements of this data type shall be included. Each line describes a single set and the sets will be merged. A _&lt;FILTER&gt;_ includes one or more key/value pairs. If more than one is given, they are devided by a '&'. An element needs to match all of the key/value pairs within a line for being included.
+The _&lt;OSM_DATATYPE&gt;_ is one of "node", "way", and "relation". After this data type definition, the filtering options are given that describe which elements of this data type shall be included. Each line describes a single set and the sets will be merged. A _&lt;FILTER&gt;_ includes one or more key/value pairs. If more than one is given, they are devided by a '&'. An element needs to match all of the key/value pairs within a line for being included.
 
 Some examples:
 
