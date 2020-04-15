@@ -1,4 +1,4 @@
-Below, You may find an explanation about how to use UrMoAC.
+Below, you may find an explanation about how to use UrMoAC.
 
 In short: 
 * UrMoAC is run on the [command line](https://en.wikipedia.org/wiki/Command-line_interface). This means, on Windows, you have to open cmd.exe. You should know how to open a terminal if you are working on Linux.
