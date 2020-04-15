@@ -22,16 +22,16 @@ Consequently, the call is:
 ```python osm2db.py <HOST>;<DB>;<SCHEMA>.<PREFIX>;<USER>;<PASSWD> <FILE>```
 
 Where:
-* &lt;HOST&gt;: the name of your database server
-* &lt;DB&gt;: the name of your database
-* &lt;SCHEMA&gt;: the database schema to store the database tables at
-* &lt;PREFIX&gt;: a prefix for the database tables
-* &lt;USER&gt;: the name of the user who has access (can generate tables and write into them) the database
-* &lt;PASSWD&gt;: the password of the user
-* &lt;FILE&gt;: the name of the OSM XML file that shall be imported.
+* _&lt;HOST&gt;_: the name of your database server
+* _&lt;DB&gt;_: the name of your database
+* _&lt;SCHEMA&gt;_: the database schema to store the database tables at
+* _&lt;PREFIX&gt;_: a prefix for the database tables
+* _&lt;USER&gt;_: the name of the user who has access (can generate tables and write into them) the database
+* _&lt;PASSWD&gt;_: the password of the user
+* _&lt;FILE&gt;_: the name of the OSM XML file that shall be imported.
 
 The tool reads the OSM nodes, ways, and relations and stores them into generated database tables. The generated database tables are:
-* &lt;PREFIX&gt;_member: an OSM relation member (rid - relation id, elemid - the element id, type - the element's type as text, role - the element's role as text, idx - the element's index)
+* <i>&lt;PREFIX&gt;</i>_member: an OSM relation member (rid - relation id, elemid - the element id, type - the element's type as text, role - the element's role as text, idx - the element's index)
 * &lt;PREFIX&gt;_node: an OSM node (id, pos - the position in WGS84)
 * &lt;PREFIX&gt;_ntag: a node attribute (id, k - key as text, v - value as text)
 * &lt;PREFIX&gt;_rel: an OSM relation (id)
