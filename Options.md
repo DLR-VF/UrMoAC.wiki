@@ -58,6 +58,7 @@ Please note that some options may be defined using an abbreviation; non-abbrevia
 | --pt-boundary _&lt;BOUNDARY_SOURCE&gt;_ | N/A (optional) | Defines the data source of the boundary for the PT offer. |
 | --date _&lt;DATE&gt;_ | N/A (optional) | The date for which the accessibilities shall be computed. |
 | --entrainment _&lt;ENTRAINMENT_SOURCE&gt;_<br>-e _&lt;ENTRAINMENT_SOURCE&gt;_ | N/A (optional) | Data source for entrainment description. |
+| --pt-restriction _&lt;CARRIERS&gt;_ | N/A (optional) | A list of carriers that shall be loaded (all are loaded if not given). |
 
 # Output Options
 | Option  | Default | Explanation |
