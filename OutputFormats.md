@@ -1,11 +1,11 @@
 UrMoAC generates different types of results, to be exact, the following ones:
-* O/D output: a simple output that gives the main measures for each origin(area)/destination(area)
-* extended O/D output: includes some additional measures, such as the average velocity, consumed energy in kcal, the average price, access and egress times, some public transport etc., see below
-* O/D statistics output: this output extends the plain O/D output by some statistical measures, such as the mean, median, min and may values and their 15 percentiles
-* PT (public transport) output: this output gives some measures concerning PT trips
-* Interchanges output: this output gives some measures about using interchanges
-* Edge Use output: here, the usage of edges in the given network is measured
-* Direct output: for each O/D pair, the complete path including the geometry is given.
+* **O/D output**: a simple output that gives the main measures for each origin(area)/destination(area)
+* **extended O/D output**: includes some additional measures, such as the average velocity, consumed energy in kcal, the average price, access and egress times, some public transport etc., see below
+* **O/D statistics output**: this output extends the plain O/D output by some statistical measures, such as the mean, median, min and may values and their 15 percentiles
+* **PT (public transport) output**: this output gives some measures concerning PT trips
+* **Interchanges output**: this output gives some measures about using interchanges
+* **Edge Use output**: here, the usage of edges in the given network is measured
+* **Direct output**: for each O/D pair, the complete path including the geometry is given.
 
 Currently, writing to a database or writing to a file is supported. They are defined as follows:
 * when writing to a file, _&lt;OUTPUT&gt;_ is defined as: file;_&lt;FILENAME&gt;_
