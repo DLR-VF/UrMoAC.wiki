@@ -1,5 +1,21 @@
 UrMoAC generates different types of results, to be exact, the following ones:
-* O/D output: a simple
+* O/D output: a simple output that gives the main measures for each origin(area)/destination(area)
+* extended O/D output: includes some additional measures, such as the average velocity, consumed energy in kcal, the average price, access and egress times, some public transport etc., see below
+* O/D statistics output: this output extends the plain O/D output by some statistical measures, such as the mean, median, min and may values and their 15 percentiles
+* PT (public transport) output: this output gives some measures concerning PT trips
+* Interchanges output: this output gives some measures about using interchanges
+* Edge Use output: here, the usage of edges in the given network is measured
+* Direct output: for each O/D pair, the complete path including the geometry is given.
+
+Currently, writing to a database or writing to a file is supported. They are defined as follows:
+* when writing to a file, _&lt;OUTPUT&gt;_ is defined as: file;_&lt;FILENAME&gt;_
+* when generating a table, _&lt;OUTPUT&gt;_ is defined as: db;_&lt;DB_HOST&gt;_;_&lt;SCHEMA.TABLE&gt;_;_&lt;USER&gt;_;_&lt;PASSWORD&gt;_
+
+Some notes:
+* Most of the outputs include the fields fid (ID of the source) and sid (ID of the destination); in case aggregation areas are loaded, the IDs of the individual sources/destinations are replaced by the ID of the aggregation area they belong to
+* If no aggregation area, the fields (avg_*) contain the distinct, unaggregated and not averaged measures between a source and a destination
+* Some of the outputs are in a mature state and should be very reliable; some specific outputs may be not yet completly verified
+* **Attention!**: some of the outputs are very verbose! You may easily end up with some outputs of several GB when not using them with care!
 
 The outputs are described in-depth in the following.
 
@@ -39,7 +55,7 @@ The generated database table has the following format:
 | avg_init_waiting_time | real | The average initial waiting time for the first public transport connection |
 | avg_pt_tt| real | The average time spent in public transport |
 | avg_pt_interchange_time | real | The average time needed to change between different public transport lines |
-| modes| text | The used modes |
+| modes | text | The used modes |
 
 # O/D output statistics
 This output is enabled using the option --stat-nm-output _&lt;OUTPUT&gt;_.
