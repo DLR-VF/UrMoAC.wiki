@@ -2,7 +2,6 @@
 * weighting methods, including formulas
 * entrainment
 * Tutorials
-* OutputFormats
 * network prunning
 * aggregation, including prunning
 * Formats description
