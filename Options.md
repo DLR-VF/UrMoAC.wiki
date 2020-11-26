@@ -9,6 +9,7 @@ Please note that some options may be defined using an abbreviation; non-abbrevia
 | --from _&lt;OBJECT_SOURCE&gt;_<br>-f _&lt;OBJECT_SOURCE&gt;_ | N/A (mandatory) | Defines the data source of origins. |
 | --to _&lt;OBJECT_SOURCE&gt;_<br>-t _&lt;OBJECT_SOURCE&gt;_ | N/A (mandatory) | Defines the data source of destinations. |
 | --net _&lt;NET_SOURCE&gt;_<br>-n _&lt;NET_SOURCE&gt;_ | N/A (mandatory) | Defines the road network to load. |
+| --mode _['passenger', 'foot', 'bicycle']_ | N/A (mandatory) | The mode to use. |
 | --from-agg _&lt;OBJECT_SOURCE&gt;_ | N/A (optional) | Defines the data source of origin aggregation areas. |
 | --to-agg _&lt;OBJECT_SOURCE&gt;_ | N/A (optional) | Defines the data source of destination aggregation areas. |
 | --pt _&lt;GTFS_TABLES_PREFIX&gt;_<br>-p _&lt;GTFS_TABLES_PREFIX&gt;_ | N/A (optional) | Defines the GTFS-based public transport representation. |
@@ -36,7 +37,6 @@ Please note that some options may be defined using an abbreviation; non-abbrevia
 | ---- | ---- | ---- |
 | --time _&lt;TIMES&gt;_ | N/A (mandatory) | The time the trips start at in seconds. |
 | --date _&lt;DATE&gt;_ | N/A (optional) | The date for which the accessibilities shall be computed. |
-| --mode _['passenger', 'foot', 'bicycle']_ | N/A (mandatory) | The mode to use. |
 | --max-number _&lt;INTEGER&gt;_ | N/A (optional) | The maximum number of destinations to visit. |
 | --max-distance _&lt;DOUBLE&gt;_ | N/A (optional) | The maximum distance to check. |
 | --max-tt _&lt;DOUBLE&gt;_ | N/A (optional) | The maximum travel time to check. |
