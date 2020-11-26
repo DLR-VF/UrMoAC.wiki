@@ -15,6 +15,7 @@ Please note that some options may be defined using an abbreviation; non-abbrevia
 | --pt _&lt;GTFS_TABLES_PREFIX&gt;_<br>-p _&lt;GTFS_TABLES_PREFIX&gt;_ | N/A (optional) | Defines the GTFS-based public transport representation. |
 | --traveltimes _&lt;TT_SOURCE&gt;_ | N/A (optional) | Defines the data source of traveltimes. |
 | --epsg _&lt;EPSG_NUMBER&gt;_ | N/A (mandatory) | The EPSG projection to use. |
+| --time _&lt;TIMES&gt;_ | N/A (mandatory) | The time the trips start at in seconds. |
 
 ## Input Adaptation
 | Option  | Default | Explanation |
@@ -35,7 +36,6 @@ Please note that some options may be defined using an abbreviation; non-abbrevia
 # Routing Options
 | Option  | Default | Explanation |
 | ---- | ---- | ---- |
-| --time _&lt;TIMES&gt;_ | N/A (mandatory) | The time the trips start at in seconds. |
 | --date _&lt;DATE&gt;_ | N/A (optional) | The date for which the accessibilities shall be computed. |
 | --max-number _&lt;INTEGER&gt;_ | N/A (optional) | The maximum number of destinations to visit. |
 | --max-distance _&lt;DOUBLE&gt;_ | N/A (optional) | The maximum distance to check. |
