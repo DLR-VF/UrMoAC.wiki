@@ -4,7 +4,7 @@ UrMoAC generates different types of results, to be exact, the following ones:
 The outputs are described in-depth in the following.
 
 # O/D output
-This output is enabled using the --!!! option.
+This output is enabled using the option --nm-output _&lt;OUTPUT&gt;_ (-o _&lt;OUTPUT&gt;_ for short).
 The generated database table has the following format:
 
 | Column Name | Type | Content |
@@ -17,7 +17,7 @@ The generated database table has the following format:
 | avg_value | real| The average value of the collected destinations |
 
 # extended O/D output
-This output is enabled using the --!!! option.
+This output is enabled using the option --ext-nm-output _&lt;OUTPUT&gt;_.
 The generated database table has the following format:
 
 | Column Name | Type | Content |
@@ -37,10 +37,12 @@ The generated database table has the following format:
 | avg_egress | real | The average egress time!!! |
 | avg_waiting_time | real | The average waiting time for the next public transport connection |
 | avg_init_waiting_time | real | The average initial waiting time for the first public transport connection |
+| avg_pt_tt| real | The average time spent in public transport |
 | avg_pt_interchange_time | real | The average time needed to change between different public transport lines |
+| modes| text | The used modes |
 
 # O/D output statistics
-This output is enabled using the --!!! option.
+This output is enabled using the option --stat-nm-output _&lt;OUTPUT&gt;_.
 The generated database table has the following format:
 
 | Column Name | Type | Content |
@@ -86,7 +88,7 @@ The generated database table has the following format:
 | p85_co2 | real | The 85 percentile of the CO2 emissions emitted when travelling from the origin(s) to the destination(s) |
 
 # Public Transport output
-This output is enabled using the --!!! option.
+This output is enabled using the option --pt-output _&lt;OUTPUT&gt;_.
 The generated database table has the following format:
 
 | Column Name | Type | Content |
@@ -102,13 +104,13 @@ The generated database table has the following format:
 | avg_pt_distance | real | The average distance spent in public transport when travelling from the origin(s) to the destination(s) |
 | avg_pt_tt | real | The average travel time in public transport when travelling from the origin(s) to the destination(s) |
 | avg_num_interchanges | real | The average number of interchanges when travelling from the origin(s) to the destination(s) |
-| avg_weighting_time!!! | real | The average time spent on waiting for the next public transport carrier when travelling from the origin(s) to the destination(s) |
-| avg_init_weighting_time !!! | real | The average time spent on waiting for the first public transport carrier when travelling from the origin(s) to the destination(s) |
+| avg_waiting_time | real | The average time spent on waiting for the next public transport carrier when travelling from the origin(s) to the destination(s) |
+| avg_init_waiting_time | real | The average time spent on waiting for the first public transport carrier when travelling from the origin(s) to the destination(s) |
 | avg_num | real | The average number of collected destination(s) |
 | avg_value | real | The average value of the collected destination(s) |
 
 # Interchanges output
-This output is enabled using the --!!! option.
+This output is enabled using the option --interchanges-output _&lt;OUTPUT&gt;_.
 The generated database table has the following format:
 
 | Column Name | Type | Content |
@@ -122,7 +124,7 @@ The generated database table has the following format:
 | tt | real | The average travel time needed for these interchanges |
 
 # Edge Use output
-This output is enabled using the --!!! option.
+This output is enabled using the option --edges-output _&lt;OUTPUT&gt;_.
 The generated database table has the following format:
 
 | Column Name | Type | Content |
@@ -131,9 +133,11 @@ The generated database table has the following format:
 | sid | bigint | The ID of the destination object |
 | eid | text | The id of the described edge |
 | num | real | The number of times this edge was used |
+| srcweight | real | The sum of the sources' that used this road weights |
+| normed | real | The number of times this edge was used normed by the sources weight |
 
 # Direct output
-This output is enabled using the --!!! option.
+This output is enabled using the option --direct-output _&lt;OUTPUT&gt;_.
 The generated database table has the following format:
 
 | Column Name | Type | Content |
@@ -143,16 +147,8 @@ The generated database table has the following format:
 | line | text | The ID of the line used to pass this edge |
 | mode | text | The mode used to pass this edge |
 | tt | real | The travel time needed to pass this edge |
-| node | text | The node !!! |
+| node | text | The ID of the current node |
 | idx | text | The index of this element within this route |
 | geom | PostGIS LINESTRING | The shape of this edge |
 
-# Direct output
-This output is enabled using the --!!! option.
-The generated database table has the following format:
 
-| Column Name | Type | Content |
-| ---- | ---- | ---- |
-| gid | bigint | The ID origin/destination |
-| rid | varchar(40) | The ID of the edge this origin/destination is attached to |
-| pos!!! | PostGIS LINESTRING | The line between the origin/destination and the edge as a geometry |
