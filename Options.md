@@ -65,6 +65,8 @@ Please note that some options may be defined using an abbreviation; non-abbrevia
 | --edges-output _&lt;OUTPUT&gt;_<br>-e _&lt;OUTPUT&gt;_ | N/A (optional) | Defines the edges output. |
 | --pt-output _&lt;OUTPUT&gt;_ | N/A (optional) | Defines the public transport output. |
 | --direct-output _&lt;OUTPUT&gt;_<br>-d _&lt;OUTPUT&gt;_ | N/A (optional) | Defines the direct output. |
+| --origins-to-road-output _&lt;OUTPUT&gt;_ | N/A (optional) | Defines output of the mapping between from-objects to the road. |
+| --destinations-to-road-output _&lt;OUTPUT&gt;_ | N/A (optional) | Defines output of the mapping between to-objects to the road. |
 | --dropprevious | N/A (optional) | When set, previous output with the same name is replaced. |
 
 # Reporting Options
