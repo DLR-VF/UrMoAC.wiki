@@ -20,40 +20,44 @@ Please note that some options may be defined using an abbreviation; non-abbrevia
 ## Input Adaptation
 | Option  | Default | Explanation |
 | ---- | ---- | ---- |
+| --from-filter _&lt;FILTER&gt;_<br>-F _&lt;FILTER&gt;_ | N/A (optional) | Defines a filter for origins to load. |
 | --from.id _&lt;COLUMN_NAME&gt;_ | N/A (optional) | Defines the column name of the origins' ids. |
-| --to.id _&lt;COLUMN_NAME&gt;_ | N/A (optional) | Defines the column name of the destinations' ids. |
 | --from.geom _&lt;COLUMN_NAME&gt;_ | N/A (optional) | Defines the column name of the origins' geometries. |
+| --to-filter _&lt;FILTER&gt;_<br>-T _&lt;FILTER&gt;_ | N/A (optional) | Defines a filter for destinations to load. |
+| --to.id _&lt;COLUMN_NAME&gt;_ | N/A (optional) | Defines the column name of the destinations' ids. |
 | --to.geom _&lt;COLUMN_NAME&gt;_ | N/A (optional) | Defines the column name of the destinations' geometries. |
 | --from-agg.id _&lt;COLUMN_NAME&gt;_ | N/A (optional) | Defines the column name of the origins aggregations' ids. |
-| --to-agg.id _&lt;COLUMN_NAME&gt;_ | N/A (optional) | Defines the column name of the origins aggregations' ids. |
 | --from-agg.geom _&lt;COLUMN_NAME&gt;_ | N/A (optional) | Defines the column name of the origins aggregations' geometries. |
+| --to-agg.id _&lt;COLUMN_NAME&gt;_ | N/A (optional) | Defines the column name of the origins aggregations' ids. |
 | --to-agg.geom _&lt;COLUMN_NAME&gt;_ | N/A (optional) | Defines the column name of the destination aggregations' geometries. |
-| --from-filter _&lt;FILTER&gt;_<br>-F _&lt;FILTER&gt;_ | N/A (optional) | Defines a filter for origins to load. |
-| --to-filter _&lt;FILTER&gt;_<br>-T _&lt;FILTER&gt;_ | N/A (optional) | Defines a filter for destinations to load. |
 | --subnets | N/A (optional) | When set, unconnected network parts are not removed. |
-| --pt-boundary _&lt;BOUNDARY_SOURCE&gt;_ | N/A (optional) | Defines the data source of the boundary for the PT offer. |
+
+# Weighting Options
+| Option  | Default | Explanation |
+| ---- | ---- | ---- |
+| --weight _&lt;FIELD&gt;_<br>-W _&lt;FIELD&gt;_ | N/A (optional) | An optional weighting attribute for the origins. |
+| --variable _&lt;FIELD&gt;_<br>-V _&lt;FIELD&gt;_ | N/A (optional) | An optional destinations' variable to collect. |
+| --threads _&lt;INTEGER&gt;_ | N/A (optional) | The number of threads to use. |
 
 # Routing Options
 | Option  | Default | Explanation |
 | ---- | ---- | ---- |
-| --date _&lt;DATE&gt;_ | N/A (optional) | The date for which the accessibilities shall be computed. |
 | --max-number _&lt;INTEGER&gt;_ | N/A (optional) | The maximum number of destinations to visit. |
 | --max-distance _&lt;DOUBLE&gt;_ | N/A (optional) | The maximum distance to check. |
 | --max-tt _&lt;DOUBLE&gt;_ | N/A (optional) | The maximum travel time to check. |
 | --max-variable-sum _&lt;DOUBLE&gt;_ | N/A (optional) | The maximum sum of variable's values to collect. |
 | --shortest | N/A (optional) | Searches only one destination per origin. |
-| --entrainment _&lt;ENTRAINMENT_SOURCE&gt;_<br>-e _&lt;ENTRAINMENT_SOURCE&gt;_ | N/A (optional) | Data source for entrainment description. |
+| --requirespt | N/A (optional) | When set, only information that contains a PT part are stored. |
 | --measure ['tt_mode', 'price_tt', 'interchanges_tt', 'maxinterchanges_tt'] | N/A (optional) | The measure to use during the routing. |
 | --measure-param1 _&lt;DOUBLE&gt;_ | N/A (optional) | The parameter for the first routing measure's variable. |
-| --measure-param2 _&lt;DOUBLE&gt;_ | N/A (optional) | The parameter for the first routing measure's variable. |
+| --measure-param2 _&lt;DOUBLE&gt;_ | N/A (optional) | The parameter for the second routing measure's variable. |
 
-# Computation Options
+## Public Transport Options
 | Option  | Default | Explanation |
 | ---- | ---- | ---- |
-| --weight _&lt;FIELD&gt;_<br>-W _&lt;FIELD&gt;_ | N/A (optional) | An optional weighting attribute for the origins. |
-| --variable _&lt;FIELD&gt;_<br>-V _&lt;FIELD&gt;_ | N/A (optional) | An optional destinations' variable to collect. |
-| --requirespt | N/A (optional) | When set, only information that contains a PT part are stored. |
-| --threads _&lt;INTEGER&gt;_ | N/A (optional) | The number of threads to use. |
+| --pt-boundary _&lt;BOUNDARY_SOURCE&gt;_ | N/A (optional) | Defines the data source of the boundary for the PT offer. |
+| --date _&lt;DATE&gt;_ | N/A (optional) | The date for which the accessibilities shall be computed. |
+| --entrainment _&lt;ENTRAINMENT_SOURCE&gt;_<br>-e _&lt;ENTRAINMENT_SOURCE&gt;_ | N/A (optional) | Data source for entrainment description. |
 
 # Output Options
 | Option  | Default | Explanation |
