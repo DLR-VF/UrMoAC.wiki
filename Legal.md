@@ -18,6 +18,7 @@ Authors (in the order of appearance):
 - [Alain Schengen](https://github.com/motaa) (gui, implementation)
 
 Co-authors and Users:
+
 - Benjamin Heldt (requirements, evaluation)
 - Jan Weschke (requirements, evaluation)
 
