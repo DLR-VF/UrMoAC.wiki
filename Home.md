@@ -1,4 +1,4 @@
-# [https://raw.githubusercontent.com/DLR-VF/UrMoAC/master/logo.png] UrMoAC
+# ![https://raw.githubusercontent.com/DLR-VF/UrMoAC/master/logo.png](logo) UrMoAC
 
 "Urban Mobility Accessibility Computer" or "UrMoAC" is a tool for computing accessibility measures, supporting aggregation, variable limits, and intermodality. It is a scientific tool.
 
