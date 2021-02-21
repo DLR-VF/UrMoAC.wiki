@@ -1,6 +1,7 @@
 Below, you may find an explanation about how to use UrMoAC.
 
-In short: 
+In short:
+
 * UrMoAC is run on the [command line](https://en.wikipedia.org/wiki/Command-line_interface). This means, on Windows, you have to open cmd.exe. You should know how to open a terminal if you are working on Linux.
 * UrMoAC is written in [Java](https://java.com/). You need at least a [Java](https://java.com/) interpreter (JRE - Java Runtime Environment) to run it.
 * Some of the supporting [import scripts](ImportScripts) are written in [Python](https://www.python.org/). You need [Python](https://www.python.org/) in version v2.7 to run them.
