@@ -1,4 +1,4 @@
-* [About](About)
+* [Home](Home)
 * [Installation](Installation)
 * [Usage](Usage)
   * [Input Data Formats](InputDataFormats)
