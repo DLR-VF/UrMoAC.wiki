@@ -19,6 +19,7 @@ Authors (in the order of appearance):
 
 Co-authors and Users:
 * Benjamin Heldt (requirements, evaluation)
+* Jan Weschke (requirements, evaluation)
 
 # Libraries
 UrMoAC uses some external libraries, namely:
