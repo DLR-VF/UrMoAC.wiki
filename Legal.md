@@ -1,14 +1,14 @@
 Please find some legality information below.
 
-# Support 
+## Support
 Please note that we cannot offer any support beyond a co-development or application within projects.
 
 If you find something not explained properly or if you have found a bug, please let us know. We are as well open to evaluate new possibilities for applying this tool, so don't hesitate to contact us in such cases.
 
-# Contributing
+## Contributing
 We do not have any formal guidelines for extending the tool. Just drop us a mail if you want to have your changes being included.
 
-# Credits
+## Credits
 The tool was written within the scope of the project "Urbane Mobilität", financed by and performed at the [German Aerospace Center](http://www.dlr.de). The tool was written by staff members of the [Institute of Transport Research](http://www.dlr.de/ivf).
 
 Authors (in the order of appearance):
@@ -22,7 +22,7 @@ Co-authors and Users:
 - Benjamin Heldt (requirements, evaluation)
 - Jan Weschke (requirements, evaluation)
 
-# Libraries
+## Libraries
 UrMoAC uses some external libraries, namely:
 
 | Library | Purpose | Licence |
