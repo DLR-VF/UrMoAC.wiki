@@ -8,6 +8,10 @@ To build the documentation start the script "build_docs.py" located in the proje
 
 ```pip install mkdocs```
 
+Additionally, you need [material for mkdocs](https://squidfunk.github.io/mkdocs-material/). Install material for mkdocs using
+
+```pip install mkdocs-material```
+
 The script will download the wiki, will build the docs and start the server.
 
 The documentation is then available at http://127.0.0.1:8000/
