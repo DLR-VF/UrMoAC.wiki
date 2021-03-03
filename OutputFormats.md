@@ -20,7 +20,7 @@ Some notes:
 
 The outputs are described in-depth in the following.
 
-# O/D output
+## O/D output
 This output is enabled using the option --nm-output _&lt;OUTPUT&gt;_ (-o _&lt;OUTPUT&gt;_ for short).
 The generated database table has the following format:
 
@@ -33,7 +33,7 @@ The generated database table has the following format:
 | avg_num | real| The average number of collected destinations |
 | avg_value | real| The average value of the collected destinations |
 
-# extended O/D output
+## extended O/D output
 This output is enabled using the option --ext-nm-output _&lt;OUTPUT&gt;_.
 The generated database table has the following format:
 
@@ -58,7 +58,7 @@ The generated database table has the following format:
 | avg_pt_interchange_time | real | The average time needed to change between different public transport lines |
 | modes | text | The used modes |
 
-# O/D output statistics
+## O/D output statistics
 This output is enabled using the option --stat-nm-output _&lt;OUTPUT&gt;_.
 The generated database table has the following format:
 
@@ -104,7 +104,7 @@ The generated database table has the following format:
 | p85_price | real | The 85 percentile of the prices of travelling from the origin(s) to the destination(s) |
 | p85_co2 | real | The 85 percentile of the CO2 emissions emitted when travelling from the origin(s) to the destination(s) |
 
-# Public Transport output
+## Public Transport output
 This output is enabled using the option --pt-output _&lt;OUTPUT&gt;_.
 The generated database table has the following format:
 
@@ -126,7 +126,7 @@ The generated database table has the following format:
 | avg_num | real | The average number of collected destination(s) |
 | avg_value | real | The average value of the collected destination(s) |
 
-# Interchanges output
+## Interchanges output
 This output is enabled using the option --interchanges-output _&lt;OUTPUT&gt;_.
 The generated database table has the following format:
 
@@ -140,7 +140,7 @@ The generated database table has the following format:
 | num | bigint | The number of interchanges of this type |
 | tt | real | The average travel time needed for these interchanges |
 
-# Edge Use output
+## Edge Use output
 This output is enabled using the option --edges-output _&lt;OUTPUT&gt;_.
 The generated database table has the following format:
 
@@ -153,7 +153,7 @@ The generated database table has the following format:
 | srcweight | real | The sum of the sources' that used this road weights |
 | normed | real | The number of times this edge was used normed by the sources weight |
 
-# Direct output
+## Direct output
 This output is enabled using the option --direct-output _&lt;OUTPUT&gt;_.
 The generated database table has the following format:
 
