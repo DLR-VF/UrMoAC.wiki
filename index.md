@@ -26,6 +26,7 @@ The tool has been developed at the [Institute of Transport Research](http://www.
 
 Its methods are comprehensively described in [[1]](Bibliography#1), yet this document might be outdated. We hope to include further documentation at these pages.
 
+Please note that this documentation describes the github-version (master branch) of this tool. It may differ from the past release. We highly advice you to use one of the past releases. A documentation should be included.
 
 
 
