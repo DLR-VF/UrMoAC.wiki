@@ -1,16 +1,16 @@
 Please notice that at first, you need a running PostgreSQL database with PostGIS extensions.
 
-# Importing Shapefiles
+## Importing Shapefiles
 Importing shapefiles is done using the tools brought by PostgreSQL:
 
 ```shp2pgsql -s <SRID> -W <ENCODING> <SHAPEFILE> | psql -h <HOST> -d <DBNAME> -U <USERNAME>```
 
-# Importing [OpenStreetMap](http://www.openstreetmap.org)
+## Importing [OpenStreetMap](http://www.openstreetmap.org)
 We assume you have downloaded the area of your interest as a plain OSM XML file. Other formats are currently not supported.
 
 In a first step, you have to write this data into a database. This is done using the script "[osm2db.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osm2db.py)". Then, you probably want to build a road network from this data. This is done using the script "[osmdb_buildWays.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osmdb_buildWays.py)".
 
-## Importing [OpenStreetMap](http://www.openstreetmap.org) into the database
+### Importing [OpenStreetMap](http://www.openstreetmap.org) into the database
 The purpose of the [osm2db.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osm2db.py) tool is to store the contents of a given OSM XML file into a PostGIS-enabled PostgreSQL database.
 
 The [osm2db.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osm2db.py) tool gets two parameter on the command line:
@@ -39,7 +39,7 @@ The tool reads the OSM nodes, ways, and relations and stores them into generated
 * <i>&lt;PREFIX&gt;</i>_way: an OSM way (id, refs - list of geometry node ids)
 * <i>&lt;PREFIX&gt;</i>_wtag: a way attribute (id, k - key as text, v - value as text)
 
-## Building the road network from [OpenStreetMap](http://www.openstreetmap.org) data
+### Building the road network from [OpenStreetMap](http://www.openstreetmap.org) data
 After inserting the data into the database using [osm2db.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osm2db.py), you may extract/build the transport network using this data. This is done using the [osmdb_buildWays.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osmdb_buildWays.py) script. It reads the imported OSM data and builds a database table that matches the road network representation used by UrMoAC. The generated database table is called "&lt;PREFIX&gt;_network".
 
 The call is:
@@ -54,7 +54,7 @@ Where:
 * _&lt;USER&gt;_: the name of the user who has access (can generate tables and write into them) the database
 * _&lt;PASSWD&gt;_: the password of the user
 
-## Using [OpenStreetMap](http://www.openstreetmap.org) data to build tables of certain structures
+### Using [OpenStreetMap](http://www.openstreetmap.org) data to build tables of certain structures
 The script [osmdb_buildStructures.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osmdb_buildStructures.py) builds a database table that can be used to read sources / destinations from by parsing the contents of an OSM representation imported using [osm2db.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osm2db.py).
 
 Some structures can be represented in different ways within [OpenStreetMap](http://www.openstreetmap.org). The script [osmdb_buildStructures.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osmdb_buildStructures.py) tries to offer a simple way to gather the information about all instances of specific structures and store them into a single table, independent to their original representation within [OpenStreetMap](http://www.openstreetmap.org).
@@ -92,7 +92,7 @@ Currently, the following definition files are available:
 
 [osmdb_buildStructures.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osmdb_buildStructures.py) is currently under development and experimental.
 
-# Importing [GTFS](https://developers.google.com/transit/gtfs/)
+## Importing [GTFS](https://developers.google.com/transit/gtfs/)
 If accessibilities for using public transport shall be computed, UrMoAC requires the representation of the public transport offer within the region in form of [GTFS](https://developers.google.com/transit/gtfs/) data. [GTFS](https://developers.google.com/transit/gtfs/) data comes as text files. For using it with UrMoAC, it has to be imported into the database. The script [importGTFS.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/importGTFS.py) does this.
 
 [importGTFS.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/importGTFS.py) is called like the other UrMoAC import scripts:
