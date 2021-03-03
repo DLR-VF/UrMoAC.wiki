@@ -6,8 +6,8 @@
   * compress it as "site.zip"
 
 * build the release on github
-  * the tag should be the current semantic version (&gt;VERSION&lt;)
-  * the name should be "UrMoAC-&gt;VERSION&lt;"
+  * the tag should be the current semantic version (&lt;VERSION&gt;)
+  * the name should be "UrMoAC-&lt;VERSION&gt;"
   * add some notes about what has been changed
 
 
