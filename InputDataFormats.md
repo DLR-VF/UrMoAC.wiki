@@ -1,6 +1,6 @@
 UrMoAC reads information about the sources, destinations, aggregation areas, the road network, the public transport system, as well as entrainment options from a database. Below, you may find the definitions of the data formats used for these data types.
 
-# Sources and Destinations
+## Sources and Destinations
 Usually, single buildings or other infrastructure (e.g., shops, work places, public transport halts) are used as sources and destinations for computing accessibility measures when using UrMoAC. You may, for example, think about computing the accessibility to the next public transport halt. In this case, you would have single buildings as sources and public transport halts as destinations.
 
 A source or destination is represented using the following attributes:
@@ -13,7 +13,7 @@ A source or destination is represented using the following attributes:
 
 Please note that currently, UrMoAC uses the centroid of a given geometry as the respectively starting / ending position. This means, the geometry of a source or destination is arbitrary as long as it can be converted into a point using the PostGIS-function "ST_Centroid".
 
-# Aggregation Areas
+## Aggregation Areas
 UrMoAC can aggregate the results by variable areas that are read from the database. The aggregation can be applied for the sources, the destinations, or both.
 
 An aggregation area is represented using the following attributes:
@@ -23,7 +23,7 @@ An aggregation area is represented using the following attributes:
 | gid | int/long | Names the area |
 | the_geom | PostGIS-Polygon | Defines the area's shape |
 
-# Road Network
+## Road Network
 The road network is used to route between sources and destinations, taking into regard the maximum allowed speed as well as mode-related restrictions. UrMoAC uses an own road network database representation.
 
 A road network is defined by the roads it consists of, and each road is represented using the following attributes:
@@ -42,7 +42,7 @@ A road network is defined by the roads it consists of, and each road is represen
 
 We usually use road networks from [OpenStreetMap](http://www.openstreetmap.org). A [tool for importing them](ImportScripts) is supported.
 
-# Speed Time Lines
+## Speed Time Lines
 The average travel time when riding a vehicle depends on the current situation on the roads. Thereby, it is not sufficient to use the maximum allowed velocity. Instead, one should as well load speed time lines. Each entry in this data describes the average/current/maximum velocity at a road for a certain time span.
 
 A speed time line entry consists of the following data:
@@ -56,7 +56,7 @@ A speed time line entry consists of the following data:
 
 We use the [edge-based traffic measures](https://sumo.dlr.de/wiki/Simulation/Output/Lane-_or_Edge-based_Traffic_Measures) output from [SUMO](http://sumo.dlr.de) for obtaining the speed time lines of a road network. A [tool for importing them](ImportScripts) is supported.
 
-# Entrainment Definitions
+## Entrainment Definitions
 There are different rules for entraining own mobility options within public transport. E.g., it is allowed to take a bike on board of a city rail (S-Bahn) and metro (U-Bahn) as well as of a tram in Berlin, but not allowed to take it into a bus. The entrainment table contains entrainment possibilities.
 
 The definition of an entrainment possibility consists of the following data:
