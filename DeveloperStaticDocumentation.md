@@ -1,4 +1,4 @@
-=Creating a static documentation=
+# Creating a static documentation
 
 Each version should include a matching documentation.
 
