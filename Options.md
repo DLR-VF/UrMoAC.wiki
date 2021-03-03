@@ -2,8 +2,8 @@ Below, you may find the command line options the tool uses, sorted by their scop
 
 Please note that some options may be defined using an abbreviation; non-abbreviated option names start with '--`'; abbreviated option names are only one character long and start with '-'.
 
-# Input Options
-## Basic Definitions
+## Input Options
+### Basic Definitions
 | Option  | Default | Explanation |
 | ---- | ---- | ---- |
 | --from _&lt;OBJECT_SOURCE&gt;_<br>-f _&lt;OBJECT_SOURCE&gt;_ | N/A (mandatory) | Defines the data source of origins. |
@@ -17,7 +17,7 @@ Please note that some options may be defined using an abbreviation; non-abbrevia
 | --epsg _&lt;EPSG_NUMBER&gt;_ | N/A (mandatory) | The EPSG projection to use. |
 | --time _&lt;TIMES&gt;_ | N/A (mandatory) | The time the trips start at in seconds. |
 
-## Input Adaptation
+### Input Adaptation
 | Option  | Default | Explanation |
 | ---- | ---- | ---- |
 | --from-filter _&lt;FILTER&gt;_<br>-F _&lt;FILTER&gt;_ | N/A (optional) | Defines a filter for origins to load. |
@@ -32,14 +32,14 @@ Please note that some options may be defined using an abbreviation; non-abbrevia
 | --to-agg.geom _&lt;COLUMN_NAME&gt;_ | N/A (optional) | Defines the column name of the destination aggregations' geometries. |
 | --subnets | N/A (optional) | When set, unconnected network parts are not removed. |
 
-# Weighting Options
+## Weighting Options
 | Option  | Default | Explanation |
 | ---- | ---- | ---- |
 | --weight _&lt;FIELD&gt;_<br>-W _&lt;FIELD&gt;_ | N/A (optional) | An optional weighting attribute for the origins. |
 | --variable _&lt;FIELD&gt;_<br>-V _&lt;FIELD&gt;_ | N/A (optional) | An optional destinations' variable to collect. |
 | --threads _&lt;INTEGER&gt;_ | N/A (optional) | The number of threads to use. |
 
-# Routing Options
+## Routing Options
 | Option  | Default | Explanation |
 | ---- | ---- | ---- |
 | --max-number _&lt;INTEGER&gt;_ | N/A (optional) | The maximum number of destinations to visit. |
@@ -52,7 +52,7 @@ Please note that some options may be defined using an abbreviation; non-abbrevia
 | --measure-param1 _&lt;DOUBLE&gt;_ | N/A (optional) | The parameter for the first routing measure's variable. |
 | --measure-param2 _&lt;DOUBLE&gt;_ | N/A (optional) | The parameter for the second routing measure's variable. |
 
-## Public Transport Options
+### Public Transport Options
 | Option  | Default | Explanation |
 | ---- | ---- | ---- |
 | --pt-boundary _&lt;BOUNDARY_SOURCE&gt;_ | N/A (optional) | Defines the data source of the boundary for the PT offer. |
@@ -60,7 +60,7 @@ Please note that some options may be defined using an abbreviation; non-abbrevia
 | --entrainment _&lt;ENTRAINMENT_SOURCE&gt;_<br>-e _&lt;ENTRAINMENT_SOURCE&gt;_ | N/A (optional) | Data source for entrainment description. |
 | --pt-restriction _&lt;CARRIERS&gt;_<br>-P _&lt;CARRIERS&gt;_ | N/A (optional) | A list of carriers that shall be loaded (all are loaded if not given). |
 
-# Output Options
+## Output Options
 | Option  | Default | Explanation |
 | ---- | ---- | ---- |
 | --nm-output _&lt;OUTPUT&gt;_<br>-o _&lt;OUTPUT&gt;_ | N/A (optional) | Defines the n:m output. |
@@ -74,7 +74,7 @@ Please note that some options may be defined using an abbreviation; non-abbrevia
 | --destinations-to-road-output _&lt;OUTPUT&gt;_ | N/A (optional) | Defines output of the mapping between to-objects to the road. |
 | --dropprevious | N/A (optional) | When set, previous output with the same name is replaced. |
 
-# Reporting Options
+## Reporting Options
 | Option  | Default | Explanation |
 | ---- | ---- | ---- |
 | --verbose<br>-v | N/A (optional) | Prints what is being done. |
