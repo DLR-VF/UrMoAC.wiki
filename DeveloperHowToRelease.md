@@ -9,5 +9,6 @@
   * the tag should be the current semantic version (&lt;VERSION&gt;)
   * the name should be "UrMoAC-&lt;VERSION&gt;"
   * add some notes about what has been changed
+  * add the compressed docs to the release
 
 
