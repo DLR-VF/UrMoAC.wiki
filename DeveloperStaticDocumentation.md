@@ -1,4 +1,5 @@
 =Creating a static documentation=
+
 Each version should include a matching documentation.
 
 Currently, the documentation is built from the github-wiki using [MkDocs](https://www.mkdocs.org/).
