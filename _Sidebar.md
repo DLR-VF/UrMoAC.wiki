@@ -6,6 +6,8 @@
   * [Options](Options)
   * [Output Formats](OutputFormats)
 * [Tutorials](Tutorials) (incomplete)
+* [Methods](Methods) (incomplete)
+  * [Mapping](MappingToNet)
 * [Legal](Legal)
 * [License](https://github.com/DLR-VF/UrMoAC/blob/master/LICENSE) (GPL v3.0)
 * [Disclaimer](Disclaimer)
@@ -14,3 +16,4 @@
   * [How To Release](DeveloperHowToRelease)
   * [Todo](Todo)
 * [Publications / Literature](Bibliography)
+* [Projects](Projects)
