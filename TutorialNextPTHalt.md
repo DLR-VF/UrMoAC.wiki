@@ -21,6 +21,9 @@ UrMoAC comes with a Python help script for importing [OpenStreetMap](http://www.
 
 ```...\tools>python osm2db.py localhost;urmoac_tests;berlin.osm20181028;postgres;<PASSWD> E:\data\OpenStreetMap\berlin201810280052.osm```
 
+Please note that you need the PostGis extensions to be installed. If not, use:
+```CREATE EXTENSION postgis;```
+
 As described in the section about [import scripts](ImportScripts), osmdb get the definition of the database to generate as the first, and about the file to parse as the second parameter. The format of the first (see [import scripts](ImportScripts) ) is &lt;HOST&gt;;&lt;DB&gt;;&lt;SCHEMA&gt;.&lt;PREFIX&gt;;&lt;USER&gt;;&lt;PASSWD&gt;.
 
 The tool builds the tables as given in [import scripts](ImportScripts) and report about inserting nodes, ways, and relations. It takes some time, for Berlin, with 7.5Mio nodes, 1.2Mio ways, and 20k relations, my computer needed about 25 minutes.
