@@ -13,7 +13,7 @@
   * add the compressed docs to the release
 
 ## Contents of the description
-* ChangeLog
+* [ChangeLog]
 * Information about using the documentation
 
 
