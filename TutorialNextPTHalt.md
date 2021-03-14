@@ -27,7 +27,7 @@ Please note that you need the PostGis extensions to be installed. If not, use:
 
 As described in the section about [import scripts](ImportScripts), osmdb get the definition of the database to generate as the first, and about the file to parse as the second parameter. The format of the first (see [import scripts](ImportScripts) ) is &lt;HOST&gt;;&lt;DB&gt;;&lt;SCHEMA&gt;.&lt;PREFIX&gt;;&lt;USER&gt;;&lt;PASSWD&gt;.
 
-The tool builds the tables as given in [import scripts](ImportScripts) and report about inserting nodes, ways, and relations. It takes some time, for Berlin, with 7.5Mio nodes, 1.2Mio ways, and 20k relations, my computer needed about 25 minutes.
+The tool builds the tables as given in [import scripts](ImportScripts) and report about inserting nodes, ways, and relations. It takes some time, for Berlin, with 5.7Mio nodes, .8Mio ways, and 14k relations, my computer needed about 25 minutes.
 
 ### Step 2.2: prepare the road network
 As described in [import scripts](ImportScripts), you may use the [osmdb_buildWays.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osmdb_buildWays.py) script to build your road network from a previously imported OSM data. In our case, the call is: 
