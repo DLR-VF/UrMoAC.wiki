@@ -4,13 +4,18 @@ Each version should include a matching documentation.
 
 Currently, the documentation is built from the github-wiki using [MkDocs](https://www.mkdocs.org/).
 
-To build the documentation start the script "build_docs.py" located in the projects root directory. You need Python version 3.0 or higher with mkdocs installed to do so. Install mkdocs using
+## Install mkdocs
+Install mkdocs using
 
 ```pip install mkdocs```
 
 Additionally, you need [material for mkdocs](https://squidfunk.github.io/mkdocs-material/). Install material for mkdocs using
 
 ```pip install mkdocs-material```
+
+## Building the documentation
+
+To build the documentation start the script "build_docs.py" located in the projects root directory. You need Python version 3.0 or higher with mkdocs installed to do so. 
 
 The script will download the wiki, will build the docs and start the server.
 
