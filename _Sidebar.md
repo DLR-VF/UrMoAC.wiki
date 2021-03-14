@@ -8,6 +8,7 @@
 * [Tutorials](Tutorials) (incomplete)
 * [Methods](Methods) (incomplete)
   * [Mapping](MappingToNet) (incomplete)
+* [ChangeLog](ChangeLog)
 * [Legal](Legal)
 * [License](https://github.com/DLR-VF/UrMoAC/blob/master/LICENSE) (GPL v3.0)
 * [Disclaimer](Disclaimer)
