@@ -1,7 +1,7 @@
-# Task
+## Task
 Most of the visualisation we do is done using Python and matplotlib. But you may as well use usual geo information systems (GIS) for this purpose. This tutorial shows how to visualise UrMoAC results with [QGIS](https://www.qgis.org/de/site/).
 
-# Prerequisites
+## Prerequisites
 Let's assume you'd have computed the accessibility from buildings to the next public transport halt as described within the tutorial [Computing the accessibility to the next public transport halt](TutorialNextPTHalt). 
 
 This means, you have the following tables:
@@ -9,7 +9,7 @@ This means, you have the following tables:
 * !!!: the public transport halts
 * !!!: the accessibility values computed using UrMoAC
 
-# Visualisation using [QGIS](https://www.qgis.org/de/site/)
+## Visualisation using [QGIS](https://www.qgis.org/de/site/)
 Start [QGIS](https://www.qgis.org/de/site/) and load the buildings first. You may have to add your database server to the list of known servers and open the path (host-scheme-table) to the buildings table. You should see something like what is shown in the following image.
 
 !!!
