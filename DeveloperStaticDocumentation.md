@@ -17,6 +17,9 @@ Additionally, you need [material for mkdocs](https://squidfunk.github.io/mkdocs-
 
 To build the documentation start the script "build_docs.py" located in the projects root directory. You need Python version 3.0 or higher with mkdocs installed to do so. 
 
+```...>python build_docs.py```
+
+
 The script will download the wiki, will build the docs and start the server.
 
 The documentation is then available at http://127.0.0.1:8000/
