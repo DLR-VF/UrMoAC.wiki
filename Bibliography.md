@@ -1,8 +1,8 @@
-Please cite the tool as: 
+## Please cite the tool as:
 
 <a name="1">[1]</a> Krajzewicz, Daniel and Heinrichs, Dirk and Cyganski, Rita (2017) [_Intermodal Contour Accessibility Measures Computation Using the 'UrMo Accessibility Computer'_](https://elib.dlr.de/118235/). International Journal On Advances in Systems and Measurements, 10 (3&4), pp. 111-123. IARIA.
 
-Relevant Publications that introduced or used UrMoAC:
+## Relevant Publications that introduced or used UrMoAC:
 
 <a name="4">[4]</a> Krajzewicz, Daniel and Nieland, Simon and Narezo Balzaretti, Jorge and Heinrichs, Dirk (2018) [_Assessing Sustainable Development Goals: a transferable approach using contour accessibility measures at the example of Berlin and Mexico City_](https://elib.dlr.de/126610/). In: MOVICI-MOYCOT 2018: Joint Conference for Urban Mobility in the Smart City. IET Digital Library. MOVICI-MOYCOT 2018: Joint Conference for Urban Mobility in the Smart City, 18.-20. April 2018, Medellin, Kolumbien. DOI: 10.1049/ic.2018.0010 ISBN 978-1-78561-963-2.
 
