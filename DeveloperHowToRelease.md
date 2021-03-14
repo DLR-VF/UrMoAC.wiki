@@ -1,5 +1,6 @@
 # How To Release
 
+## Building a release
 * check whether docs are up to date
   * build docs as described at [Static Documentation](DeveloperStaticDocumentation)
   * disable incomplete docs
@@ -10,5 +11,9 @@
   * the name should be "UrMoAC-&lt;VERSION&gt;"
   * add some notes about what has been changed
   * add the compressed docs to the release
+
+## Contents of the description
+* ChangeLog
+* Information about using the documentation
 
 
