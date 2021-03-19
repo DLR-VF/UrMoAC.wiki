@@ -27,6 +27,8 @@ The origins / destinations are stored in each line individually. The following e
 
 ```2000;-200;0```
 
+Please note that no projection is applied to locations stored in files.
+
 
 ## Aggregation Areas
 UrMoAC can aggregate the results by variable areas that are read from the database. The aggregation can be applied for the sources, the destinations, or both.
