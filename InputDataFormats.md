@@ -1,9 +1,14 @@
 UrMoAC reads information about the sources, destinations, aggregation areas, the road network, the public transport system, as well as entrainment options from a database. Below, you may find the definitions of the data formats used for these data types.
 
 ## Sources and Destinations
-Usually, single buildings or other infrastructure (e.g., shops, work places, public transport halts) are used as sources and destinations for computing accessibility measures when using UrMoAC. You may, for example, think about computing the accessibility to the next public transport halt. In this case, you would have single buildings as sources and public transport halts as destinations.
+Usually, single buildings or other infrastructure (e.g., shops, work places, public transport halts) are used as sources and as destinations for computing accessibility measures when using UrMoAC. You may, for example, think about computing the accessibility to the next public transport halt. In this case, you would have single buildings as sources and public transport halts as destinations.
 
-A source or destination is represented using the following attributes:
+The following options are used in combination with this file type:
+* --from <SOURCES>
+* --to <DESTINATIONS>
+
+### Database
+A source or destination is represented using the following attributes in the database:
 
 | Default Column Name | Type | Purpose |
 | ---- | ---- | ---- |
@@ -12,6 +17,16 @@ A source or destination is represented using the following attributes:
 | N/A (optional) | double | Weights the object |
 
 Please note that currently, UrMoAC uses the centroid of a given geometry as the respectively starting / ending position. This means, the geometry of a source or destination is arbitrary as long as it can be converted into a point using the PostGIS-function "ST_Centroid".
+
+### Files (.csv)
+You may load sources / destinations from .csv-files. The first line contains a comment, starting with a '#'. It usually contains a description of the columns:
+
+```#id;x;y;[var]```
+
+The origins / destinations are stored in each line individually. The following example defines a source / destination with the ID 2000, x-position -200 and y-position 0:
+
+```2000;-200;0```
+
 
 ## Aggregation Areas
 UrMoAC can aggregate the results by variable areas that are read from the database. The aggregation can be applied for the sources, the destinations, or both.
