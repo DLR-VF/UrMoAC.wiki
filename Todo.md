@@ -11,3 +11,10 @@
 * Interna
   * output building / aggregation process
   * intermodal routing
+
+## Tests
+* mapping
+  * after extension for pedestrians
+  * diagonal
+  * beyond street
+  * distances
