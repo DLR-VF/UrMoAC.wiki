@@ -17,8 +17,10 @@
   * add some notes about what has been changed
   * add the compressed docs to the release
 
-## Contents of the description
+## Contents of the release description
+* short note / welcome
 * [ChangeLog](ChangeLog)
 * Information about using the documentation
+* greetings
 
 
