@@ -1,6 +1,6 @@
 Below, you may find an explanation about how to use UrMoAC.
 
-In short:
+## Outline
 
 * UrMoAC is run on the [command line](https://en.wikipedia.org/wiki/Command-line_interface). This means, on Windows, you have to open cmd.exe. You should know how to open a terminal if you are working on Linux.
 * UrMoAC is written in [Java](https://java.com/). You need at least a [Java](https://java.com/) interpreter (JRE - Java Runtime Environment) to run it.
@@ -13,6 +13,7 @@ In short:
   * [Computing the accessibility to the next public transport halt](TutorialNextPTHalt)
   * [Using QGIS to visualise UrMoAC results](TutorialQGISVisualisation)
 
+# Examples
 
 
 
