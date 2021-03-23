@@ -73,6 +73,30 @@ A speed time line entry consists of the following data:
 
 We use the [edge-based traffic measures](https://sumo.dlr.de/wiki/Simulation/Output/Lane-_or_Edge-based_Traffic_Measures) output from [SUMO](http://sumo.dlr.de) for obtaining the speed time lines of a road network. A [tool for importing them](ImportScripts) is supported.
 
+
+## O/D-connections
+UrMoAC may route between a given set of explicit origin/destination-tuples. The table to read these connections from includes, row by row, the ID of the source and the ID of the destination. The sources / destinations themselves must be loaded first.
+
+The following options are used in combination with this file type:
+* --od-connections <OD_CONNECTIONS>
+
+### Database
+An od-connection is represented using the following attributes in the database:
+
+| Default Column Name | Type | Purpose |
+| ---- | ---- | ---- |
+| origin | long | ID of the origin as loaded using --from |
+| destination | long | ID of the origin as loaded using --to|
+
+### Files (.csv)
+You may load OD-connections .csv-files. The first line contains a comment, starting with a '#'. It usually contains a description of the columns:
+
+```#origin;destination```
+
+The OD-connections are stored in each line individually. The following example a connection between an origin with ID=100 and a destination with ID=200:
+
+```100;200```
+
 ## Entrainment Definitions
 There are different rules for entraining own mobility options within public transport. E.g., it is allowed to take a bike on board of a city rail (S-Bahn) and metro (U-Bahn) as well as of a tram in Berlin, but not allowed to take it into a bus. The entrainment table contains entrainment possibilities.
 
