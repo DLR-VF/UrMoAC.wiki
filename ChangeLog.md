@@ -4,7 +4,7 @@
 * improved (faster) subnets removal
 * output
   * mapping is sorted by edges, then by objects
-  * 
+* added od-connections option which allows to specifiy a table with explicit origin/destination-tuples to route between
 
 ## 0.4
 * added static documentation
