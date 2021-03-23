@@ -1,5 +1,10 @@
 These installation instructions are suitable for windows and are tested under windows 10 and [Java](https://java.com/) sdk1.8.0_201. Ensure that a Java Development Kit (preferably version 1.8) is installed and that the folder containing the java.exe file is in your path environment variable.
 
+## Download the latest release
+The easiest way is to download the latest release. It should contain everything needed to run the software.
+!!!
+
+
 ## Maven
 ### Step 1:
 Be sure that you have installed git and
