@@ -11,6 +11,10 @@
   * TODOs / !!! should be removed - maybe formulating them as github-Issues is an option
   * formatting should be updated
 
+* build release zips
+  * Export UrMoAC to a jar with included or adjacent libraries it uses
+  * !!!
+
 * build the release on github
   * the tag should be the current semantic version (&lt;VERSION&gt;)
   * the name should be "UrMoAC-&lt;VERSION&gt;"
