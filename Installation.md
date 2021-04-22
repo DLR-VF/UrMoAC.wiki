@@ -3,9 +3,9 @@ These installation instructions are suitable for windows and are tested under wi
 ## Download the latest release
 The easiest way is to download the latest release. It should contain everything needed to run the software.
 
-As UrMoAC is a Java application, the most simple way to obtain a valid version is to download it from https://github.com/DLR-VF/UrMoAC/releases.
+As UrMoAC is a Java application, the most simple way to obtain a valid version is to download the latest release from https://github.com/DLR-VF/UrMoAC/releases.
 
-Please note that this online documentation describes the current version under development. Each release should have an own documentation in the docs folder. 
+Please note that this online documentation describes the current version under development (see [this blog entry for an explanation](http://krajzewicz.de/blog/workflow-for-documenting-open-source-software.php). Each release should have an own documentation in the docs folder. 
 
 ## Maven
 ### Step 1:
