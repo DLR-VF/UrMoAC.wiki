@@ -2,7 +2,7 @@
 
 "Urban Mobility Accessibility Computer" or "UrMoAC" is a tool for computing accessibility measures, supporting aggregation, variable limits, and intermodality. It is a scientific tool.
 
-When using it, you are obligated to cite it as:
+**When using it, you are obligated to cite it as:**
 
 Krajzewicz, Daniel und Heinrichs, Dirk und Cyganski, Rita (2017) [_Intermodal Contour Accessibility Measures Computation Using the 'UrMo Accessibility Computer'_](https://elib.dlr.de/118235/). International Journal On Advances in Systems and Measurements, 10 (3&4), pp. 111-123. IARIA.
 
