@@ -5,4 +5,4 @@ Some notes:
 3. **Use tests;** Untested code does not exist.
 4. **Document;** Undocumented features do not exist.
 5. **Report;** You will be otherwise asked by users why things do not work.
-6. **Fail fast;** If it won't work as expected, nail it. Maybe there's someone who knows how to do this,
+6. **Fail fast;** If it won't work as expected, nail it. Maybe there's someone who knows how to do this. But let her/him know what has happened (see 'Report'.
