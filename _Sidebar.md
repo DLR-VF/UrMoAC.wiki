@@ -5,6 +5,7 @@
   * [Import Scripts](ImportScripts)
   * [Options](Options)
   * [Output Formats](OutputFormats)
+  * [Visualisation Tools](VisualisationTools)
 * [Tutorials](Tutorials) (incomplete)
 * [Methods](Methods) (incomplete)
   * [Mapping](MappingToNet) (incomplete)
