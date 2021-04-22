@@ -7,7 +7,7 @@ As UrMoAC is a Java application, the most simple way to obtain a valid version i
 
 Please note that this online documentation describes the current version under development (see [this blog entry for an explanation](http://krajzewicz.de/blog/workflow-for-documenting-open-source-software.php)). Each release should have an own documentation located in the **docs** subfolder.
 
-## Maven
+## Install using Maven
 ### Step 1:
 Be sure that you have installed git and
 download the source code using "git clone https://github.com/DLR-VF/UrMoAC.git" on the command line in a folder of your choice.
