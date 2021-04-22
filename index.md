@@ -12,7 +12,7 @@ What the tool basically does is to load a set of origins and a set of destinatio
 
 Some features:
 
-* input is read from databases;
+* input is read from databases or files (CSV);
 * variable sources / destinations;
 * variable aggregation options;
 * weights for sources and destinations;
