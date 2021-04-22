@@ -1,4 +1,5 @@
 Some notes:
-1. Use external libraries only if needed
-   :No matter whether the core or additional scripts are the matter: implement it by yourself if possible, do not rely on eternal libraries. They bloat the code.
-2. Speed matters, if you do not have enough memory, buy additional one.
+1. **Use external libraries only if needed**
+   No matter whether the core or additional scripts are the matter: implement it by yourself if possible, do not rely on eternal libraries. They bloat the code.
+2. **Speed matters, if you do not have enough memory, buy additional one.** We did computations that took week and used almost all RAM of our 128GB server. But we could add memory, we won't be capable to speed them up.
+
