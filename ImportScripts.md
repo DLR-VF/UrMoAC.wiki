@@ -87,8 +87,8 @@ public_transport=stop_position&bus=yes
 All [OpenStreetMap](http://www.openstreetmap.org) nodes that have the combination key='public_transport' and value='stop_position' and the combination key='bus' and value='yes' - all public transport stops where busses stop - are included.
 
 Currently, the following definition files are available:
-* [def_pt_halts.txt](https://github.com/DLR-VF/UrMoAC/blob/master/tools/structure_defs/def_pt_halts.txt): imports all public transport halts
-* [def_buildings.txt](https://github.com/DLR-VF/UrMoAC/blob/master/tools/structure_defs/def_buildings.txt): imports all buildings
+* [def_pt_halts.txt](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osm/structure_defs/def_pt_halts.txt): imports all public transport halts
+* [def_buildings.txt](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osm/structure_defs/def_buildings.txt): imports all buildings
 
 [osmdb_buildStructures.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osm/osmdb_buildStructures.py) is currently under development and experimental.
 
