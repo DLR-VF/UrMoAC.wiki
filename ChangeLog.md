@@ -5,6 +5,8 @@
 * output
   * mapping is sorted by edges, then by objects
 * added od-connections option which allows to specifiy a table with explicit origin/destination-tuples to route between
+* 22.04.2021: reorganised tools, tools are sorted by source type (osm, gtfs, sumo)
+
 
 ## 0.4
 * added static documentation
