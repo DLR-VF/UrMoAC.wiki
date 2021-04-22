@@ -17,6 +17,7 @@
   * [Tests](DeveloperTests)
   * [Static Documentation](DeveloperStaticDocumentation)
   * [How To Release](DeveloperHowToRelease)
+  * [Philoshophy](DeveloperPhiloshophy)
   * [Todo](Todo)
 * [Publications / Literature](Bibliography)
 * [Projects](Projects) (incomplete)
