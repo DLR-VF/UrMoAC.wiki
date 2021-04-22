@@ -19,7 +19,7 @@ Fig. 1: The used Berlin data set (see the external article about [Generating sca
 #### Step 2.1: import OSM data
 UrMoAC comes with a Python help script for importing [OpenStreetMap](http://www.openstreetmap.org) data into a database. My call for importing the downloaded and extracted OSM-file into my local database is as following:
 
-```...\tools>python osm2db.py localhost;urmoac_tests;berlin.osm20210310;<USER>;<PASSWD> data\berlin20210310.osm```
+```...\tools\osm>python osm2db.py localhost;urmoac_tests;berlin.osm20210310;<USER>;<PASSWD> data\berlin20210310.osm```
 
 Please note that you need the PostGis extensions to be installed. If not, use:
 
@@ -30,23 +30,23 @@ As described in the section about [import scripts](ImportScripts), osmdb gets th
 The tool builds the tables as given in [import scripts](ImportScripts) and reports about inserting nodes, ways, and relations. It takes some time, for Berlin, with 5.7Mio nodes, .8Mio ways, and 14k relations, my computer needed about 25 minutes.
 
 #### Step 2.2: prepare the road network
-As described in [import scripts](ImportScripts), you may use the [osmdb_buildWays.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osmdb_buildWays.py) script to build your road network from a previously imported OSM data. In our case, the call is: 
+As described in [import scripts](ImportScripts), you may use the [osmdb_buildWays.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osm/osmdb_buildWays.py) script to build your road network from a previously imported OSM data. In our case, the call is: 
 
-```...\tools>python osmdb_buildWays.py localhost;urmoac_tests;berlin.osm20210310;<USER>;<PASSWD>```
+```...\tools\osm>python osmdb_buildWays.py localhost;urmoac_tests;berlin.osm20210310;<USER>;<PASSWD>```
 
 You may note that the tool reports about unknown highway or railway tags. Usually, these are yet unbuilt or even erased roads. For importing the road network of Berlin (about 1Mio edges), the tool needed about six minutes.
 
 #### Step 2.3: prepare the buildings (sources)
-Use the tool [osmdb_buildStructures.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osmdb_buildStructures.py) (see [import scripts](ImportScripts) ) to import buildings by calling:
+Use the tool [osmdb_buildStructures.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osm/osmdb_buildStructures.py) (see [import scripts](ImportScripts) ) to import buildings by calling:
 
-```...\tools>python osmdb_buildStructures.py localhost;urmoac_tests;berlin.osm20210310;postgres;<PASSWD> structure_defs/defs_buildings.txt localhost;urmoac_tests;berlin.osm20210310_buildings;<USER>;<PASSWD>```
+```...\tools\osm>python osmdb_buildStructures.py localhost;urmoac_tests;berlin.osm20210310;postgres;<PASSWD> structure_defs/defs_buildings.txt localhost;urmoac_tests;berlin.osm20210310_buildings;<USER>;<PASSWD>```
 
 You will obtain a table named "osm20210310_buildings" that includes the buildings.
 
 #### Step 2.4: prepare the destinations (public transport halts)
-Again, you may use [osmdb_buildStructures.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osmdb_buildStructures.py) (see [import scripts](ImportScripts) ) to import public transport halts. The call is:
+Again, you may use [osmdb_buildStructures.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osm/osmdb_buildStructures.py) (see [import scripts](ImportScripts) ) to import public transport halts. The call is:
 
-```...\tools>python osmdb_buildStructures.py localhost;urmoac_tests;berlin.osm20181028;postgres;<PASSWD> structure_defs/def_pt_halts.txt localhost;urmoac_tests;berlin.osm20210310_pthalts;<USER>;<PASSWD>```
+```...\tools\osm>python osmdb_buildStructures.py localhost;urmoac_tests;berlin.osm20181028;postgres;<PASSWD> structure_defs/def_pt_halts.txt localhost;urmoac_tests;berlin.osm20210310_pthalts;<USER>;<PASSWD>```
 
 You will obtain a table named "osm20210310_pthalts" that includes the public transport halts.
 
