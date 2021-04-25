@@ -42,7 +42,7 @@ You may note that the tool reports about unknown highway or railway tags. Usuall
 #### Step 2.3: prepare the buildings (sources)
 Use the tool [osmdb_buildStructures.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osm/osmdb_buildStructures.py) (see [import scripts](ImportScripts) ) to import buildings by calling:
 
-```...\tools\osm>python osmdb_buildStructures.py localhost;urmoac_tests;berlin.osm20210310;postgres;<PASSWD> structure_defs/defs_buildings.txt localhost;urmoac_tests;berlin.osm20210310_buildings;<USER>;<PASSWD>```
+```...\tools\osm>python osmdb_buildStructures.py localhost;urmoac_tests;berlin.osm20210310;<USER>;<PASSWD> structure_defs/defs_buildings.txt localhost;urmoac_tests;berlin.osm20210310_buildings;<USER>;<PASSWD>```
 
 You will obtain a table named "osm20210310_buildings" that includes the buildings.
 
