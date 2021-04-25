@@ -9,10 +9,12 @@ UrMoAC generates different types of results, to be exact, the following ones:
 * **Direct output**: for each O/D pair, the complete path including the geometry is given.
 
 Currently, writing to a database or writing to a file is supported. They are defined as follows:
+
 * when writing to a file, _&lt;OUTPUT&gt;_ is defined as: file;_&lt;FILENAME&gt;_
 * when generating a table, _&lt;OUTPUT&gt;_ is defined as: db;_&lt;DB_HOST&gt;_;_&lt;SCHEMA.TABLE&gt;_;_&lt;USER&gt;_;_&lt;PASSWORD&gt;_
 
 Some notes:
+
 * Most of the outputs include the fields fid (ID of the source) and sid (ID of the destination); in case aggregation areas are loaded, the IDs of the individual sources/destinations are replaced by the ID of the aggregation area they belong to
 * If no aggregation area, the fields (avg_*) contain the distinct, unaggregated and not averaged measures between a source and a destination
 * Some of the outputs are in a mature state and should be very reliable; some specific outputs may be not yet completly verified
