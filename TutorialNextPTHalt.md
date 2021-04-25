@@ -46,7 +46,7 @@ Use the tool [osmdb_buildStructures.py](https://github.com/DLR-VF/UrMoAC/blob/ma
 
 You will obtain a table named "osm20210310_buildings" that includes the buildings.
 
-#### Step 2.4: prepare the destinations (public transport halts)
+#### Step 2.4: prepare the public transport halts (destinations)
 Again, you may use [osmdb_buildStructures.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osm/osmdb_buildStructures.py) (see [import scripts](ImportScripts) ) to import public transport halts. The call is:
 
 ```...\tools\osm>python osmdb_buildStructures.py localhost;urmoac_tests;berlin.osm20181028;postgres;<PASSWD> structure_defs/def_pt_halts.txt localhost;urmoac_tests;berlin.osm20210310_pthalts;<USER>;<PASSWD>```
