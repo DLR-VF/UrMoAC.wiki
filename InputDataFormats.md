@@ -4,6 +4,7 @@ UrMoAC reads information about the sources, destinations, aggregation areas, the
 Usually, single buildings or other infrastructure (e.g., shops, work places, public transport halts) are used as sources and as destinations for computing accessibility measures when using UrMoAC. You may, for example, think about computing the accessibility to the next public transport halt. In this case, you would have single buildings as sources and public transport halts as destinations.
 
 The following options are used in combination with this file type:
+
 * --from <SOURCES>
 * --to <DESTINATIONS>
 
@@ -78,6 +79,7 @@ We use the [edge-based traffic measures](https://sumo.dlr.de/wiki/Simulation/Out
 UrMoAC may route between a given set of explicit origin/destination-tuples. The table to read these connections from includes, row by row, the ID of the source and the ID of the destination. The sources / destinations themselves must be loaded first.
 
 The following options are used in combination with this file type:
+
 * --od-connections <OD_CONNECTIONS>
 
 ### Database
