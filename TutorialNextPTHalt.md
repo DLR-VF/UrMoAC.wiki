@@ -72,6 +72,7 @@ The options mean the following:
 * --shortest: we want the access to the next public transport halt
 
 Given this, the tool will generate the file "houses2pthalts.csv" which contains the following information for each source (building) stored line-by-line:
+
 * building-ID
 * pthalt-ID
 * travel time in seconds
