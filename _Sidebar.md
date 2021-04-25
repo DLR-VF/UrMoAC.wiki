@@ -7,6 +7,8 @@
   * [Output Formats](OutputFormats)
   * [Visualisation Tools](VisualisationTools)
 * [Tutorials](Tutorials) (incomplete)
+  * [Computing the accessibility to the next public transport halt](TutorialNextPTHalt)
+  * [Using QGIS to visualise UrMoAC results](TutorialQGISVisualisation)
 * [Methods](Methods) (incomplete)
   * [Mapping](MappingToNet) (incomplete)
 * [ChangeLog](ChangeLog)
