@@ -56,13 +56,13 @@ You will obtain a table named "osm20210310_pthalts" that includes the public tra
 After having imported our data, we can simply run UrMoAC for computing the access to the next public transport halt.
 
 The call looks like the following:
-```...>java --from "db;jdbc:postgresql://localhost/urmoac_tests;berlin.osm20210310_buildings;<USER>;<PASSWD>" --to "db;jdbc:postgresql://localhost/urmoac_tests;berlin.osm20210310_pthalts;<USER>;<PASSWD>" --net "db;jdbc:postgresql://localhost/urmoac_tests;berlin.osm20181028_network;<USER>;<PASSWD>" --time 28800 --mode foot --epsg 25833 --nm-output "file;houses2pthalts.csv" --verbose --shortest```
+```...>java --from "db;jdbc:postgresql://localhost/urmoac_tests;berlin.osm20210310_buildings;&lt;USER&gt;;&lt;PASSWD&gt;" --to "db;jdbc:postgresql://localhost/urmoac_tests;berlin.osm20210310_pthalts;&lt;USER&gt;;&lt;PASSWD&gt;" --net "db;jdbc:postgresql://localhost/urmoac_tests;berlin.osm20181028_network;&lt;USER&gt;;&lt;PASSWD&gt;" --time 28800 --mode foot --epsg 25833 --nm-output "file;houses2pthalts.csv" --verbose --shortest```
 
 The options mean the following:
 
-* --from "db;jdbc:postgresql://localhost/urmoac_tests;berlin.osm20210310_buildings;<USER>;<PASSWD>": use the buildings stored in the database table berlin.osm20210310_buildings as sources
-* --to "db;jdbc:postgresql://localhost/urmoac_tests;berlin.osm20210310_pthalts;<USER>;<PASSWD>": use the public transport halts stored in the database table berlin.osm20210310_buildings as destinations
-* --net "db;jdbc:postgresql://localhost/urmoac_tests;berlin.osm20181028_network;<USER>;<PASSWD>": use the network stored in berlin.osm20181028_network for routing
+* --from "db;jdbc:postgresql://localhost/urmoac_tests;berlin.osm20210310_buildings;&lt;USER&gt;;&lt;PASSWD&gt;": use the buildings stored in the database table berlin.osm20210310_buildings as sources
+* --to "db;jdbc:postgresql://localhost/urmoac_tests;berlin.osm20210310_pthalts;&lt;USER&gt;;&lt;PASSWD&gt;": use the public transport halts stored in the database table berlin.osm20210310_buildings as destinations
+* --net "db;jdbc:postgresql://localhost/urmoac_tests;berlin.osm20181028_network;&lt;USER&gt;;&lt;PASSWD&gt;": use the network stored in berlin.osm20181028_network for routing
 * --time 28800: we do need the time definitions; eventually, this is irrelevant for most modes
 * --mode foot: define that we want to compute accessibilities for walking
 * --epsg 25833: define the projection
