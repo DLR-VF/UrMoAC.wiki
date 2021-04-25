@@ -14,6 +14,7 @@ In a first step, you have to write this data into a database. This is done using
 The purpose of the [osm2db.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osm/osm2db.py) tool is to store the contents of a given OSM XML file into a PostGIS-enabled PostgreSQL database.
 
 The [osm2db.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osm/osm2db.py) tool gets two parameter on the command line:
+
 * The definition of the database and the access to it that shall be used to store the data
 * The OSM XML file to get the data from
 
@@ -22,6 +23,7 @@ Consequently, the call is:
 ```python osm2db.py <HOST>;<DB>;<SCHEMA>.<PREFIX>;<USER>;<PASSWD> <FILE>```
 
 Where:
+
 * _&lt;HOST&gt;_: the name of your database server
 * _&lt;DB&gt;_: the name of your database
 * _&lt;SCHEMA&gt;_: the database schema to store the database tables at
@@ -31,6 +33,7 @@ Where:
 * _&lt;FILE&gt;_: the name of the OSM XML file that shall be imported.
 
 The tool reads the OSM nodes, ways, and relations and stores them into generated database tables. The generated database tables are:
+
 * <i>&lt;PREFIX&gt;</i>_member: an OSM relation member (rid - relation id, elemid - the element id, type - the element's type as text, role - the element's role as text, idx - the element's index)
 * <i>&lt;PREFIX&gt;</i>_node: an OSM node (id, pos - the position in WGS84)
 * <i>&lt;PREFIX&gt;</i>_ntag: a node attribute (id, k - key as text, v - value as text)
@@ -47,6 +50,7 @@ The call is:
 ```python osmdb_buildWays.py <HOST>;<DB>;<SCHEMA>.<PREFIX>;<USER>;<PASSWD>```
 
 Where:
+
 * _&lt;HOST&gt;_: the name of your database server
 * _&lt;DB&gt;_: the name of your database
 * _&lt;SCHEMA&gt;_: the database schema to store the database tables at
@@ -60,6 +64,7 @@ The script [osmdb_buildStructures.py](https://github.com/DLR-VF/UrMoAC/blob/mast
 Some structures can be represented in different ways within [OpenStreetMap](http://www.openstreetmap.org). The script [osmdb_buildStructures.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osm/osmdb_buildStructures.py) tries to offer a simple way to gather the information about all instances of specific structures and store them into a single table, independent to their original representation within [OpenStreetMap](http://www.openstreetmap.org).
 
 For this purpose, [osmdb_buildStructures.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osm/osmdb_buildStructures.py) reads a definition file that describes which nodes, ways, or relations, defined by their tags, belong to a specific kind of structures. This is done by reading a definitions file. The format of the definitions file is:
+
 ```
 [<OSM_DATATYPE>]
 <FILTER>
@@ -87,6 +92,7 @@ public_transport=stop_position&bus=yes
 All [OpenStreetMap](http://www.openstreetmap.org) nodes that have the combination key='public_transport' and value='stop_position' and the combination key='bus' and value='yes' - all public transport stops where busses stop - are included.
 
 Currently, the following definition files are available:
+
 * [def_pt_halts.txt](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osm/structure_defs/def_pt_halts.txt): imports all public transport halts
 * [def_buildings.txt](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osm/structure_defs/def_buildings.txt): imports all buildings
 
@@ -98,6 +104,7 @@ If accessibilities for using public transport shall be computed, UrMoAC requires
 [importGTFS.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/importGTFS.py) is called like the other UrMoAC import scripts:
 ```python importGTFS.py <INPUT_PATH> <HOST>;<DB>;<SCHEMA>.<PREFIX>;<USER>;<PASSWD>```
 Where:
+
 * _&lt;INPUT_PATH&gt;_: the path to the folder the GTFS files are located within
 * _&lt;HOST&gt;_: the name of your database server
 * _&lt;DB&gt;_: the name of your database
