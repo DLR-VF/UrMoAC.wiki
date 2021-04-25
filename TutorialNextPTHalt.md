@@ -56,7 +56,7 @@ You will obtain a table named "osm20210310_pthalts" that includes the public tra
 After having imported our data, we can simply run UrMoAC for computing the access to the next public transport halt.
 
 The call looks like the following:
-```...>java --from "db;jdbc:postgresql://localhost/urmoac_tests;berlin.osm20210310_buildings;&lt;USER&gt;;&lt;PASSWD&gt;" --to "db;jdbc:postgresql://localhost/urmoac_tests;berlin.osm20210310_pthalts;&lt;USER&gt;;&lt;PASSWD&gt;" --net "db;jdbc:postgresql://localhost/urmoac_tests;berlin.osm20181028_network;&lt;USER&gt;;&lt;PASSWD&gt;" --time 28800 --mode foot --epsg 25833 --nm-output "file;houses2pthalts.csv" --verbose --shortest```
+```...>java --from "db;jdbc:postgresql://localhost/urmoac_tests;berlin.osm20210310_buildings;<USER>;<PASSWD>" --to "db;jdbc:postgresql://localhost/urmoac_tests;berlin.osm20210310_pthalts;<USER>;<PASSWD>" --net "db;jdbc:postgresql://localhost/urmoac_tests;berlin.osm20181028_network;<USER>;<PASSWD>" --time 28800 --mode foot --epsg 25833 --nm-output "file;houses2pthalts.csv" --verbose --shortest```
 
 The options mean the following:
 
