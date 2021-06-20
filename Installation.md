@@ -10,7 +10,9 @@ Please note that this online documentation describes the current version under d
 ## Install using Maven
 ### Step 1:
 Be sure that you have installed git and
-download the source code using "git clone https://github.com/DLR-VF/UrMoAC.git" on the command line in a folder of your choice.
+download the source code using 
+´´´git clone https://github.com/DLR-VF/UrMoAC.git´´´
+on the command line in a folder of your choice.
 
 ### Step 2:
 An executable jar file can be built with maven. Please install maven (https://maven.apache.org/install.html) on your computer and be sure that you include JAVA_HOME and M2_HOME in your environment variables.
