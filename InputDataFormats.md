@@ -1,6 +1,6 @@
 # Input Data Formats
 
-UrMoAC reads information about the sources, destinations, aggregation areas, the road network, the public transport system, as well as entrainment options from a database. Below, you may find the definitions of the data formats used for these data types.
+UrMoAC reads information about the sources, destinations, aggregation areas, the road network, the public transport system, as well as entrainment options from a database or from .csv-files. Below, you may find the definitions of the data formats used for these data types.
 
 
 
