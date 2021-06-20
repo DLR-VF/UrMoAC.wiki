@@ -17,6 +17,14 @@ Below, you may find an explanation about how to use UrMoAC.
 * Of course, the tool assumes specific [input data formats](InputDataFormats) for defining sources, destinations, the road network, and, if used, the public transport network. There are some [import tools](ImportTools), e.g. for importing OpenStreetMap networks or importing GTFS public transport definitions.
 * You may as well find some [visualisation tools](VisualisationTools) that help you in generating views of the generated data.
 
+## Basic example
+
+For computing the accessibility of places stored in destinations.csv from places stored in sources.csv by bike using the road network stored in network.csv, write:
+
+    java -jar UrMoAC.jar --from file;sources.csv --to file;destinations.csv --net file;network.csv --nm-output file;nm_output.csv --mode bicycle --time 0
+
+
+
 ## Tutorials
 You may find some tutorials
 
