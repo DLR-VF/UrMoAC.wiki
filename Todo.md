@@ -11,6 +11,7 @@
 * Interna
   * output building / aggregation process
   * intermodal routing
+* incomplete: Visualisation, Tutorials, methods/mapping, projects
 
 ## Tests
 * mapping
