@@ -11,6 +11,7 @@ The following options are used in combination with this file type:
 * --to <DESTINATIONS>
 
 ### Database Format
+
 A source or destination is represented using the following attributes in the database:
 
 | Default Column Name | Type | Purpose |
@@ -22,26 +23,42 @@ A source or destination is represented using the following attributes in the dat
 Please note that currently, UrMoAC uses the centroid of a given geometry as the respectively starting / ending position. This means, the geometry of a source or destination is arbitrary as long as it can be converted into a point using the PostGIS-function "ST_Centroid".
 
 ### File (.csv) Format
+
 You may load sources / destinations from .csv-files. The first line contains a comment, starting with a '#'. It usually contains a description of the columns:
 
 ```#id;x;y;[var]```
 
-The origins / destinations are stored in each line individually. The following example defines a source / destination with the ID 2000, x-position -200 and y-position 0:
+The origins / destinations are stored in each line individually. They should consist of an ID, followed by the x- and the y-coordinate of the location's position or centroid in meters. The following example defines a source / destination with the ID 2000, x-position -200 and y-position 0:
 
 ```2000;-200;0```
 
-Please note that no projection is applied to locations stored in files.
+Please note that no projection is applied to locations stored in .csv files, thereby you should set --epsg 0.
 
 
 ## Aggregation Areas
 UrMoAC can aggregate the results by variable areas that are read from the database. The aggregation can be applied for the sources, the destinations, or both.
 
-An aggregation area is represented using the following attributes:
+### Database Format
+
+An aggregation area is represented using the following attributes in a database:
 
 | Default Column Name | Type | Purpose |
 | ---- | ---- | ---- | 
 | gid | int/long | Names the area |
 | the_geom | PostGIS-Polygon | Defines the area's shape |
+
+### File (.csv) Format
+
+You may load aggregaton areas from .csv-files. The first line contains a comment, starting with a '#'. It usually contains a description of the columns:
+
+```#id;x1;y1;...;xn;yn```
+
+Aggregaton areas are stored in each line individually. The geometry must be a polygon, defined by subsequent x- and y-coordinates in meters. It is not necessary to close the polygon. The following example defines an aggregation area with ID "1000" having a box shape between -200;-200 and 200;200:
+
+```1000;-200;-200;200;-200;200;200;-200;200```
+
+Please note that no projection is applied to aggregation areas stored in .csv files, thereby you should set --epsg 0.
+
 
 ## Road Network
 The road network is used to route between sources and destinations, taking into regard the maximum allowed speed as well as mode-related restrictions. UrMoAC uses an own road network database representation.
