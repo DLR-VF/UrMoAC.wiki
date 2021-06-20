@@ -9,9 +9,10 @@ Please note that this online documentation describes the current version under d
 
 ## Install using Maven
 ### Step 1:
-Be sure that you have installed git and
-download the source code using 
+Be sure that you have installed git and download the source code using 
+
 ´´´git clone https://github.com/DLR-VF/UrMoAC.git´´´
+
 on the command line in a folder of your choice.
 
 ### Step 2:
