@@ -21,7 +21,7 @@ Add the maven/bin folder to your path (https://en.wikipedia.org/wiki/PATH_(varia
 
 ### Step 3:
 Open the command line. Go to the directory you just cloned. Type:
-"mvn package"
+    mvn package
 
 et voila. All dependencies will be downloaded and there will be a new folder called target which includes the executable UrMoAccessibilityComputer-[VERSION]-SNAPSHOT-executable.jar.
 
