@@ -8,7 +8,7 @@ The following options are used in combination with this file type:
 * --from <SOURCES>
 * --to <DESTINATIONS>
 
-### Database
+### Database Format
 A source or destination is represented using the following attributes in the database:
 
 | Default Column Name | Type | Purpose |
@@ -19,7 +19,7 @@ A source or destination is represented using the following attributes in the dat
 
 Please note that currently, UrMoAC uses the centroid of a given geometry as the respectively starting / ending position. This means, the geometry of a source or destination is arbitrary as long as it can be converted into a point using the PostGIS-function "ST_Centroid".
 
-### Files (.csv)
+### File (.csv) Format
 You may load sources / destinations from .csv-files. The first line contains a comment, starting with a '#'. It usually contains a description of the columns:
 
 ```#id;x;y;[var]```
