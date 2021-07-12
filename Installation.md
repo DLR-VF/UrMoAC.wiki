@@ -1,4 +1,4 @@
-These installation instructions are suitable for windows and are tested under windows 10 and [Java](https://java.com/) sdk1.8.0_201. Ensure that a Java Development Kit (preferably version 1.8) is installed and that the folder containing the java.exe file is in your path environment variable.
+These installation instructions are suitable for windows and are tested under Windows 10 and [Java](https://java.com/) sdk1.8.0_291. Ensure that a Java Development Kit (preferably version 1.8) is installed and that the folder containing the java.exe file is in your path environment variable.
 
 ## Download the latest release
 The easiest way is to download the latest release. It should contain everything needed to run the software.
@@ -16,7 +16,7 @@ Be sure that you have installed git and download the source code using
 on the command line in a folder of your choice.
 
 ### Step 2:
-An executable jar file can be built with maven. Please install maven (https://maven.apache.org/install.html) on your computer and be sure that you include JAVA_HOME and M2_HOME in your environment variables.
+An executable jar file can be built with maven. Please install maven (https://maven.apache.org/install.html) on your computer, and be sure that you include JAVA_HOME and M2_HOME in your environment variables.
 Add the maven/bin folder to your path (https://en.wikipedia.org/wiki/PATH_(variable) ) variable.
 
 ### Step 3:
@@ -38,3 +38,20 @@ Open Eclipse and use File->import. Click on Maven-> existing Maven Projects -> n
 The root directory on the next page should be your cloned folder. Select the pom.xml under projects and click on finish.
 
 Now you should have an eclipse Maven project where you can run and debug the java code.
+
+## JetBrains IntelliJ import
+
+### Start a new project with VCS
+Start a new project with the latest version of UrMoAC via the "get from VCS" option in IntelliJ. Select **Git** as version control and paste the following URL, if you are using SSH: 
+`git@github.com:DLR-VF/UrMoAC.git`.
+Then continue with next. 
+
+You may have to enter your SSH-key passphrase now. Alternatively, you can clone the project via HTTPS: [https://github.com/DLR-VF/UrMoAC.git](https://github.com/DLR-VF/UrMoAC.git).
+
+After that, the most recent version is downloaded and opened as a new project in IntelliJ. 
+
+### Build using Maven
+
+In the new project, select File --> Project Structure. Under the section "Project settings" select your Project SDK. The recommended version is Java 8 (sometimes also referred to by the version name 1.8.0).
+
+To build the project using Maven, select View --> Tool Windows --> Maven. A new tool window should appear on the right side of your IDE. In the dropdown menu, select your project name --> Lifecycle. There, select `package` by double-clicking to build the project. This yields the same results as in Step 3 of "Install using Maven".
