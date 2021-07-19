@@ -53,7 +53,7 @@ Please note that some options may be defined using an abbreviation; non-abbrevia
 | --measure-param1 _&lt;DOUBLE&gt;_ | N/A (optional) | The parameter for the first routing measure's variable. |
 | --measure-param2 _&lt;DOUBLE&gt;_ | N/A (optional) | The parameter for the second routing measure's variable. |
 
-### Public Transport Options
+## Public Transport Options
 | Option  | Default | Explanation |
 | ---- | ---- | ---- |
 | --pt-boundary _&lt;BOUNDARY_SOURCE&gt;_ | N/A (optional) | Defines the data source of the boundary for the PT offer. |
