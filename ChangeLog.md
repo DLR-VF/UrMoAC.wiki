@@ -4,7 +4,7 @@
   * **Attention! to load data from the database, you now have to add "db;" at the begin of the database definition**
 * improved (faster) subnets removal
 * output
-  * mapping is sorted by edges, then by objects
+  * [issue #14](https://github.com/DLR-VF/UrMoAC/issues/14) solved: mapping is sorted by edges, then by objects
 * added od-connections option which allows to specifiy a table with explicit origin/destination-tuples to route between
 * 22.04.2021: reorganised tools, tools are sorted by source type (osm, gtfs, sumo)
 
