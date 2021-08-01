@@ -6,7 +6,7 @@
 * output
   * [issue #14](https://github.com/DLR-VF/UrMoAC/issues/14) solved: mapping is sorted by edges, then by objects
 * added od-connections option which allows to specifiy a table with explicit origin/destination-tuples to route between
-* 22.04.2021: reorganised tools, tools are sorted by source type (osm, gtfs, sumo)
+* reorganised tools, tools are sorted by source type (osm, gtfs, sumo)
 * [issue #1](https://github.com/DLR-VF/UrMoAC/issues/1) solved: the tool reports when an edge with a velocity or a length of 0 is loaded, as well when an edge id is used more than once
 
 
