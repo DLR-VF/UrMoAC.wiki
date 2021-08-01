@@ -1,4 +1,5 @@
 ## master
+* [https://github.com/DLR-VF/UrMoAC/issues/25](issue #25) solved: source weights are not used when no aggregation area is given
 * initial file support (all but GTFS)
   * Attention! to load data from the database, you now have to add "db;" at the begin of the database definition
 * improved (faster) subnets removal
