@@ -21,15 +21,17 @@ Please note that some options may be defined using an abbreviation; non-abbrevia
 ### Input Adaptation
 | Option  | Default | Explanation |
 | ---- | ---- | ---- |
-| --from-filter _&lt;FILTER&gt;_<br>-F _&lt;FILTER&gt;_ | N/A (optional) | Defines a filter for origins to load. |
+| --from.filter _&lt;FILTER&gt;_<br>-F _&lt;FILTER&gt;_ | N/A (optional) | Defines a filter for origins to load. |
 | --from.id _&lt;COLUMN_NAME&gt;_ | N/A (optional) | Defines the column name of the origins' ids. |
 | --from.geom _&lt;COLUMN_NAME&gt;_ | N/A (optional) | Defines the column name of the origins' geometries. |
-| --to-filter _&lt;FILTER&gt;_<br>-T _&lt;FILTER&gt;_ | N/A (optional) | Defines a filter for destinations to load. |
+| --to.filter _&lt;FILTER&gt;_<br>-T _&lt;FILTER&gt;_ | N/A (optional) | Defines a filter for destinations to load. |
 | --to.id _&lt;COLUMN_NAME&gt;_ | N/A (optional) | Defines the column name of the destinations' ids. |
 | --to.geom _&lt;COLUMN_NAME&gt;_ | N/A (optional) | Defines the column name of the destinations' geometries. |
+| --from-agg.filter _&lt;FILTER&gt;_<br>-F _&lt;FILTER&gt;_ | N/A (optional) | Defines a filter for origins aggregations' to load. |
 | --from-agg.id _&lt;COLUMN_NAME&gt;_ | N/A (optional) | Defines the column name of the origins aggregations' ids. |
 | --from-agg.geom _&lt;COLUMN_NAME&gt;_ | N/A (optional) | Defines the column name of the origins aggregations' geometries. |
-| --to-agg.id _&lt;COLUMN_NAME&gt;_ | N/A (optional) | Defines the column name of the origins aggregations' ids. |
+| --to-agg.filter _&lt;FILTER&gt;_<br>-F _&lt;FILTER&gt;_ | N/A (optional) | Defines a filter for destination aggregations' to load. |
+| --to-agg.id _&lt;COLUMN_NAME&gt;_ | N/A (optional) | Defines the column name of the destination aggregations' ids. |
 | --to-agg.geom _&lt;COLUMN_NAME&gt;_ | N/A (optional) | Defines the column name of the destination aggregations' geometries. |
 | --subnets | N/A (optional) | When set, unconnected network parts are not removed. |
 
