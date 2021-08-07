@@ -6,6 +6,7 @@
 * added od-connections option which allows to specifiy a table with explicit origin/destination-tuples to route between
 * [issue #17](https://github.com/DLR-VF/UrMoAC/issues/17) added the possibility to save current command line options to a configuration file, to read configuration file
 * added the possibility to save a options' template
+* [issue #20](https://github.com/DLR-VF/UrMoAC/issues/20) added a custom mode
 
 ## Debugging and Improvements
 * [issue #25](https://github.com/DLR-VF/UrMoAC/issues/25) solved: source weights are not used when no aggregation area is given
