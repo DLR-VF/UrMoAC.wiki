@@ -5,10 +5,18 @@ Importing shapefiles is done using the tools brought by PostgreSQL:
 
 ```shp2pgsql -s <SRID> -W <ENCODING> <SHAPEFILE> | psql -h <HOST> -d <DBNAME> -U <USERNAME>```
 
-## Importing [OpenStreetMap](http://www.openstreetmap.org)
-We assume you have downloaded the area of your interest as a plain OSM XML file. Other formats are currently not supported.
+## Exporting from [OpenStreetMap](http://www.openstreetmap.org)
 
-In a first step, you have to write this data into a database. This is done using the script "[osm2db.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osm/osm2db.py)". Then, you probably want to build a road network from this data. This is done using the script "[osmdb_buildWays.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osm/osmdb_buildWays.py)".
+To obtain a given map section, use the export function integrated in OpenStreetMap. If export area's size is bigger than 
+supported by OSM, select the export-option "Overpass API". But keep in mind that UrMoAC takes significantly more time calculating big areas.
+
+Make sure you save the generated file in the XML file format, since are file formats are currently not supported. 
+To save the file as XML, rename it and add the file-extension ".xml" at the end.
+
+## Importing [OpenStreetMap](http://www.openstreetmap.org)
+After downloading the XML file for the selected area, the first step is to write it into a database. 
+This is done using the script [osm2db.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osm/osm2db.py). 
+Then, you probably want to build a road network from this data. This is done using the script [osmdb_buildWays.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osm/osmdb_buildWays.py).
 
 ### Importing [OpenStreetMap](http://www.openstreetmap.org) into the database
 The purpose of the [osm2db.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osm/osm2db.py) tool is to store the contents of a given OSM XML file into a PostGIS-enabled PostgreSQL database.
@@ -20,7 +28,7 @@ The [osm2db.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osm/osm2db.py
 
 Consequently, the call is:
 
-```python osm2db.py <HOST>;<DB>;<SCHEMA>.<PREFIX>;<USER>;<PASSWD> <FILE>```
+```python osm2db.py db;<HOST>;<DB>;<SCHEMA>.<PREFIX>;<USER>;<PASSWD> <FILE>```
 
 Where:
 
@@ -47,7 +55,7 @@ After inserting the data into the database using [osm2db.py](https://github.com/
 
 The call is:
 
-```python osmdb_buildWays.py <HOST>;<DB>;<SCHEMA>.<PREFIX>;<USER>;<PASSWD>```
+```python osmdb_buildWays.py db;<HOST>;<DB>;<SCHEMA>.<PREFIX>;<USER>;<PASSWD>```
 
 Where:
 
@@ -89,7 +97,7 @@ All [OpenStreetMap](http://www.openstreetmap.org) nodes that have the combinatio
 public_transport=stop_position&bus=yes
 ```
 
-All [OpenStreetMap](http://www.openstreetmap.org) nodes that have the combination key='public_transport' and value='stop_position' and the combination key='bus' and value='yes' - all public transport stops where busses stop - are included.
+All [OpenStreetMap](http://www.openstreetmap.org) nodes that have the combination ```key='public_transport'``` and ```value='stop_position'``` and the combination ```key='bus'``` and ```value='yes'``` - all public transport stops where busses stop - are included.
 
 Currently, the following definition files are available:
 
