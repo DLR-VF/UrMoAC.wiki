@@ -163,6 +163,7 @@ The generated database table has the following format:
 | ---- | ---- | ---- |
 | fid | bigint | The ID of the origin object |
 | sid | bigint | The ID of the destination object |
+| edge | text | The ID of this edge |
 | line | text | The ID of the line used to pass this edge |
 | mode | text | The mode used to pass this edge |
 | tt | real | The travel time needed to pass this edge |
