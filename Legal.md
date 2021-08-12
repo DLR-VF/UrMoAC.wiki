@@ -16,6 +16,7 @@ Authors (in the order of appearance):
 - [Daniel Krajzewicz](http://github.com/dkrajzew) (design, implementation)
 - [Simon Nieland](https://github.com/SimonNieland) (testing, execution, evaluation)
 - [Alain Schengen](https://github.com/motaa) (gui, implementation)
+- [Yannick Voigt](https://github.com/yv97) (implementation)
 
 Co-authors and Users:
 
