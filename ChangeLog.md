@@ -18,6 +18,8 @@
   * [issue #14](https://github.com/DLR-VF/UrMoAC/issues/14) solved: mapping is sorted by edges, then by objects
 * reorganised tools, tools are sorted by source type (osm, gtfs, sumo)
 * [issue #1](https://github.com/DLR-VF/UrMoAC/issues/1) solved: the tool reports when an edge with a velocity or a length of 0 is loaded, as well when an edge id is used more than once
+* [issue #3](https://github.com/DLR-VF/UrMoAC/issues/31) solved: **the outputs do not include the access/egress distaces and traveltimes from/to the buildings to/from the road; we assume that this makes the outputs more standard compliant; the access/egress distances are still a part of the [https://github.com/DLR-VF/UrMoAC/wiki/OutputFormats](nm-ext-output)**
+
 
 
 ## 0.4
