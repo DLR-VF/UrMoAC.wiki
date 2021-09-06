@@ -33,6 +33,7 @@ Please note that some options may be defined using an abbreviation; non-abbrevia
 | --to-agg.filter _&lt;FILTER&gt;_ | N/A (optional) | Defines a filter for destination aggregations' to load. |
 | --to-agg.id _&lt;COLUMN_NAME&gt;_ | N/A (optional) | Defines the column name of the destination aggregations' ids. |
 | --to-agg.geom _&lt;COLUMN_NAME&gt;_ | N/A (optional) | Defines the column name of the destination aggregations' geometries. |
+| --net.vmax _&lt;COLUMN_NAME&gt;_ | N/A (optional) | Defines the column name of networks's vmax attribute. |
 | --subnets | N/A (optional) | When set, unconnected network parts are not removed. |
 
 ## Weighting Options
