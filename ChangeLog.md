@@ -7,7 +7,7 @@
   * **Attention! option --to-filter was renamed to --to.filter**
 * added od-connections option which allows to specifiy a table with explicit origin/destination-tuples to route between
 * [issue #17](https://github.com/DLR-VF/UrMoAC/issues/17) added the possibility to save current command line options to a configuration file, to read configuration file
-* added the possibility to save a options' template
+* added the possibility to save an options template
 * [issue #20](https://github.com/DLR-VF/UrMoAC/issues/20) added a custom mode
 * [issue #28](https://github.com/DLR-VF/UrMoAC/issues/28) the precision of floating point values in output can be changed using the --precision <INT> option (default: 2)
 
