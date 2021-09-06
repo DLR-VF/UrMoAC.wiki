@@ -5,7 +5,7 @@
   * **Attention! to load data from the database, you now have to add "db;" at the begin of the database definition**
   * **Attention! option --from-filter was renamed to --from.filter**
   * **Attention! option --to-filter was renamed to --to.filter**
-* added od-connections option which allows to specifiy a table with explicit origin/destination-tuples to route between
+* added --od-connections option which allows to specifiy a table with explicit origin/destination-tuples to route between
 * [issue #17](https://github.com/DLR-VF/UrMoAC/issues/17) added the possibility to save current command line options to a configuration file, to read configuration file
 * added the possibility to save an options template
 * [issue #20](https://github.com/DLR-VF/UrMoAC/issues/20) added a custom mode
