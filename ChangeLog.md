@@ -9,7 +9,7 @@
 * [issue #17](https://github.com/DLR-VF/UrMoAC/issues/17) added the possibility to save current command line options to a configuration file, to read configuration file
 * added the possibility to save a options' template
 * [issue #20](https://github.com/DLR-VF/UrMoAC/issues/20) added a custom mode
-* [issue #28](https://github.com/DLR-VF/UrMoAC/issues/28) the precision of floating point values can be changed using the --precision <INT> option (default: 2)
+* [issue #28](https://github.com/DLR-VF/UrMoAC/issues/28) the precision of floating point values in output can be changed using the --precision <INT> option (default: 2)
 
 ## Debugging and Improvements
 * [issue #25](https://github.com/DLR-VF/UrMoAC/issues/25) solved: source weights are not used when no aggregation area is given
