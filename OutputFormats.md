@@ -52,8 +52,8 @@ The generated database table has the following format:
 | avg_price | real | The average price of travelling from the origin(s) to the destination(s) |
 | avg_co2 | real | The average CO2 emissions emitted when travelling from the origin(s) to the destination(s) |
 | avg_interchanges | real | The average number of interchanges when travelling from the origin(s) to the destination(s) |
-| avg_access | real | The average access time!!! |
-| avg_egress | real | The average egress time!!! |
+| avg_access | real | The average access time |
+| avg_egress | real | The average egress time |
 | avg_waiting_time | real | The average waiting time for the next public transport connection |
 | avg_init_waiting_time | real | The average initial waiting time for the first public transport connection |
 | avg_pt_tt| real | The average time spent in public transport |
