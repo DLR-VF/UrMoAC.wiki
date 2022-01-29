@@ -114,6 +114,8 @@ The generated database table has the following format:
 | ---- | ---- | ---- |
 | fid | bigint | The ID of the origin object |
 | sid | bigint | The ID of the destination object |
+| avg_distance | real | The average distance between the origin(s) and the destinations(s) |
+| avg_tt | real | The average travel time between the origin(s) and the destinations(s) |
 | avg_access_distance | real | The average access distance between the origin(s) and the first public transport halt(s) |
 | avg_access_tt | real | The average access travel time to get from the origin(s) to the first public transport halt(s) |
 | avg_egress_distance | real | The average distance from the last public transport halt(s) to the destination(s) |
