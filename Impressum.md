@@ -1,56 +1,49 @@
 ==Impressum gem. § 5 TMG und § 55 Medienstaatsvertrag==
 
-Deutsches Zentrum für Luft- und Raumfahrt e. V. (DLR)
-
-Linder Höhe
-
-51147 Köln
-
-Telefon: +49 2203 601-0
-
-Telefax: +49 2203 67310
-
-E-Mail: contact-hpc-against-corona [at] dlr.de
-
-WWW: https://www.dlr.de/
+Deutsches Zentrum für Luft- und Raumfahrt e. V. (DLR)  
+Linder Höhe  
+51147 Köln  
+Telefon: +49 2203 601-0  
+Telefax: +49 2203 67310  
+E-Mail: daniel.krajzewicz [at] dlr.de  
+WWW: https://www.dlr.de/  
 
 
 Gesetzlicher Vertreter des DLR ist der Vorstand, bestehend aus Prof. Dr. Anke Kaysser-Pyzalla, Klaus Hamacher (stellvertretender Vorsitzender des Vorstands), Prof. Dr. rer. nat. Hansjörg Dittus, Prof. Dr.-Ing. Karsten Lemmer und Dr.-Ing. Walther Pelzer.
 
-Sitz des Vorstands:
+Sitz des Vorstands:  
 Deutsches Zentrum für Luft- und Raumfahrt (DLR), Linder Höhe, 51147 Köln.
 
 Der Vorstand kann auch durch von ihm ermächtigte Personen vertreten werden. Auskünfte über den Umfang der Ermächtigung erteilt der Leiter Allgemeine Rechtsangelegenheiten des DLR, Linder Höhe, 51147 Köln.
 
-Registergericht / Registernummer:
+Registergericht / Registernummer:  
 Amtsgericht Bonn, VR 2780
 
-Umsatzsteuer-Identifikationsnummer:
+Umsatzsteuer-Identifikationsnummer:  
 DE 121965658
 
-Verantwortliche/r nach § 55 Abs. 2 Medienstaatsvertrag:
+Verantwortliche/r nach § 55 Abs. 2 Medienstaatsvertrag:  
 Martin J. Kühn, Linder Höhe, 54117 Köln
 
-Das Portal wird betreut durch:
-Deutsches Zentrum für Luft- und Raumfahrt (DLR)
-Institut für Softwaretechnologie
-Linder Höhe
-51147 Köln
+Die Seite wird betreut durch:  
+Deutsches Zentrum für Luft- und Raumfahrt (DLR)  
+Institut für Verkehrsforschung  
+Linder Höhe  
+51147 Köln  
 
 Redaktion:
-Martin J. Kühn
+Daniel Krajzewicz
 
-Inhaltlich verantwortlich:
-Martin J. Kühn (Deutsches Zentrum für Luft- und Raumfahrt)
-Michael Meyer-Hermann (Helmholtz-Zentrum für Infektionsforschung)
-Sebastian Binder (Helmholtz-Zentrum für Infektionsforschung)
-Haftungshinweis:
+Inhaltlich verantwortlich:  
+Daniel Krajzewicz (Deutsches Zentrum für Luft- und Raumfahrt)
+
+Haftungshinweis:  
 Für Vollständigkeit, Fehler redaktioneller und technischer Art, Auslassungen usw. sowie die Richtigkeit der Inhalte wird keine Haftung übernommen. Insbesondere wird keine Gewähr für die Vollständigkeit und Richtigkeit von Informationen übernommen, die über weiterführende Links erreicht werden. Trotz sorgfältiger inhaltlicher Kontrolle übernehmen wir keine Haftung für die Inhalte externer Links. Für den Inhalt der verlinkten Seiten sind ausschließlich deren Betreiber verantwortlich. Falls Sie Fehler inhaltlicher oder technischer Art entdecken, teilen Sie uns dies bitte mit.
 
-Technische Betreuung:
-E-Mail: dlr-infomaster [at] dlr.de
+Technische Betreuung:  
+E-Mail: daniel.krajzewicz [at] dlr.de
 
-Nutzungsbedingungen für DLR-Bild- und Videomaterial:
+Nutzungsbedingungen für DLR-Bild- und Videomaterial:  
 Die Rechte aller auf dieser Website verwendeten Bilder und Videos liegen, sofern nicht anders angegeben, beim Deutschen Zentrum für Luft- und Raumfahrt e.V. (DLR).
 
 Sofern ausdrücklich angegeben (z.B. unter „Informationen“ zum jeweiligen Werk), stehen Bilder und Videos des DLR unter einer Creative Commons Namensnennung 3.0 Deutschland Lizenz. Das heißt, Sie dürfen das Werk bzw. den Inhalt vervielfältigen, verbreiten und öffentlich zugänglich machen, Abwandlungen und Bearbeitungen des Werkes bzw. Inhaltes anfertigen und das jeweilige Werk kommerziell nutzen, wenn Sie den Namen des DLR wie folgt ausdrücklich und gut lesbar nennen. Beispiele: "Bild: DLR, CC-BY 3.0", "Bilder: DLR, CC-BY 3.0", "Video: DLR, CC-BY 3.0".
@@ -71,12 +64,11 @@ Die Creative Commons-Lizenz erstreckt sich nicht auf das DLR-Logo und seine Best
 
 Bei Fragen zum DLR-Bildmaterial wenden Sie sich bitte an:
 
-Deutsches Zentrum für Luft- und Raumfahrt e.V. (DLR)
-Abteilung Politikbeziehungen und Kommunikation
-Linder Höhe
-51147 Köln
-Postanschrift: 51170
-
-Köln Telefon: +49 2203 601-2116
-Telefax: +49 2203 601-3249
-E-Mail: bildredaktion [at] dlr.de
+Deutsches Zentrum für Luft- und Raumfahrt e.V. (DLR)  
+Abteilung Politikbeziehungen und Kommunikation  
+Linder Höhe  
+51147 Köln  
+Postanschrift: 51170  
+Köln Telefon: +49 2203 601-2116  
+Telefax: +49 2203 601-3249  
+E-Mail: bildredaktion [at] dlr.de  
