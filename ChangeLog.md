@@ -12,6 +12,7 @@
 * [issue #28](https://github.com/DLR-VF/UrMoAC/issues/28) the precision of floating point values in output can be changed using the --precision <INT> option (default: 2)
 
 ## Debugging and Improvements
+* We had a degradation between August 2021 and February 2022 that made public transport routing impossible
 * [issue #25](https://github.com/DLR-VF/UrMoAC/issues/25) solved: source weights are not used when no aggregation area is given
 * improved (faster) subnets removal
 * output
