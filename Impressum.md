@@ -1,12 +1,19 @@
 ==Impressum gem. § 5 TMG und § 55 Medienstaatsvertrag==
 
- Deutsches Zentrum für Luft- und Raumfahrt e. V. (DLR)
- Linder Höhe
- 51147 Köln
- Telefon: +49 2203 601-0
- Telefax: +49 2203 67310
- E-Mail: contact-hpc-against-corona [at] dlr.de
- WWW: https://www.dlr.de/
+Deutsches Zentrum für Luft- und Raumfahrt e. V. (DLR)
+
+Linder Höhe
+
+51147 Köln
+
+Telefon: +49 2203 601-0
+
+Telefax: +49 2203 67310
+
+E-Mail: contact-hpc-against-corona [at] dlr.de
+
+WWW: https://www.dlr.de/
+
 
 Gesetzlicher Vertreter des DLR ist der Vorstand, bestehend aus Prof. Dr. Anke Kaysser-Pyzalla, Klaus Hamacher (stellvertretender Vorsitzender des Vorstands), Prof. Dr. rer. nat. Hansjörg Dittus, Prof. Dr.-Ing. Karsten Lemmer und Dr.-Ing. Walther Pelzer.
 
