@@ -21,6 +21,7 @@
   * [How To Release](DeveloperHowToRelease)
   * [Philoshophy](DeveloperPhiloshophy)
   * [Todo](Todo)
+  * [Monthly Meetings](Monthly)
 * [Publications / Literature](Bibliography)
 * [Projects](Projects) (incomplete)
 * [Impressum](Impressum) (German)
