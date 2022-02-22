@@ -77,6 +77,7 @@ Please note that some options may be defined using an abbreviation; non-abbrevia
 | --origins-to-road-output _&lt;OUTPUT&gt;_ | N/A (optional) | Defines output of the mapping between from-objects to the road. |
 | --destinations-to-road-output _&lt;OUTPUT&gt;_ | N/A (optional) | Defines output of the mapping between to-objects to the road. |
 | --dropprevious | N/A (optional) | When set, previous output with the same name is replaced. |
+| --comment | N/A (optional) | When set, comments that include all set options are written to the generated PostGIS databases. |
 
 ## Reporting Options
 | Option  | Default | Explanation |
