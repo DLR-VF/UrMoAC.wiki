@@ -12,6 +12,7 @@ To run [PostgreSQL](https://www.postgresql.org/) + [PostGIS](https://postgis.net
 * add [PostGIS](https://postgis.net/) extensions (`CREATE EXTENSION postgis;`)
 * add a user named `urmoactests` with `urmoactests` as password (`create user urmoactests with encrypted password 'urmoactests'`)
 * give the user access to the database (`GRANT ALL PRIVILEGES ON DATABASE urmoac_postgres_tests TO urmoactests;`)
+* execute &lt;URMOAC&gt;\tests\runUrMoACPostgresTests.bat
 
 
 
