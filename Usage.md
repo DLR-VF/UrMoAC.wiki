@@ -15,7 +15,6 @@ Below, you may find an explanation about how to use UrMoAC.
   6. the map projection, defined on the command line.
 * There are other [options](Options) that control the behaviour.
 * Of course, the tool assumes specific [input data formats](InputDataFormats) for defining sources, destinations, the road network, and, if used, the public transport network. There are some [import tools](ImportTools), e.g. for importing OpenStreetMap networks or importing GTFS public transport definitions.
-* You may as well find some [visualisation tools](VisualisationTools) that help you in generating views of the generated data.
 
 ## Basic example
 
