@@ -6,7 +6,7 @@ To run the tests
 * Export an executable jar to &lt;URMOAC&gt;\bin\UrMoAC.jar
 * execute &lt;URMOAC&gt;\tests\runUrMoACTests.bat
 
-To run Postgres + PostGIS tests
+To run Postgres + PostGIS tests you additionally have to
 
 * build a local (at localhost) database named `urmoac_postgres_tests`
 * add PostGIS extensions (`CREATE EXTENSION postgis;`)
