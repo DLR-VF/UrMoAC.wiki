@@ -7,9 +7,9 @@ Below, you may find an explanation about how to use UrMoAC.
 * Some of the supporting [import scripts](ImportScripts) are written in [Python](https://www.python.org/). You need [Python](https://www.python.org/) in version 3 to run them.
 * The tool reads data from files or a [PostGIS](https://postgis.net/)-enabled SQL-database. We usually use [PostgreSQL](https://www.postgresql.org/) with [PostGIS](https://postgis.net/) extensions.
 * The tool requires at least the following information: 
-  1. a list of (at least one) origin, read from a database, 
-  2. a list of (at least one) destination, read from a database, 
-  3. a road network, read from a database, 
+  1. a list of (at least one) origin
+  2. a list of (at least one) destination
+  3. a road network
   4. the mode of transport to use, defined on the command line, 
   5. the routing time, defined on the command line, 
   6. the map projection, defined on the command line.
