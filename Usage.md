@@ -20,7 +20,7 @@ Below, you may find an explanation about how to use UrMoAC.
 
 For computing the accessibility of places stored in destinations.csv from places stored in sources.csv by bike using the road network stored in network.csv, write:
 
-    java -jar UrMoAC.jar --from file;sources.csv --to file;destinations.csv --net file;network.csv --nm-output file;nm_output.csv --mode bicycle --time 0
+    java -jar UrMoAC.jar --from sources.csv --to destinations.csv --net network.csv --nm-output nm_output.csv --mode bicycle --time 0
 
 
 
