@@ -99,6 +99,7 @@ Currently, the following definition files are available:
 [osmdb_buildStructures.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osm/osmdb_buildStructures.py) is currently under development and experimental.
 
 ## Importing [GTFS](https://developers.google.com/transit/gtfs/)
+
 If accessibilities for using public transport shall be computed, UrMoAC requires the representation of the public transport offer within the region in form of [GTFS](https://developers.google.com/transit/gtfs/) data. [GTFS](https://developers.google.com/transit/gtfs/) data comes as text files. For using it with UrMoAC, it has to be imported into the database. The script [importGTFS.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/importGTFS.py) does this.
 
 [importGTFS.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/importGTFS.py) is called like the other UrMoAC import scripts:
@@ -113,10 +114,18 @@ Where:
 * _&lt;USER&gt;_: the name of the user who has access (can generate tables and write into them) the database
 * _&lt;PASSWD&gt;_: the password of the user
 
-Possible extensions
+### Possible extensions
 
 * make extending stops by lines optional
 * import only necessary or only mandatory items
 * add functionality to build a shapes table where each shape is represented by a linestring
 * add a regional filter (import only within a certain area)
+
+### GTFS sources and projects
+* [General Transit Feed Specification - GTFS](https://gtfs.org/)
+* [Germany-wide GTFS](https://gtfs.de/)
+* [GTFS overview/repository](https://transitfeeds.com/)
+* [crodsourcing GTFS](https://www.transit.land/)
+
+
 
