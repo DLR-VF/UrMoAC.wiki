@@ -113,4 +113,10 @@ Where:
 * _&lt;USER&gt;_: the name of the user who has access (can generate tables and write into them) the database
 * _&lt;PASSWD&gt;_: the password of the user
 
-Please notice that [importGTFS.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/importGTFS.py) only imports those parts of GTFS tables that are required by UrMoAC.
+Possible extensions
+
+* make extending stops by lines optional
+* import only necessary or only mandatory items
+* add functionality to build a shapes table where each shape is represented by a linestring
+
+
