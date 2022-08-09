@@ -118,5 +118,5 @@ Possible extensions
 * make extending stops by lines optional
 * import only necessary or only mandatory items
 * add functionality to build a shapes table where each shape is represented by a linestring
-
+* add a regional filter (import only within a certain area)
 
