@@ -27,6 +27,26 @@ Open the command line. Go to the directory you just cloned. Type:
 et voila. All dependencies will be downloaded and there will be a new folder called target which includes the executable UrMoAccessibilityComputer-[VERSION]-SNAPSHOT-executable.jar.
 
 
+
+## Shaded JAR using Maven
+
+You can build a shaded JAR file to execute UrMoAC. 
+UrMoAC contains the external library optionslib (see libs directory). 
+
+To build the JAR file correctly you need to add the optionslib to your local Maven repositories using the following command:
+
+```shell
+mvn install:install-file -Dfile=libs/optionslib-1.2.jar -DgroupId=de.dks.utils.options -DartifactId=optionslib -Dversion=1.2 -Dpackaging=jar        
+```
+
+After that, you can build the final JAR using:
+```shell
+mvn clean package
+```
+
+After finishing the build process, you will see a target directory in your project directory that contains the shaded JAR file.
+
+
 ## Eclipse import
 
 Install m2e plugin for eclipse.
