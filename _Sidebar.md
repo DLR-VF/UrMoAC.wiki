@@ -22,6 +22,6 @@
   * [Philoshophy](DeveloperPhiloshophy)
   * [Todo](Todo)
   * [Monthly Meetings](Monthly)
-* [Publications / Literature](Bibliography)
+* [Publications](Publications)
 * [Projects](Projects) (incomplete)
 * [Impressum](Impressum) (German)
