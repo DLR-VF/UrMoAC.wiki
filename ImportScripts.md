@@ -1,4 +1,7 @@
-Please notice that at first, you need a running PostgreSQL database with PostGIS extensions.
+Currently, only scripts that import data into a [PostGIS](https://postgis.net/)-enabled SQL-database.
+
+As such, you need a running [PostgreSQL](https://www.postgresql.org/) database with [PostGIS](https://postgis.net/) extensions.
+
 
 ## Importing Shapefiles
 Importing shapefiles is done using the tools brought by PostgreSQL:
@@ -15,8 +18,8 @@ The purpose of the [osm2db.py](https://github.com/DLR-VF/UrMoAC/blob/master/tool
 
 The [osm2db.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osm/osm2db.py) tool gets two parameter on the command line:
 
-* The definition of the database and the access to it that shall be used to store the data
-* The OSM XML file to get the data from
+* The definition of the database and the access to it that shall be used to store the data;
+* The OSM XML file to get the data from.
 
 Consequently, the call is:
 
@@ -24,26 +27,26 @@ Consequently, the call is:
 
 Where:
 
-* _&lt;HOST&gt;_: the name of your database server
-* _&lt;DB&gt;_: the name of your database
-* _&lt;SCHEMA&gt;_: the database schema to store the database tables at
-* _&lt;PREFIX&gt;_: a prefix for the database tables
-* _&lt;USER&gt;_: the name of the user who has access (can generate tables and write into them) the database
-* _&lt;PASSWD&gt;_: the password of the user
-* _&lt;FILE&gt;_: the name of the OSM XML file that shall be imported.
+* ___&lt;HOST&gt;___: the name of your database server
+* ___&lt;DB&gt;___: the name of your database
+* ___&lt;SCHEMA&gt;___: the database schema to store the database tables at
+* ___&lt;PREFIX&gt;___: a prefix for the database tables
+* ___&lt;USER&gt;___: the name of the user who has access (can generate tables and write into them) the database
+* ___&lt;PASSWD&gt;___: the password of the user
+* ___&lt;FILE&gt;___: the name of the OSM XML file that shall be imported.
 
 The tool reads the OSM nodes, ways, and relations and stores them into generated database tables. The generated database tables are:
 
-* <i>&lt;PREFIX&gt;</i>_member: an OSM relation member (rid - relation id, elemid - the element id, type - the element's type as text, role - the element's role as text, idx - the element's index)
-* <i>&lt;PREFIX&gt;</i>_node: an OSM node (id, pos - the position in WGS84)
-* <i>&lt;PREFIX&gt;</i>_ntag: a node attribute (id, k - key as text, v - value as text)
-* <i>&lt;PREFIX&gt;</i>_rel: an OSM relation (id)
-* <i>&lt;PREFIX&gt;</i>_rtag: a relation attribute (id, k - key as text, v - value as text)
-* <i>&lt;PREFIX&gt;</i>_way: an OSM way (id, refs - list of geometry node ids)
-* <i>&lt;PREFIX&gt;</i>_wtag: a way attribute (id, k - key as text, v - value as text)
+* <b><i>&lt;PREFIX&gt;</i>_member</b>: an OSM relation member (rid - relation id, elemid - the element id, type - the element's type as text, role - the element's role as text, idx - the element's index)
+* <b><i>&lt;PREFIX&gt;</i>_node</b>: an OSM node (id, pos - the position in WGS84)
+* <b><i>&lt;PREFIX&gt;</i>_ntag</b>: a node attribute (id, k - key as text, v - value as text)
+* <b><i>&lt;PREFIX&gt;</i>_rel</b>: an OSM relation (id)
+* <b><i>&lt;PREFIX&gt;</i>_rtag</b>: a relation attribute (id, k - key as text, v - value as text)
+* <b><i>&lt;PREFIX&gt;</i>_way</b>: an OSM way (id, refs - list of geometry node ids)
+* <b><i>&lt;PREFIX&gt;</i>_wtag</b>: a way attribute (id, k - key as text, v - value as text)
 
 ### Building the road network from [OpenStreetMap](http://www.openstreetmap.org) data
-After inserting the data into the database using [osm2db.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osm/osm2db.py), you may extract/build the transport network using this data. This is done using the [osmdb_buildWays.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osm/osmdb_buildWays.py) script. It reads the imported OSM data and builds a database table that matches the road network representation used by UrMoAC. The generated database table is called "&lt;PREFIX&gt;_network".
+After inserting the data into the database using [osm2db.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osm/osm2db.py), you may extract/build the transport network using this data. This is done using the [osmdb_buildWays.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osm/osmdb_buildWays.py) script. It reads the imported OSM data and builds a database table that matches the road network representation used by UrMoAC. The generated database table is called "<b><i>&lt;PREFIX</i>&gt;_network</b>".
 
 The call is:
 
@@ -51,12 +54,12 @@ The call is:
 
 Where:
 
-* _&lt;HOST&gt;_: the name of your database server
-* _&lt;DB&gt;_: the name of your database
-* _&lt;SCHEMA&gt;_: the database schema to store the database tables at
-* _&lt;PREFIX&gt;_: a prefix for the database tables
-* _&lt;USER&gt;_: the name of the user who has access (can generate tables and write into them) the database
-* _&lt;PASSWD&gt;_: the password of the user
+* ___&lt;HOST&gt;___: the name of your database server;
+* ___&lt;DB&gt;___: the name of your database;
+* ___&lt;SCHEMA&gt;___: the database schema to store the database tables at;
+* ___&lt;PREFIX&gt;___: a prefix for the database tables;
+* ___&lt;USER&gt;___: the name of the user who has access (can generate tables and write into them) the database;
+* ___&lt;PASSWD&gt;___: the password of the user.
 
 ### Using [OpenStreetMap](http://www.openstreetmap.org) data to build tables of certain structures
 The script [osmdb_buildStructures.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osm/osmdb_buildStructures.py) builds a database table that can be used to read sources / destinations from by parsing the contents of an OSM representation imported using [osm2db.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osm/osm2db.py).
@@ -72,7 +75,7 @@ For this purpose, [osmdb_buildStructures.py](https://github.com/DLR-VF/UrMoAC/bl
 <FILTER>
 ```
 
-The _&lt;OSM_DATATYPE&gt;_ is one of "node", "way", and "relation". After this data type definition, the filtering options are given that describe which elements of this data type shall be included. Each line describes a single set and the sets will be merged. A _&lt;FILTER&gt;_ includes one or more key/value pairs. If more than one is given, they are divided by a '&'. An element needs to match all of the key/value pairs within a line for being included.
+The _&lt;OSM_DATATYPE&gt;_ is one of "node", "way", and "relation". After this data type definition, the filtering options are given that describe which elements of this data type shall be included. Each line describes a single set and the sets will be merged. A ___&lt;FILTER&gt;___ includes one or more key/value pairs. If more than one is given, they are divided by a '&'. An element needs to match all of the key/value pairs within a line for being included.
 
 Some examples:
 
@@ -106,13 +109,13 @@ If accessibilities for using public transport shall be computed, UrMoAC requires
 ```python importGTFS.py <INPUT_PATH> <HOST>;<DB>;<SCHEMA>.<PREFIX>;<USER>;<PASSWD>```
 Where:
 
-* _&lt;INPUT_PATH&gt;_: the path to the folder the GTFS files are located within
-* _&lt;HOST&gt;_: the name of your database server
-* _&lt;DB&gt;_: the name of your database
-* _&lt;SCHEMA&gt;_: the database schema to store the database tables at
-* _&lt;PREFIX&gt;_: a prefix for the database tables
-* _&lt;USER&gt;_: the name of the user who has access (can generate tables and write into them) the database
-* _&lt;PASSWD&gt;_: the password of the user
+* ___&lt;INPUT_PATH&gt;___: the path to the folder the GTFS files are located within;
+* ___&lt;HOST&gt;___: the name of your database server;
+* ___&lt;DB&gt;___: the name of your database;
+* ___&lt;SCHEMA&gt;___: the database schema to store the database tables at;
+* ___&lt;PREFIX&gt;___: a prefix for the database tables;
+* ___&lt;USER&gt;___: the name of the user who has access (can generate tables and write into them) the database;
+* ___&lt;PASSWD&gt;___: the password of the user.
 
 ### Possible extensions
 
@@ -120,12 +123,6 @@ Where:
 * import only necessary or only mandatory items
 * add functionality to build a shapes table where each shape is represented by a linestring
 * add a regional filter (import only within a certain area)
-
-### GTFS sources and projects
-* [General Transit Feed Specification - GTFS](https://gtfs.org/)
-* [Germany-wide GTFS](https://gtfs.de/)
-* [GTFS overview/repository](https://transitfeeds.com/)
-* [crodsourcing GTFS](https://www.transit.land/)
 
 
 

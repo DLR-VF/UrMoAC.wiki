@@ -8,13 +8,13 @@ What the tool basically does is to load a set of origin locations and a set of d
 
 Some features:
 
-* input is read from databases or files (CSV);
+* input is read from databases or files;
 * variable sources / destinations;
 * variable aggregation options;
 * weights for sources and destinations;
 * flexible limits for search: max. time, max. distance, max. number, max. seen value, nearest only;
 * support for different transport modes, as well as intermodal accessibilities;
-* GTFS-based public transport accessibility computation;
+* [GTFS](https://gtfs.org/)-based public transport accessibility computation;
 * possibility to read time-dependent travel times (for motorised individual traffic);
 * support for data preparation and visualisation.
 
@@ -22,9 +22,9 @@ The tool has been developed at the [Institute of Transport Research](http://www.
 
 Its methods are comprehensively described in [[1]](Bibliography#1), yet this document might be outdated. We hope to include further documentation at these pages.
 
-Please note that this documentation describes the github-version (master branch) of this tool. It may differ from the past release. We highly advice you to use one of the past releases. A documentation should be included.
+Please note that this documentation describes the github-version (master branch) of this tool. It may differ from the past release. We highly advice you to use one of the past, stable releases. A documentation should be included.
 
-**When using it, you are obligated to cite it as:**
+**When using it, you should cite it as:**
 
 Krajzewicz, Daniel und Heinrichs, Dirk und Cyganski, Rita (2017) [_Intermodal Contour Accessibility Measures Computation Using the 'UrMo Accessibility Computer'_](https://elib.dlr.de/118235/). International Journal On Advances in Systems and Measurements, 10 (3&4), pp. 111-123. IARIA.
 

@@ -1,15 +1,16 @@
 Below, you may find the command line options the tool uses, sorted by their scope.
 
-Please note that some options may be defined using an abbreviation; non-abbreviated option names start with '--`'; abbreviated option names are only one character long and start with '-'.
+Please note that some options may be defined using an abbreviation; non-abbreviated option names start with '--' (two minus signs); abbreviated option names are only one character long and start with '-' (one minus sign).
 
 ## Input Options
 ### Basic Definitions
 | Option  | Default | Explanation |
 | ---- | ---- | ---- |
-| --from _&lt;OBJECT_SOURCE&gt;_<br>-f _&lt;OBJECT_SOURCE&gt;_ | N/A (mandatory) | Defines the data source of origins. |
-| --to _&lt;OBJECT_SOURCE&gt;_<br>-t _&lt;OBJECT_SOURCE&gt;_ | N/A (mandatory) | Defines the data source of destinations. |
-| --net _&lt;NET_SOURCE&gt;_<br>-n _&lt;NET_SOURCE&gt;_ | N/A (mandatory) | Defines the road network to load. |
-| --mode _['passenger', 'foot', 'bicycle']_ | N/A (mandatory) | The mode to use. |
+| --config _&lt;CONFIGURATION&gt;_<br>-c _&lt;CONFIGURATION&gt;_ | N/A (optional) | Defines the configuration to load. |
+| --from _&lt;OBJECT_SOURCE&gt;_<br>-f _&lt;OBJECT_SOURCE&gt;_ | N/A (__mandatory__) | Defines the data source of origins. |
+| --to _&lt;OBJECT_SOURCE&gt;_<br>-t _&lt;OBJECT_SOURCE&gt;_ | N/A (__mandatory__) | Defines the data source of destinations. |
+| --net _&lt;NET_SOURCE&gt;_<br>-n _&lt;NET_SOURCE&gt;_ | N/A (__mandatory__) | Defines the road network to load. |
+| --mode _['passenger', 'foot', 'bicycle']_ | N/A (__mandatory__) | The transport mode to use. |
 | --from-agg _&lt;OBJECT_SOURCE&gt;_ | N/A (optional) | Defines the data source of origin aggregation areas. |
 | --to-agg _&lt;OBJECT_SOURCE&gt;_ | N/A (optional) | Defines the data source of destination aggregation areas. |
 | --pt _&lt;GTFS_TABLES_PREFIX&gt;_<br>-p _&lt;GTFS_TABLES_PREFIX&gt;_ | N/A (optional) | Defines the GTFS-based public transport representation. |
@@ -22,26 +23,25 @@ Please note that some options may be defined using an abbreviation; non-abbrevia
 | Option  | Default | Explanation |
 | ---- | ---- | ---- |
 | --from.filter _&lt;FILTER&gt;_<br>-F _&lt;FILTER&gt;_ | N/A (optional) | Defines a filter for origins to load. |
-| --from.id _&lt;COLUMN_NAME&gt;_ | N/A (optional) | Defines the column name of the origins' ids. |
-| --from.geom _&lt;COLUMN_NAME&gt;_ | N/A (optional) | Defines the column name of the origins' geometries. |
+| --from.id _&lt;COLUMN_NAME&gt;_ | "gid" | Defines the column name of the origins' ids. |
+| --from.geom _&lt;COLUMN_NAME&gt;_ | "the_geom" | Defines the column name of the origins' geometries. |
 | --to.filter _&lt;FILTER&gt;_<br>-T _&lt;FILTER&gt;_ | N/A (optional) | Defines a filter for destinations to load. |
-| --to.id _&lt;COLUMN_NAME&gt;_ | N/A (optional) | Defines the column name of the destinations' ids. |
-| --to.geom _&lt;COLUMN_NAME&gt;_ | N/A (optional) | Defines the column name of the destinations' geometries. |
+| --to.id _&lt;COLUMN_NAME&gt;_ | "gid" | Defines the column name of the destinations' ids. |
+| --to.geom _&lt;COLUMN_NAME&gt;_ | "the_geom" | Defines the column name of the destinations' geometries. |
 | --from-agg.filter _&lt;FILTER&gt;_ | N/A (optional) | Defines a filter for origins aggregations' to load. |
-| --from-agg.id _&lt;COLUMN_NAME&gt;_ | N/A (optional) | Defines the column name of the origins aggregations' ids. |
-| --from-agg.geom _&lt;COLUMN_NAME&gt;_ | N/A (optional) | Defines the column name of the origins aggregations' geometries. |
+| --from-agg.id _&lt;COLUMN_NAME&gt;_ | "gid" | Defines the column name of the origins aggregations' ids. |
+| --from-agg.geom _&lt;COLUMN_NAME&gt;_ | "the_geom" | Defines the column name of the origins aggregations' geometries. |
 | --to-agg.filter _&lt;FILTER&gt;_ | N/A (optional) | Defines a filter for destination aggregations' to load. |
-| --to-agg.id _&lt;COLUMN_NAME&gt;_ | N/A (optional) | Defines the column name of the destination aggregations' ids. |
-| --to-agg.geom _&lt;COLUMN_NAME&gt;_ | N/A (optional) | Defines the column name of the destination aggregations' geometries. |
-| --net.vmax _&lt;COLUMN_NAME&gt;_ | N/A (optional) | Defines the column name of networks's vmax attribute. |
+| --to-agg.id _&lt;COLUMN_NAME&gt;_ | "gid" | Defines the column name of the destination aggregations' ids. |
+| --to-agg.geom _&lt;COLUMN_NAME&gt;_ | "the_geom" | Defines the column name of the destination aggregations' geometries. |
+| --net.vmax _&lt;COLUMN_NAME&gt;_ | "vmax" | Defines the column name of networks's vmax attribute. |
 | --subnets | N/A (optional) | When set, unconnected network parts are not removed. |
 
 ## Weighting Options
 | Option  | Default | Explanation |
 | ---- | ---- | ---- |
-| --weight _&lt;FIELD&gt;_<br>-W _&lt;FIELD&gt;_ | N/A (optional) | An optional weighting attribute for the origins. |
-| --variable _&lt;FIELD&gt;_<br>-V _&lt;FIELD&gt;_ | N/A (optional) | An optional destinations' variable to collect. |
-| --threads _&lt;INTEGER&gt;_ | N/A (optional) | The number of threads to use. |
+| --weight _&lt;FIELD&gt;_<br>-W _&lt;FIELD&gt;_ | "" | An optional weighting attribute for the origins. |
+| --variable _&lt;FIELD&gt;_<br>-V _&lt;FIELD&gt;_ | "" | An optional destinations' variable to collect. |
 
 ## Routing Options
 | Option  | Default | Explanation |
@@ -60,9 +60,18 @@ Please note that some options may be defined using an abbreviation; non-abbrevia
 | Option  | Default | Explanation |
 | ---- | ---- | ---- |
 | --pt-boundary _&lt;BOUNDARY_SOURCE&gt;_ | N/A (optional) | Defines the data source of the boundary for the PT offer. |
-| --date _&lt;DATE&gt;_ | N/A (optional) | The date for which the accessibilities shall be computed. |
+| --date _&lt;DATE&gt;_ | N/A (optional); mandatory when using public transport | The date for which the accessibilities shall be computed. |
 | --entrainment _&lt;ENTRAINMENT_SOURCE&gt;_<br>-e _&lt;ENTRAINMENT_SOURCE&gt;_ | N/A (optional) | Data source for entrainment description. |
 | --pt-restriction _&lt;CARRIERS&gt;_<br>-P _&lt;CARRIERS&gt;_ | N/A (optional) | A list of carriers that shall be loaded (all are loaded if not given). |
+
+## Custom Mode Options
+| Option  | Default | Explanation |
+| ---- | ---- | ---- |
+| --custom.vmax _&lt;DOUBLE&gt;_ | N/A (optional) | Maximum velocity of the custom mode. |
+| --custom.kkc-per-hour _&lt;DOUBLE&gt;_ | N/A (optional) | kkc used per hour when using the custom mode. |
+| --custom.co2-per-km _&lt;DOUBLE&gt;_ | N/A (optional) | CO2 emitted per kilometer when using the custom mode. |
+| --custom.price-per-km _&lt;DOUBLE&gt;_ | N/A (optional) | Price for using the custom mode per kilometre. |
+| --custom.allowed _&lt;MODE&gt;[;_&lt;MODE&gt;_]*_ | N/A (optional) | The type of roads the custom mode can use (combination of 'foot', 'bike', 'passenger' divided by ';'). |
 
 ## Output Options
 | Option  | Default | Explanation |
@@ -77,12 +86,16 @@ Please note that some options may be defined using an abbreviation; non-abbrevia
 | --origins-to-road-output _&lt;OUTPUT&gt;_ | N/A (optional) | Defines output of the mapping between from-objects to the road. |
 | --destinations-to-road-output _&lt;OUTPUT&gt;_ | N/A (optional) | Defines output of the mapping between to-objects to the road. |
 | --dropprevious | N/A (optional) | When set, previous output with the same name is replaced. |
-| --comment | N/A (optional) | When set, comments that include all set options are written to the generated PostGIS databases. |
+| --precision _&lt;INTEGER&gt;_ | 2 | Defines the number of digits after the decimal point. |
+| --comment | N/A (optional) | Adds a comment with the used options into generated output dbs. |
 
-## Reporting Options
+## Process Options
 | Option  | Default | Explanation |
 | ---- | ---- | ---- |
+| --threads _&lt;INTEGER&gt;_ | 1 | The number of threads to use. |
 | --verbose<br>-v | N/A (optional) | Prints what is being done. |
+| --save-config _&lt;FILENAME&gt;_ | N/A (optional) | Saves the set options as a configuration file. |
+| --save-template _&lt;FILENAME&gt;_ | N/A (optional) | Saves a configuration template to add options to. |
 | --help<br>-? | N/A (optional) | Prints the help screen. |
 
 

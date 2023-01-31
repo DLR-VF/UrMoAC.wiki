@@ -1,9 +1,10 @@
-Please find some legality information below.
+Please find some legal information below.
 
 ## Support
-Please note that we cannot offer any support beyond a co-development or application within projects.
-
 If you find something not explained properly or if you have found a bug, please let us know. We are as well open to evaluate new possibilities for applying this tool, so don't hesitate to contact us in such cases.
+
+Please note that we cannot offer any extensive support on an informal base.
+
 
 ## Contributing
 We do not have any formal guidelines for extending the tool. Just drop us a mail if you want to have your changes being included.
@@ -15,7 +16,7 @@ Authors (in the order of appearance):
 
 - [Daniel Krajzewicz](http://github.com/dkrajzew) (design, implementation)
 - [Simon Nieland](https://github.com/SimonNieland) (testing, execution, evaluation)
-- [Alain Schengen](https://github.com/motaa) (gui, implementation)
+- [Alain Schengen](https://github.com/motaa) (implementation)
 - [Yannick Voigt](https://github.com/yv97) (implementation)
 
 Co-authors and Users:

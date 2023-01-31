@@ -5,17 +5,17 @@
 * network prunning
 * aggregation, including prunning
 * Formats description
-  * GTFS-fields
+    * GTFS-fields
 * GTFS
-  * rechecking connections
+    * rechecking connections
 * Interna
-  * output building / aggregation process
-  * intermodal routing
+    * output building / aggregation process
+    * intermodal routing
 * incomplete: Visualisation, Tutorials, methods/mapping, projects
 
 ## Tests
 * mapping
-  * after extension for pedestrians
-  * diagonal
-  * beyond street
-  * distances
+    * after extension for pedestrians
+    * diagonal
+    * beyond street
+    * distances
