@@ -8,16 +8,15 @@
 
 * check whether the code is clean
     * The methods should be documented
-    * TODOs / !!! should be removed - maybe formulating them as github-Issues is an option
+    * TODOs / "!!!" should be removed - maybe formulating them as github-Issues is an option
     * formatting should be updated
 
 * build release zips
     * Export UrMoAC to a jar with included or adjacent libraries it uses
-    * !!!
 
 * build the release on github
-    * the tag should be the current semantic version (&lt;VERSION&gt;)
-    * the name should be "UrMoAC-&lt;VERSION&gt;"
+    * the tag should be the current semantic version (***&lt;VERSION&gt;***)
+    * the name should be "**UrMoAC-*&lt;VERSION&gt;***"
     * add some notes about what has been changed (see below)
     * add the compressed docs to the release
 

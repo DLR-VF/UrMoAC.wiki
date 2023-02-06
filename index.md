@@ -14,13 +14,13 @@ Some features:
 * weights for sources and destinations;
 * flexible limits for search: max. time, max. distance, max. number, max. seen value, nearest only;
 * support for different transport modes, as well as intermodal accessibilities;
-* [GTFS](https://gtfs.org/)-based public transport accessibility computation;
+* GTFS-based public transport accessibility computation;
 * possibility to read time-dependent travel times (for motorised individual traffic);
 * support for data preparation and visualisation.
 
 The tool has been developed at the [Institute of Transport Research](http://www.dlr.de/vf) of the [German Aerospace Center](http://www.dlr.de).
 
-Its methods are comprehensively described in [[1]](Bibliography#1), yet this document might be outdated. We hope to include further documentation at these pages.
+Its methods are comprehensively described in [[1]](Publications#1), yet this document might be outdated. We hope to include further documentation at these pages.
 
 Please note that this documentation describes the github-version (master branch) of this tool. It may differ from the past release. We highly advice you to use one of the past, stable releases. A documentation should be included.
 

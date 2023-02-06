@@ -7,18 +7,18 @@ As UrMoAC is a Java application, the most simple way to obtain a valid version i
 
 
 ## Install using Maven
-### Step 1:
+### Step 1: Clone the UrMoAC repository
 Be sure that you have installed git and download the source code using 
 
     git clone https://github.com/DLR-VF/UrMoAC.git
 
 on the command line in a folder of your choice.
 
-### Step 2:
+### Step 2: Set-up Maven
 An executable jar file can be built with maven. Please install maven (https://maven.apache.org/install.html) on your computer, and be sure that you include JAVA_HOME and M2_HOME in your environment variables.
 Add the maven/bin folder to your path (https://en.wikipedia.org/wiki/PATH_(variable) ) variable.
 
-### Step 3:
+### Step 3: Build using Maven
 Open the command line. Go to the directory you just cloned. Type:
 
     mvn package
