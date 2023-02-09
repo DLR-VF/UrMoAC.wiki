@@ -85,6 +85,19 @@ The same options are available for destinations (__--to.filter _&lt;FILTER&gt;__
 Please note that currently, UrMoAC uses the centroid of a given geometry as the respectively starting / ending position. This means, the geometry of an origin or a destination is arbitrary as long as it can be converted into a point using the PostGIS-function `ST_Centroid`.
 
 
+### SUMO (.poi.xml)
+
+You may load origins / destinations from [SUMO shapefiles](https://sumo.dlr.de/docs/Simulation/Shapes.html).
+
+Please note that currently only __numerical__ shape IDs are accepted.
+
+Please note that no projection is applied to locations stored in [SUMO shapefiles](https://sumo.dlr.de/docs/Simulation/Shapes.html) files, thereby you should set __--epsg 0__.
+
+The file type is recognized by the extension, i.e. use __--from _&lt;MYFILE&gt;_.poi.xml__ and __--to _&lt;MYFILE&gt;_.poi.xml__ to load origins or respectively destinations from [SUMO shapefiles](https://sumo.dlr.de/docs/Simulation/Shapes.html).
+
+
+
+
 
 ## Aggregation Areas
 
@@ -136,6 +149,19 @@ An aggregation area is represented using the following attributes in a database:
 | the_geom | PostGIS-Polygon | Defines the area's shape |
 
 Use __--from-agg jdbc:postgresql:_&lt;DB_HOST&gt;_;_&lt;SCHEMA&gt;_._&lt;TABLE&gt;_;_&lt;USER&gt;_;_&lt;PASSWORD&gt;___ to load origin aggregation areas from a database. See [Sources and Destinations](./InputDataFormats.md#/#origins-and-destinations) for an explanation.
+
+
+### SUMO (.poi.xml)
+
+You may load origin / destination aggregation areas from [SUMO shapefiles](https://sumo.dlr.de/docs/Simulation/Shapes.html).
+
+Please note that currently only __numerical__ shape IDs are accepted.
+
+Please note that no projection is applied to locations stored in [SUMO shapefiles](https://sumo.dlr.de/docs/Simulation/Shapes.html) files, thereby you should set __--epsg 0__.
+
+The file type is recognized by the extension, i.e. use __--from _&lt;MYFILE&gt;_.poi.xml__ and __--to _&lt;MYFILE&gt;_.poi.xml__ to load origin or respectively destination aggregation areas from [SUMO shapefiles](https://sumo.dlr.de/docs/Simulation/Shapes.html).
+
+
 
 
 
@@ -212,6 +238,18 @@ A road network is defined by the roads it consists of, and each road is represen
 Use __--net jdbc:postgresql:_&lt;DB_HOST&gt;_;_&lt;SCHEMA&gt;_._&lt;TABLE&gt;_;_&lt;USER&gt;_;_&lt;PASSWORD&gt;___ to load a network from a database. See [Sources and Destinations](./InputDataFormats.md#/#origins-and-destinations) for an explanation.
 
 
+### SUMO (.net.xml)
+
+You may directly load a [SUMO network](https://sumo.dlr.de/docs/Networks/SUMO_Road_Networks.html).
+
+Please note that no projection is applied to [SUMO networks](https://sumo.dlr.de/docs/Networks/SUMO_Road_Networks.html), thereby you should set __--epsg 0__.
+
+The file type is recognized by the extension, i.e. use __--net _&lt;MYFILE&gt;_.net.xml__ to load a [SUMO networks](https://sumo.dlr.de/docs/Networks/SUMO_Road_Networks.html).
+
+
+
+
+
 ## Speed Time Lines
 
 The average travel time when riding a vehicle depends on the current situation on the roads. Thereby, it is not sufficient to use the maximum allowed velocity. Instead, one should as well define speed time lines. Each entry in the according dataset defines the speed of a single road for a defined time span. Each entry has the following fields:
@@ -235,6 +273,7 @@ Speed time lines can be read from .csv files. Speed information for a specific t
 
 Use __--traveltimes _&lt;MYFILE&gt;.csv;___ to load speed time lines from a .csv-file.
 
+
 ### Database Format
 
 A speed time line entry consists of the following data in the database:
@@ -247,6 +286,15 @@ A speed time line entry consists of the following data in the database:
 | speed | float | The average/current/maximum speed at this road | 
 
 Use __--traveltimes jdbc:postgresql:_&lt;DB_HOST&gt;_;_&lt;SCHEMA&gt;_._&lt;TABLE&gt;_;_&lt;USER&gt;_;_&lt;PASSWORD&gt;___ to load speed time lines from a database. See [Sources and Destinations](./InputDataFormats.md#/#origins-and-destinations) for an explanation.
+
+
+### SUMO (.dump.xml)
+
+You may directly load a [SUMO Edge-Based Network State](https://sumo.dlr.de/docs/Simulation/Output/Lane-_or_Edge-based_Traffic_Measures.html).
+
+The file type is recognized by the extension, i.e. use __--traveltimes _&lt;MYFILE&gt;_.dump.xml__ to load a [SUMO Edge-Based Network State](https://sumo.dlr.de/docs/Simulation/Output/Lane-_or_Edge-based_Traffic_Measures.html).
+
+
 
 
 

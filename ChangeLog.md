@@ -15,6 +15,9 @@
 * [issue #20](https://github.com/DLR-VF/UrMoAC/issues/20) added a custom mode
 * [issue #28](https://github.com/DLR-VF/UrMoAC/issues/28) the precision of floating point values in output can be changed using the --precision <INT> option (default: 2)
 * [issue #38](https://github.com/DLR-VF/UrMoAC/issues/38) mapping of objects to edges is now multithreaded (controlled by the --threads option)
+* [issue #10](https://github.com/DLR-VF/UrMoAC/issues/10) [SUMO networks](https://sumo.dlr.de/docs/Networks/SUMO_Road_Networks.html) can now be loaded directly. The file extension must be ".net-xml".
+* [issue #11](https://github.com/DLR-VF/UrMoAC/issues/11) origins, destinations, and aggregation areas can now be loaded from [SUMO shapefiles](https://sumo.dlr.de/docs/Simulation/Shapes.html) directly. The file extension is ".poi.xml". __Please note that UrMoAC only accepts numerical IDs, at least currently.__
+* You may directly load a [SUMO Edge-Based Network State](https://sumo.dlr.de/docs/Simulation/Output/Lane-_or_Edge-based_Traffic_Measures.html) as travel time information.
 
 ### Debugging and Improvements
 * We had a degradation between August 2021 and February 2022 that made public transport routing impossible; it's patched
@@ -24,6 +27,7 @@
 * output
     * [issue #14](https://github.com/DLR-VF/UrMoAC/issues/14) solved: mapping is sorted by edges, then by objects
 * improved mapping of objects to the network; it seems like we've had a glitch which allocated some locations (<1 % in urban areas) to the wrong edge
+* extended handling of input errors, especially when reading files. Now, wrong / broken attributes of loaded artefacts should be reported. Let us know when not (when the application stops with an exception)...
 
 ### Tools
 * reorganised tools, tools are sorted by source type (osm, gtfs, sumo)
