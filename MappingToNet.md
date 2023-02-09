@@ -1,6 +1,6 @@
 # Mapping objects to the network
 ## Subtask description
-UrMoAC routes from a set of origins to a set of destinations, bound by variable limits. Most often, sources and destinations are buildings. They are allocated at roads, with some distances to these. For routing over the road network, we have to determine at which road a building / structure is allocated. This is what we understand as "mapping objects to the network".
+UrMoAC routes from a set of origins to a set of destinations, bound by variable limits. Most often, origins and destinations are buildings. They are allocated at roads, with some distances to these. For routing over the road network, we have to determine at which road a building / structure is allocated. This is what we understand as "mapping objects to the network".
 
 ## Current Assumptions
 The current approach is based on the assumptions that we have:

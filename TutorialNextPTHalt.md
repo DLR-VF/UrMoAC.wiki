@@ -7,7 +7,7 @@ Computing the access to the next public transport halt within a region is a very
 For the first, you will need:
 
 * tools and applications: UrMoAC, [Java](https://java.com/), [Python](https://www.python.org/), [PostgreSQL](https://www.postgresql.org/) with [PostGIS](https://postgis.net/) extensions
-* data: the sources (buildings) and destinations (public transport halts) and the road network
+* data: the origins (buildings) and destinations (public transport halts) and the road network
 
 ## Basic Computation
 ### Step 1: get the data
@@ -39,7 +39,7 @@ As described in [import scripts](ImportScripts), you may use the [osmdb_buildWay
 
 You may note that the tool reports about unknown highway or railway tags. Usually, these are yet unbuilt or even erased roads. For importing the road network of Berlin (about 1Mio edges), the tool needed about six minutes.
 
-#### Step 2.3: prepare the buildings (sources)
+#### Step 2.3: prepare the buildings (origins)
 Use the tool [osmdb_buildStructures.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osm/osmdb_buildStructures.py) (see [import scripts](ImportScripts) ) to import buildings by calling:
 
 ```...\tools\osm>python osmdb_buildStructures.py localhost;urmoac_tests;berlin.osm20210310;<USER>;<PASSWD> structure_defs/defs_buildings.txt localhost;urmoac_tests;berlin.osm20210310_buildings;<USER>;<PASSWD>```
@@ -61,7 +61,7 @@ The call looks like the following:
 
 The options mean the following:
 
-* --from "db;jdbc:postgresql://localhost/urmoac_tests;berlin.osm20210310_buildings;&lt;USER&gt;;&lt;PASSWD&gt;": use the buildings stored in the database table berlin.osm20210310_buildings as sources
+* --from "db;jdbc:postgresql://localhost/urmoac_tests;berlin.osm20210310_buildings;&lt;USER&gt;;&lt;PASSWD&gt;": use the buildings stored in the database table berlin.osm20210310_buildings as origins
 * --to "db;jdbc:postgresql://localhost/urmoac_tests;berlin.osm20210310_pthalts;&lt;USER&gt;;&lt;PASSWD&gt;": use the public transport halts stored in the database table berlin.osm20210310_buildings as destinations
 * --net "db;jdbc:postgresql://localhost/urmoac_tests;berlin.osm20181028_network;&lt;USER&gt;;&lt;PASSWD&gt;": use the network stored in berlin.osm20181028_network for routing
 * --time 28800: we do need the time definitions; eventually, this is irrelevant for most modes
@@ -71,7 +71,7 @@ The options mean the following:
 * --verbose: report what you do
 * --shortest: we want the access to the next public transport halt
 
-Given this, the tool will generate the file "houses2pthalts.csv" which contains the following information for each source (building) stored line-by-line:
+Given this, the tool will generate the file "houses2pthalts.csv" which contains the following information for each origin (building) stored line-by-line:
 
 * building-ID
 * pthalt-ID

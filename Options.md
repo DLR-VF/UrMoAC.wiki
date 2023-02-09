@@ -17,7 +17,7 @@ Please note that some options may be defined using an abbreviation; non-abbrevia
 | --traveltimes _&lt;TT_SOURCE&gt;_ | N/A (optional) | Defines the data source of traveltimes. |
 | --epsg _&lt;EPSG_NUMBER&gt;_ | N/A (mandatory) | The EPSG projection to use. |
 | --time _&lt;TIMES&gt;_ | N/A (mandatory) | The time the trips start at in seconds. |
-| --od-connections _&lt;OD_SOURCE&gt;_ | N/A (optional) | When set, O/D-connections to compute are read from the source. |
+| --od-connections _&lt;OD_SOURCE&gt;_ | N/A (optional) | When set, O/D-connections to compute are read from the given data source. |
 
 ### Input Adaptation
 | Option  | Default | Explanation |

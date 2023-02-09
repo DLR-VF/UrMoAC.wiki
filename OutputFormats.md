@@ -7,7 +7,7 @@ UrMoAC generates the following types of results:
 * __--interchanges-output _&lt;OUTPUT&gt;___: (Interchanges output) this output gives some measures about using interchanges;
 * __--edges-output _&lt;OUTPUT&gt;___: (Edge Use output) here, the usage of edges in the given network is measured;
 * __--direct-output _&lt;OUTPUT&gt;___: (Direct output) for each O/D pair, the complete path including the geometry is given.
-* __--origins-to-road-output _&lt;OUTPUT&gt;___: Writes the mapping between sources and the network;
+* __--origins-to-road-output _&lt;OUTPUT&gt;___: Writes the mapping between origins and the network;
 * __--destinations-to-road-output _&lt;OUTPUT&gt;___: Writes the mapping between destinations and the network.
 
 Currently, writing to a [PostgreSQL](https://www.postgresql.org/) database or writing to a file is supported. It is respectively defined as follows:
@@ -17,14 +17,17 @@ Currently, writing to a [PostgreSQL](https://www.postgresql.org/) database or wr
 
 Some notes:
 
-* Most of the outputs include the fields __fid__ (ID of the source) and __sid__ (ID of the destination); in case aggregation areas are loaded, the IDs of the individual sources/destinations are replaced by the ID of the aggregation area they belong to;
-* If no aggregation area is given, the fields (avg_*) contain the distinct, unaggregated and not averaged measures between a source and a destination;
+* Most of the outputs include the fields __fid__ (ID of the origin) and __sid__ (ID of the destination); in case aggregation areas are loaded, the IDs of the individual origins/destinations are replaced by the ID of the aggregation area they belong to;
+* If no aggregation area is given, the fields (avg_*) contain the distinct, unaggregated and not averaged measures between an origin and a destination;
 * Some of the outputs are in a mature state and should be very reliable; some specific outputs may be not yet completly verified;
 * **Attention!**: some of the outputs are very verbose! You may easily end up with some outputs of several GB when not using them with care!
 
 The outputs are described in-depth in the following.
 
+
+
 ## O/D output
+
 This output is enabled using the option __--nm-output _&lt;OUTPUT&gt;___ (__-o _&lt;OUTPUT&gt;___ for short).
 The generated database table has the following format:
 
@@ -39,7 +42,10 @@ The generated database table has the following format:
 
 When writing to a file, these attributes are stored in a single line, separated by ';'.
 
+
+
 ## extended O/D output
+
 This output is enabled using the option __--ext-nm-output _&lt;OUTPUT&gt;___.
 The generated database table has the following format:
 
@@ -66,7 +72,10 @@ The generated database table has the following format:
 
 When writing to a file, these attributes are stored in a single line, separated by ';'.
 
+
+
 ## O/D output statistics
+
 This output is enabled using the option __--stat-nm-output _&lt;OUTPUT&gt;___.
 The generated database table has the following format:
 
@@ -114,7 +123,10 @@ The generated database table has the following format:
 
 When writing to a file, these attributes are stored in a single line, separated by ';'.
 
+
+
 ## Public Transport output
+
 This output is enabled using the option __--pt-output _&lt;OUTPUT&gt;___.
 The generated database table has the following format:
 
@@ -140,7 +152,10 @@ The generated database table has the following format:
 
 When writing to a file, these attributes are stored in a single line, separated by ';'.
 
+
+
 ## Interchanges output
+
 This output is enabled using the option __--interchanges-output _&lt;OUTPUT&gt;___.
 The generated database table has the following format:
 
@@ -156,7 +171,10 @@ The generated database table has the following format:
 
 When writing to a file, these attributes are stored in a single line, separated by ';'.
 
+
+
 ## Edge Use output
+
 This output is enabled using the option __--edges-output _&lt;OUTPUT&gt;___.
 The generated database table has the following format:
 
@@ -166,12 +184,15 @@ The generated database table has the following format:
 | sid | bigint | The ID of the destination object |
 | eid | text | The id of the described edge |
 | num | real | The number of times this edge was used |
-| srcweight | real | The sum of the sources' that used this road weights |
-| normed | real | The number of times this edge was used normed by the sources weight |
+| srcweight | real | The sum of the weight(s) of the origin(s)' that used this road  |
+| normed | real | The number of times this edge was used normed by the origin(s)' weight(s) |
 
 When writing to a file, these attributes are stored in a single line, separated by ';'.
 
+
+
 ## Direct output
+
 This output is enabled using the option __--direct-output _&lt;OUTPUT&gt;___.
 The generated database table has the following format:
 
@@ -188,3 +209,24 @@ The generated database table has the following format:
 | geom | PostGIS LINESTRING | The shape of this edge |
 
 When writing to a file, these attributes are stored in a single line, separated by ';'.
+
+
+
+## Origins / Destinations Mapping output
+
+These outputs gives the mapping of origin and destination locations to the road network. It is enabled using the option __--origins-to-road-output _&lt;OUTPUT&gt;___ for origins or using __--destinations-to-road-output _&lt;OUTPUT&gt;___ for destinations. It is rather used for debugging.
+The generated database table has the following format:
+
+| Column Name | Type | Content |
+| ---- | ---- | ---- |
+| gid | bigint | The ID of the origin / destination object |
+| rid | text | The name of the road the origin / destination is mapped on |
+| rpos | real | The position along the edge the objects is mappend to |
+| dist | real | The distance between the object and the edge |
+| conn | LINESTRING | A geometrical representation of the connection between the object and the position on the edge it is mapped to |
+
+The geometry always contains of a line between two points - the origin or respectively the destination position and the position on the network this origin / destination is mapped to.
+
+When writing to a file, these attributes are stored in a single line, separated by ';'. The geometry is represented as `x1;y1;x2;y2` within the csv output.
+
+

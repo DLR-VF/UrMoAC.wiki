@@ -9,9 +9,9 @@ What the tool basically does is to load a set of origin locations and a set of d
 Some features:
 
 * input is read from databases or files;
-* variable sources / destinations;
+* variable origins / destinations;
 * variable aggregation options;
-* weights for sources and destinations;
+* weights for origins and destinations;
 * flexible limits for search: max. time, max. distance, max. number, max. seen value, nearest only;
 * support for different transport modes, as well as intermodal accessibilities;
 * GTFS-based public transport accessibility computation;

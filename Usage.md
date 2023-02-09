@@ -8,21 +8,21 @@ Below, you may find a brief explanation about how to use UrMoAC.
 * The tool reads data from files or a [PostGIS](https://postgis.net/)-enabled SQL-database. We usually use [PostgreSQL](https://www.postgresql.org/) with [PostGIS](https://postgis.net/) extensions.
 * The tool requires at least the following information: 
 
-    1. a list of (at least one) origins, see [Input Data Formats/Sources and Destinations](./InputDataFormats.md#/#sources-and-destinations);
-    2. a list of (at least one) destinations, see [Input Data Formats/Sources and Destinations](./InputDataFormats.md#/#sources-and-destinations);
+    1. a list of (at least one) origins, see [Input Data Formats/Sources and Destinations](./InputDataFormats.md#/#origins-and-destinations);
+    2. a list of (at least one) destinations, see [Input Data Formats/Sources and Destinations](./InputDataFormats.md#/#origins-and-destinations);
     3. a road network, see [Input Data Formats/Road Networks](./InputDataFormats.md#road-network);
     4. the mode of transport to use, defined on the command line;
     5. the time of the day for which the accessibilities shall be computed, defined on the command line;
     6. the map projection, defined on the command line.
 
 * There are other [options](Options) that control the behaviour.
-* Of course, the tool assumes specific [input data formats](InputDataFormats) for defining sources, destinations, the road network, and, if used, the public transport network. There are some [import tools](ImportTools), e.g. for importing [OpenStreetMap](https://www.openstreetmap.org) networks or importing [GTFS](https://gtfs.org/) public transport definitions.
+* Of course, the tool assumes specific [input data formats](InputDataFormats) for defining origins, destinations, the road network, and, if used, the public transport network. There are some [import tools](ImportTools), e.g. for importing [OpenStreetMap](https://www.openstreetmap.org) networks or importing [GTFS](https://gtfs.org/) public transport definitions.
 
 ## Basic example
 
-For computing the accessibility of places stored in destinations.csv from places stored in sources.csv by bike using the road network stored in network.csv, write:
+For computing the accessibility of places stored in destinations.csv from places stored in origins.csv by bike using the road network stored in network.csv, write:
 
-    java -jar UrMoAC.jar --from sources.csv --to destinations.csv --net network.csv --nm-output nm_output.csv --mode bicycle --time 0 --epsg 0
+    java -jar UrMoAC.jar --from origins.csv --to destinations.csv --net network.csv --nm-output nm_output.csv --mode bicycle --time 0 --epsg 0
 
 
 

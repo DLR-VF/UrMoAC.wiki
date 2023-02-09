@@ -1,13 +1,13 @@
 # Input Data Formats
 
-UrMoAC reads information about the sources, destinations, aggregation areas, the road network, the public transport system, as well as entrainment options from a database or from .csv-files. Below, you may find the definitions of the data formats used for these data types.
+UrMoAC reads information about the origins, destinations, aggregation areas, the road network, the public transport system, as well as entrainment options from a database or from .csv-files. Below, you may find the definitions of the data formats used for these data types.
 
 
-## Sources and Destinations
+## Origins and Destinations
 
-Usually, single buildings or other infrastructure (e.g., shops, work places, public transport halts) are used as sources and as destinations for computing accessibility measures. You may, for example, think about computing the accessibility to the next public transport halt. In this case, you would have single buildings as sources and public transport halts as destinations.
+Usually, single buildings or other infrastructure (e.g., shops, work places, public transport halts) are used as origins and as destinations for computing accessibility measures. You may, for example, think about computing the accessibility to the next public transport halt. In this case, you would have single buildings as origins and public transport halts as destinations.
 
-Each of these "locations", sources and destinations, consists of:
+Each of these "locations", origins and destinations, consists of:
 
 * a __numeric__ ID (identifier);
 * a position (geo-location);
@@ -15,34 +15,48 @@ Each of these "locations", sources and destinations, consists of:
 
 The following options are used in combination with this data type:
 
-* __--from _&lt;SOURCES&gt;___: defines where to load sources from;
+* __--from _&lt;SOURCES&gt;___: defines where to load origins from;
 * __--to _&lt;DESTINATIONS&gt;___: defines where to load destinations from.
 
 We often use locations from [OpenStreetMap](http://www.openstreetmap.org). A [tool for importing them](ImportScripts) into a database is supported.
 
 ### File (.csv) Format
 
-You may load sources / destinations from .csv-files. Here, every origin / destination is stored in one line individually. They should consist of an ID, followed by the x- and the y-coordinate of the respective location's position or centroid in meters. The following example defines a source or destination with the ID 2000, x-position -200 and y-position 0:
+You may load origins / destinations from .csv-files. Here, every origin / destination is stored in one line individually. They should consist of an ID, followed by the x- and the y-coordinate of the respective location's position or centroid in meters. The following example defines an origin or a destination with the ID 2000, x-position -200 and y-position 0:
 
 ```2000;-200;0```
 
-Lines with a leading '#' are omitted.
+Lines with a leading '#' and empty lines are omitted.
+
+If the object shall be weighted, the value can be added as an additional field, e.g. (the weight is 5):
+
+```2000;-200;0;5```
 
 Please note that no projection is applied to locations stored in .csv files, thereby you should set __--epsg 0__.
+
+The file type is recognized by the extension, i.e. use __--from _&lt;MYFILE&gt;.csv___ and __--to _&lt;MYFILE&gt;.csv___ to load origins or respectively destinations from .csv-files.
+
 
 ### File (.wkt) Format
 
-You may load sources / destinations from .wkt-files. Here, every origin / destination is stored in one line individually. They should consist of an ID, followed by the location's position or centroid in meters. The following example defines a source / destination with the ID 2000, x-position -200 and y-position 0:
+You may load origins / destinations from .wkt-files. Here, every origin / destination is stored in one line individually. They should consist of an ID, followed by the location's position or centroid in meters. The following example defines an origin / a destination with the ID 2000, x-position -200 and y-position 0:
 
 ```2000;POINT(-200 0)```
 
-Lines with a leading '#' are omitted.
+If the object shall be weighted, the value can be added as an additional field, e.g. (the weight is 5):
 
-Please note that no projection is applied to locations stored in .csv files, thereby you should set __--epsg 0__.
+```2000;POINT(-200 0);5```
+
+Lines with a leading '#' and empty lines are omitted.
+
+Please note that no projection is applied to locations stored in .wkt files, thereby you should set __--epsg 0__.
+
+The file type is recognized by the extension, i.e. use __--from _&lt;MYFILE&gt;.wkt;___ and __--to _&lt;MYFILE&gt;.wkt___ to load origins or respectively destinations from .wkt-files.
+
 
 ### Database Format
 
-A source or destination is represented using the following attributes in the database:
+An origin or a destination is represented using the following attributes in the database:
 
 | Default Column Name | Type | Purpose |
 | ---- | ---- | ---- |
@@ -50,13 +64,31 @@ A source or destination is represented using the following attributes in the dat
 | the_geom | PostGIS-Geometry | Defines the object's position in space |
 | N/A (optional) | double | Weights the object |
 
-Please note that currently, UrMoAC uses the centroid of a given geometry as the respectively starting / ending position. This means, the geometry of a source or destination is arbitrary as long as it can be converted into a point using the PostGIS-function "ST_Centroid".
+To load objects from a database, you have to give the complete path to the according database table as well as the credentials needed to access it. As such, the call to load origins from a database looks like: __--from jdbc:postgresql:_&lt;DB_HOST&gt;_;_&lt;SCHEMA&gt;_._&lt;TABLE&gt;_;_&lt;USER&gt;_;_&lt;PASSWORD&gt;___, where:
+
+* ___&lt;DB_HOST&gt;___ is the adress of the database server
+* ___&lt;SCHEMA&gt;___ is the database schema the table is located within
+* ___&lt;TABLE&gt;___ is the name of the database table
+* ___&lt;USER&gt;___ is the name of the user that can read the table
+* ___&lt;PASSWORD&gt;___ is the database password of this user
+
+The information where to read the "weight" of an object can be defined using the options __--weight _&lt;COLUMN_NAME&gt;___ for origins and __--variable _&lt;COLUMN_NAME&gt;___ for destinations.
+
+When loading origins / destinations from a database, additional options can be used to change some defaults:
+
+* __--from.filter _&lt;FILTER&gt;___: defines a filter that is added to the select statement as a `WHERE`-clause.
+* __--from.id _&lt;COLUMN_NAME&gt;___: sets the name of the database column to read the object ID from (default is __gid__).
+* __--from.geom _&lt;COLUMN_NAME&gt;___: sets the name of the database column to read the object geometry from (default is __the_geom__).
+
+The same options are available for destinations (__--to.filter _&lt;FILTER&gt;___, __--to.id _&lt;COLUMN_NAME&gt;___, __--to.geom _&lt;COLUMN_NAME&gt;___), origin aggregation areas (__--from-agg.filter _&lt;FILTER&gt;___, __--from-agg.id _&lt;COLUMN_NAME&gt;___, __--from-agg.geom _&lt;COLUMN_NAME&gt;___), and destination aggregation areas (__--to-agg.filter _&lt;FILTER&gt;___, __--to-agg.id _&lt;COLUMN_NAME&gt;___, __--to-agg.geom _&lt;COLUMN_NAME&gt;___).
+
+Please note that currently, UrMoAC uses the centroid of a given geometry as the respectively starting / ending position. This means, the geometry of an origin or a destination is arbitrary as long as it can be converted into a point using the PostGIS-function `ST_Centroid`.
 
 
 
 ## Aggregation Areas
 
-UrMoAC can aggregate the results by variable areas. The aggregation can be applied to sources, destinations, or both.
+UrMoAC can aggregate the results by variable areas. The aggregation can be applied to origins, destinations, or both.
 
 Each of these "areas" consist of:
 
@@ -78,6 +110,9 @@ Lines with a leading '#' are omitted.
 
 Please note that no projection is applied to aggregation areas stored in .csv files, thereby you should set __--epsg 0__.
 
+The file type is recognized by the extension, i.e. use __--from-agg _&lt;MYFILE&gt;.csv___ and __--to-agg _&lt;MYFILE&gt;.csv___ to load origin or respectively destination aggregation areas from .csv-files.
+
+
 ### File (.wkt) Format
 
 You may load aggregation areas from .wkt-files. Here, every area is stored in one line individually. The geometry must be a polygon, stored as WKT. The following example defines an aggregation area with ID "1000" having a box shape between -200;-200 and 200;200:
@@ -86,7 +121,10 @@ You may load aggregation areas from .wkt-files. Here, every area is stored in on
 
 Lines with a leading '#' are omitted.
 
-Please note that no projection is applied to aggregation areas stored in .csv files, thereby you should set __--epsg 0__.
+Please note that no projection is applied to aggregation areas stored in .wkt files, thereby you should set __--epsg 0__.
+
+The file type is recognized by the extension, i.e. use __--from-agg _&lt;MYFILE&gt;.wkt;___ and __--to-agg _&lt;MYFILE&gt;.wkt___ to load origin or respectively destination aggregation areas from .wkt-files.
+
 
 ### Database Format
 
@@ -97,11 +135,13 @@ An aggregation area is represented using the following attributes in a database:
 | gid | int/long | Names the area |
 | the_geom | PostGIS-Polygon | Defines the area's shape |
 
+Use __--from-agg jdbc:postgresql:_&lt;DB_HOST&gt;_;_&lt;SCHEMA&gt;_._&lt;TABLE&gt;_;_&lt;USER&gt;_;_&lt;PASSWORD&gt;___ to load origin aggregation areas from a database. See [Sources and Destinations](./InputDataFormats.md#/#origins-and-destinations) for an explanation.
+
 
 
 ## Road Network
 
-The road network is used to route between sources and destinations, taking into regard the maximum allowed speed as well as mode-related restrictions. UrMoAC uses an own road network representation.
+The road network is used to route between origins and destinations, taking into regard the maximum allowed speed as well as mode-related restrictions. UrMoAC uses an own road network representation.
 
 The following attributes describe a road:
 
@@ -135,6 +175,8 @@ The boolean values for "foot", "bicycle", and "passenger" may be encodes as "tru
 
 Please note that no projection is applied to aggregation areas stored in .csv files, thereby you should set __--epsg 0__.
 
+The file type is recognized by the extension, i.e. use __--net _&lt;MYFILE&gt;.csv___ to load a network from a .csv-file.
+
 
 ### File (.wkt) Format
 
@@ -146,7 +188,9 @@ The following example defines a road with the ID "10000" connecting nodes 0 and 
 
 The boolean values for "foot", "bicycle", and "passenger" may be encodes as "true" or "1" when the respective mode is allowed, "false" or "0" otherwise.
 
-Please note that no projection is applied to aggregation areas stored in .csv files, thereby you should set __--epsg 0__.
+Please note that no projection is applied to aggregation areas stored in .wkt files, thereby you should set __--epsg 0__.
+
+The file type is recognized by the extension, i.e. use __--net _&lt;MYFILE&gt;.wkt;___ to load a network from a .wkt-file.
 
 
 ### Database Format
@@ -165,6 +209,7 @@ A road network is defined by the roads it consists of, and each road is represen
 | vmax | double | The maximum speed allowed on this road in km/h | 
 | length | double | The length of this road | 
 
+Use __--net jdbc:postgresql:_&lt;DB_HOST&gt;_;_&lt;SCHEMA&gt;_._&lt;TABLE&gt;_;_&lt;USER&gt;_;_&lt;PASSWORD&gt;___ to load a network from a database. See [Sources and Destinations](./InputDataFormats.md#/#origins-and-destinations) for an explanation.
 
 
 ## Speed Time Lines
@@ -188,6 +233,8 @@ Speed time lines can be read from .csv files. Speed information for a specific t
 
 ```10000;25200;28800;20```
 
+Use __--traveltimes _&lt;MYFILE&gt;.csv;___ to load speed time lines from a .csv-file.
+
 ### Database Format
 
 A speed time line entry consists of the following data in the database:
@@ -199,12 +246,15 @@ A speed time line entry consists of the following data in the database:
 | eid | String| The name of the road as defined in the "oid" field of the road network | 
 | speed | float | The average/current/maximum speed at this road | 
 
+Use __--traveltimes jdbc:postgresql:_&lt;DB_HOST&gt;_;_&lt;SCHEMA&gt;_._&lt;TABLE&gt;_;_&lt;USER&gt;_;_&lt;PASSWORD&gt;___ to load speed time lines from a database. See [Sources and Destinations](./InputDataFormats.md#/#origins-and-destinations) for an explanation.
+
+
 
 ## O/D-connections
 
-Usually, UrMoAC routes from all given sources to all defined destinations, bound by the given limits. But UrMoAC may as well route between a given set of explicit origin/destination-tuples. Each source/destination-relationship is defined by:
+Usually, UrMoAC routes from all given origins to all defined destinations, bound by the given limits. But UrMoAC may as well route between a given set of explicit origin/destination-tuples. Each origin/destination-relationship is defined by:
 
-* origin ID: The ID of the origin to route from as given in the sources;
+* origin ID: The ID of the origin to route from as given in the origins;
 * destination ID: The ID of the destination to route to as given in the destinations.
 
 The following options are used in combination with this data type:
@@ -217,6 +267,9 @@ You may load OD-connections .csv-files. Each line must contain one origin/destin
 
 ```100;200```
 
+Use __--od-connections _&lt;MYFILE&gt;.csv;___ to load OD-connections from a .csv-file.
+
+
 ### Database Format
 
 An OD-connection is represented using the following attributes in the database:
@@ -226,6 +279,7 @@ An OD-connection is represented using the following attributes in the database:
 | origin | long | ID of the origin as loaded using --from |
 | destination | long | ID of the origin as loaded using --to|
 
+Use __--od-connections jdbc:postgresql:_&lt;DB_HOST&gt;_;_&lt;SCHEMA&gt;_._&lt;TABLE&gt;_;_&lt;USER&gt;_;_&lt;PASSWORD&gt;___ to load OD-connections from a database. See [Sources and Destinations](./InputDataFormats.md#/#origins-and-destinations) for an explanation.
 
 
 ## Entrainment Definitions
@@ -248,6 +302,9 @@ You may load entrainment definitions from .csv-files. Each entrainment definitio
 
 ```pt;400;bicycle```
 
+Use __--entrainment _&lt;MYFILE&gt;.csv;___ to load the entrainment definitions from a .csv-file.
+
+
 ### Database Format
 
 The definition of an entrainment possibility consists of the following data in a database:
@@ -257,6 +314,8 @@ The definition of an entrainment possibility consists of the following data in a
 | carrier | string | The major mode name | 
 | carrier_subtype | string | The subtype as defined in GTFS | 
 | carried | string | The name of the entrained mode, e.g. "bike" | 
+
+Use __--entrainment jdbc:postgresql:_&lt;DB_HOST&gt;_;_&lt;SCHEMA&gt;_._&lt;TABLE&gt;_;_&lt;USER&gt;_;_&lt;PASSWORD&gt;___ to load entrainment definitions from a database. See [Sources and Destinations](./InputDataFormats.md#/#origins-and-destinations) for an explanation.
 
 
 

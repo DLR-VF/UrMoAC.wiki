@@ -19,7 +19,7 @@
 ### Debugging and Improvements
 * We had a degradation between August 2021 and February 2022 that made public transport routing impossible; it's patched
 * We had a degradation between August 2021 and February 2022 that reinserted user password into db comments; it's patched, and comments are only generated when **--comment** is set
-* [issue #25](https://github.com/DLR-VF/UrMoAC/issues/25) solved: source weights are not used when no aggregation area is given
+* [issue #25](https://github.com/DLR-VF/UrMoAC/issues/25) solved: origin weights are not used when no aggregation area is given
 * improved (faster) subnets removal
 * output
     * [issue #14](https://github.com/DLR-VF/UrMoAC/issues/14) solved: mapping is sorted by edges, then by objects
