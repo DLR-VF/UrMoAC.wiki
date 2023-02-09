@@ -35,7 +35,7 @@ Redaktion:
 Daniel Krajzewicz
 
 Inhaltlich verantwortlich:  
-Daniel Krajzewicz (Deutsches Zentrum für Luft- und Raumfahrt)
+Daniel Krajzewicz (Deutsches Zentrum für Luft- und Raumfahrt, Institut für Verkehrsforschung)
 
 Haftungshinweis:  
 Für Vollständigkeit, Fehler redaktioneller und technischer Art, Auslassungen usw. sowie die Richtigkeit der Inhalte wird keine Haftung übernommen. Insbesondere wird keine Gewähr für die Vollständigkeit und Richtigkeit von Informationen übernommen, die über weiterführende Links erreicht werden. Trotz sorgfältiger inhaltlicher Kontrolle übernehmen wir keine Haftung für die Inhalte externer Links. Für den Inhalt der verlinkten Seiten sind ausschließlich deren Betreiber verantwortlich. Falls Sie Fehler inhaltlicher oder technischer Art entdecken, teilen Sie uns dies bitte mit.
