@@ -2,6 +2,7 @@
 
 ## master
 ### Channels and links
+* changed license to [EPL 2.0](LICENSE.md)
 * added [discussions](https://github.com/DLR-VF/UrMoAC/discussions) about the project
 
 
@@ -28,6 +29,7 @@
     * [issue #14](https://github.com/DLR-VF/UrMoAC/issues/14) solved: mapping is sorted by edges, then by objects
 * improved mapping of objects to the network; it seems like we've had a glitch which allocated some locations (<1 % in urban areas) to the wrong edge
 * extended handling of input errors, especially when reading files. Now, wrong / broken attributes of loaded artefacts should be reported. Let us know when not (when the application stops with an exception)...
+* [issue #24](https://github.com/DLR-VF/UrMoAC/issues/24) solved: Collecting results when aggregating them is now much faster
 
 ### Tools
 * reorganised tools, tools are sorted by source type (osm, gtfs, sumo)
