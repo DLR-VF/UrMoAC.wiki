@@ -1,6 +1,6 @@
 Below, you may find the command line options the tool uses, sorted by their scope.
 
-Please note that some options may be defined using an abbreviation; non-abbreviated option names start with '--' (two minus signs); abbreviated option names are only one character long and start with '-' (one minus sign).
+Please note that some options may be defined using an abbreviation; non-abbreviated option names start with &lsquo;--&rsquo; (two minus signs); abbreviated option names are only one character long and start with &lsquo;-&rsquo; (one minus sign).
 
 ## Input Options
 ### Basic Definitions
@@ -10,7 +10,7 @@ Please note that some options may be defined using an abbreviation; non-abbrevia
 | --from _&lt;OBJECT_SOURCE&gt;_<br>-f _&lt;OBJECT_SOURCE&gt;_ | N/A (__mandatory__) | Defines the data source of origins. |
 | --to _&lt;OBJECT_SOURCE&gt;_<br>-t _&lt;OBJECT_SOURCE&gt;_ | N/A (__mandatory__) | Defines the data source of destinations. |
 | --net _&lt;NET_SOURCE&gt;_<br>-n _&lt;NET_SOURCE&gt;_ | N/A (__mandatory__) | Defines the road network to load. |
-| --mode _['passenger', 'foot', 'bicycle']_ | N/A (__mandatory__) | The transport mode to use. |
+| --mode _[&apos;passenger&apos;, &lsquo;foot&rsquo;, &lsquo;bicycle&rsquo;]_ | N/A (__mandatory__) | The transport mode to use. |
 | --from-agg _&lt;OBJECT_SOURCE&gt;_ | N/A (optional) | Defines the data source of origin aggregation areas. |
 | --to-agg _&lt;OBJECT_SOURCE&gt;_ | N/A (optional) | Defines the data source of destination aggregation areas. |
 | --pt _&lt;GTFS_TABLES_PREFIX&gt;_<br>-p _&lt;GTFS_TABLES_PREFIX&gt;_ | N/A (optional) | Defines the GTFS-based public transport representation. |
@@ -23,25 +23,25 @@ Please note that some options may be defined using an abbreviation; non-abbrevia
 | Option  | Default | Explanation |
 | ---- | ---- | ---- |
 | --from.filter _&lt;FILTER&gt;_<br>-F _&lt;FILTER&gt;_ | N/A (optional) | Defines a filter for origins to load. |
-| --from.id _&lt;COLUMN_NAME&gt;_ | "gid" | Defines the column name of the origins' ids. |
-| --from.geom _&lt;COLUMN_NAME&gt;_ | "the_geom" | Defines the column name of the origins' geometries. |
+| --from.id _&lt;COLUMN_NAME&gt;_ | &ldquo;gid&rdquo; | Defines the column name of the origins&apos; ids. |
+| --from.geom _&lt;COLUMN_NAME&gt;_ | &ldquo;the_geom&rdquo; | Defines the column name of the origins&apos; geometries. |
 | --to.filter _&lt;FILTER&gt;_<br>-T _&lt;FILTER&gt;_ | N/A (optional) | Defines a filter for destinations to load. |
-| --to.id _&lt;COLUMN_NAME&gt;_ | "gid" | Defines the column name of the destinations' ids. |
-| --to.geom _&lt;COLUMN_NAME&gt;_ | "the_geom" | Defines the column name of the destinations' geometries. |
-| --from-agg.filter _&lt;FILTER&gt;_ | N/A (optional) | Defines a filter for origins aggregations' to load. |
-| --from-agg.id _&lt;COLUMN_NAME&gt;_ | "gid" | Defines the column name of the origins aggregations' ids. |
-| --from-agg.geom _&lt;COLUMN_NAME&gt;_ | "the_geom" | Defines the column name of the origins aggregations' geometries. |
-| --to-agg.filter _&lt;FILTER&gt;_ | N/A (optional) | Defines a filter for destination aggregations' to load. |
-| --to-agg.id _&lt;COLUMN_NAME&gt;_ | "gid" | Defines the column name of the destination aggregations' ids. |
-| --to-agg.geom _&lt;COLUMN_NAME&gt;_ | "the_geom" | Defines the column name of the destination aggregations' geometries. |
-| --net.vmax _&lt;COLUMN_NAME&gt;_ | "vmax" | Defines the column name of networks's vmax attribute. |
+| --to.id _&lt;COLUMN_NAME&gt;_ | &ldquo;gid&rdquo; | Defines the column name of the destinations&apos; ids. |
+| --to.geom _&lt;COLUMN_NAME&gt;_ | &ldquo;the_geom&rdquo; | Defines the column name of the destinations&apos; geometries. |
+| --from-agg.filter _&lt;FILTER&gt;_ | N/A (optional) | Defines a filter for origins aggregations&apos; to load. |
+| --from-agg.id _&lt;COLUMN_NAME&gt;_ | &ldquo;gid&rdquo; | Defines the column name of the origins aggregations&apos; ids. |
+| --from-agg.geom _&lt;COLUMN_NAME&gt;_ | &ldquo;the_geom&rdquo; | Defines the column name of the origins aggregations&apos; geometries. |
+| --to-agg.filter _&lt;FILTER&gt;_ | N/A (optional) | Defines a filter for destination aggregations&apos; to load. |
+| --to-agg.id _&lt;COLUMN_NAME&gt;_ | &ldquo;gid&rdquo; | Defines the column name of the destination aggregations&apos; ids. |
+| --to-agg.geom _&lt;COLUMN_NAME&gt;_ | &ldquo;the_geom&rdquo; | Defines the column name of the destination aggregations&apos; geometries. |
+| --net.vmax _&lt;COLUMN_NAME&gt;_ | &ldquo;vmax&rdquo; | Defines the column name of networks&apos;s vmax attribute. |
 | --subnets | N/A (optional) | When set, unconnected network parts are not removed. |
 
 ## Weighting Options
 | Option  | Default | Explanation |
 | ---- | ---- | ---- |
-| --weight _&lt;FIELD&gt;_<br>-W _&lt;FIELD&gt;_ | "" | An optional weighting attribute for the origins. |
-| --variable _&lt;FIELD&gt;_<br>-V _&lt;FIELD&gt;_ | "" | An optional destinations' variable to collect. |
+| --weight _&lt;FIELD&gt;_<br>-W _&lt;FIELD&gt;_ | &ldquo;&rdquo; | An optional weighting attribute for the origins. |
+| --variable _&lt;FIELD&gt;_<br>-V _&lt;FIELD&gt;_ | &ldquo;&rdquo; | An optional destinations&apos; variable to collect. |
 
 ## Routing Options
 | Option  | Default | Explanation |
@@ -49,12 +49,12 @@ Please note that some options may be defined using an abbreviation; non-abbrevia
 | --max-number _&lt;INTEGER&gt;_ | N/A (optional) | The maximum number of destinations to visit. |
 | --max-distance _&lt;DOUBLE&gt;_ | N/A (optional) | The maximum distance to check. |
 | --max-tt _&lt;DOUBLE&gt;_ | N/A (optional) | The maximum travel time to check. |
-| --max-variable-sum _&lt;DOUBLE&gt;_ | N/A (optional) | The maximum sum of variable's values to collect. |
+| --max-variable-sum _&lt;DOUBLE&gt;_ | N/A (optional) | The maximum sum of variable&apos;s values to collect. |
 | --shortest | N/A (optional) | Searches only one destination per origin. |
 | --requirespt | N/A (optional) | When set, only information that contains a PT part are stored. |
-| --measure ['tt_mode', 'price_tt', 'interchanges_tt', 'maxinterchanges_tt'] | N/A (optional) | The measure to use during the routing. |
-| --measure-param1 _&lt;DOUBLE&gt;_ | N/A (optional) | The parameter for the first routing measure's variable. |
-| --measure-param2 _&lt;DOUBLE&gt;_ | N/A (optional) | The parameter for the second routing measure's variable. |
+| --measure [&apos;tt_mode&apos;, &lsquo;price_tt&rsquo;, &lsquo;interchanges_tt&rsquo;, &lsquo;maxinterchanges_tt&rsquo;] | N/A (optional) | The measure to use during the routing. |
+| --measure-param1 _&lt;DOUBLE&gt;_ | N/A (optional) | The parameter for the first routing measure&apos;s variable. |
+| --measure-param2 _&lt;DOUBLE&gt;_ | N/A (optional) | The parameter for the second routing measure&apos;s variable. |
 
 ## Public Transport Options
 | Option  | Default | Explanation |
@@ -71,7 +71,7 @@ Please note that some options may be defined using an abbreviation; non-abbrevia
 | --custom.kkc-per-hour _&lt;DOUBLE&gt;_ | N/A (optional) | kkc used per hour when using the custom mode. |
 | --custom.co2-per-km _&lt;DOUBLE&gt;_ | N/A (optional) | CO2 emitted per kilometer when using the custom mode. |
 | --custom.price-per-km _&lt;DOUBLE&gt;_ | N/A (optional) | Price for using the custom mode per kilometre. |
-| --custom.allowed _&lt;MODE&gt;[;_&lt;MODE&gt;_]*_ | N/A (optional) | The type of roads the custom mode can use (combination of 'foot', 'bike', 'passenger' divided by ';'). |
+| --custom.allowed _&lt;MODE&gt;[;_&lt;MODE&gt;_]*_ | N/A (optional) | The type of roads the custom mode can use (combination of &lsquo;foot&rsquo;, &lsquo;bike&rsquo;, &lsquo;passenger&rsquo; divided by &lsquo;;&rsquo;). |
 
 ## Output Options
 | Option  | Default | Explanation |

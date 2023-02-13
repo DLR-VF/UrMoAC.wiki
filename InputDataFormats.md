@@ -7,7 +7,7 @@ UrMoAC reads information about the origins, destinations, aggregation areas, the
 
 Usually, single buildings or other infrastructure (e.g., shops, work places, public transport halts) are used as origins and as destinations for computing accessibility measures. You may, for example, think about computing the accessibility to the next public transport halt. In this case, you would have single buildings as origins and public transport halts as destinations.
 
-Each of these "locations", origins and destinations, consists of:
+Each of these &ldquo;locations&rdquo;, origins and destinations, consists of:
 
 * a __numeric__ ID (identifier);
 * a position (geo-location);
@@ -22,11 +22,11 @@ We often use locations from [OpenStreetMap](http://www.openstreetmap.org). A [to
 
 ### File (.csv) Format
 
-You may load origins / destinations from .csv-files. Here, every origin / destination is stored in one line individually. They should consist of an ID, followed by the x- and the y-coordinate of the respective location's position or centroid in meters. The following example defines an origin or a destination with the ID 2000, x-position -200 and y-position 0:
+You may load origins / destinations from .csv-files. Here, every origin / destination is stored in one line individually. They should consist of an ID, followed by the x- and the y-coordinate of the respective location&apos;s position or centroid in meters. The following example defines an origin or a destination with the ID 2000, x-position -200 and y-position 0:
 
 ```2000;-200;0```
 
-Lines with a leading '#' and empty lines are omitted.
+Lines with a leading &lsquo;#&rsquo; and empty lines are omitted.
 
 If the object shall be weighted, the value can be added as an additional field, e.g. (the weight is 5):
 
@@ -39,7 +39,7 @@ The file type is recognized by the extension, i.e. use __--from _&lt;MYFILE&gt;.
 
 ### File (.wkt) Format
 
-You may load origins / destinations from .wkt-files. Here, every origin / destination is stored in one line individually. They should consist of an ID, followed by the location's position or centroid in meters. The following example defines an origin / a destination with the ID 2000, x-position -200 and y-position 0:
+You may load origins / destinations from .wkt-files. Here, every origin / destination is stored in one line individually. They should consist of an ID, followed by the location&apos;s position or centroid in meters. The following example defines an origin / a destination with the ID 2000, x-position -200 and y-position 0:
 
 ```2000;POINT(-200 0)```
 
@@ -47,7 +47,7 @@ If the object shall be weighted, the value can be added as an additional field, 
 
 ```2000;POINT(-200 0);5```
 
-Lines with a leading '#' and empty lines are omitted.
+Lines with a leading &lsquo;#&rsquo; and empty lines are omitted.
 
 Please note that no projection is applied to locations stored in .wkt files, thereby you should set __--epsg 0__.
 
@@ -61,7 +61,7 @@ An origin or a destination is represented using the following attributes in the 
 | Default Column Name | Type | Purpose |
 | ---- | ---- | ---- |
 | gid | long | Names the object |
-| the_geom | PostGIS-Geometry | Defines the object's position in space |
+| the_geom | PostGIS-Geometry | Defines the object&apos;s position in space |
 | N/A (optional) | double | Weights the object |
 
 To load objects from a database, you have to give the complete path to the according database table as well as the credentials needed to access it. As such, the call to load origins from a database looks like: __--from jdbc:postgresql:_&lt;DB_HOST&gt;_;_&lt;SCHEMA&gt;_._&lt;TABLE&gt;_;_&lt;USER&gt;_;_&lt;PASSWORD&gt;___, where:
@@ -72,7 +72,7 @@ To load objects from a database, you have to give the complete path to the accor
 * ___&lt;USER&gt;___ is the name of the user that can read the table
 * ___&lt;PASSWORD&gt;___ is the database password of this user
 
-The information where to read the "weight" of an object can be defined using the options __--weight _&lt;COLUMN_NAME&gt;___ for origins and __--variable _&lt;COLUMN_NAME&gt;___ for destinations.
+The information where to read the &ldquo;weight&rdquo; of an object can be defined using the options __--weight _&lt;COLUMN_NAME&gt;___ for origins and __--variable _&lt;COLUMN_NAME&gt;___ for destinations.
 
 When loading origins / destinations from a database, additional options can be used to change some defaults:
 
@@ -103,7 +103,7 @@ The file type is recognized by the extension, i.e. use __--from _&lt;MYFILE&gt;_
 
 UrMoAC can aggregate the results by variable areas. The aggregation can be applied to origins, destinations, or both.
 
-Each of these "areas" consist of:
+Each of these &ldquo;areas&rdquo; consist of:
 
 * a __numeric__ ID (identifier);
 * a polygon.
@@ -115,11 +115,11 @@ The following options are used in combination with this data type:
 
 ### File (.csv) Format
 
-You may load aggregation areas from .csv-files. Here, every area is stored in one line individually. The geometry must be a polygon, defined by subsequent x- and y-coordinates in meters. It is not necessary to close the polygon. The following example defines an aggregation area with ID "1000" having a box shape between -200;-200 and 200;200:
+You may load aggregation areas from .csv-files. Here, every area is stored in one line individually. The geometry must be a polygon, defined by subsequent x- and y-coordinates in meters. It is not necessary to close the polygon. The following example defines an aggregation area with ID &ldquo;1000&rdquo; having a box shape between -200;-200 and 200;200:
 
 ```1000;-200;-200;200;-200;200;200;-200;200```
 
-Lines with a leading '#' are omitted.
+Lines with a leading &lsquo;#&rsquo; are omitted.
 
 Please note that no projection is applied to aggregation areas stored in .csv files, thereby you should set __--epsg 0__.
 
@@ -128,11 +128,11 @@ The file type is recognized by the extension, i.e. use __--from-agg _&lt;MYFILE&
 
 ### File (.wkt) Format
 
-You may load aggregation areas from .wkt-files. Here, every area is stored in one line individually. The geometry must be a polygon, stored as WKT. The following example defines an aggregation area with ID "1000" having a box shape between -200;-200 and 200;200:
+You may load aggregation areas from .wkt-files. Here, every area is stored in one line individually. The geometry must be a polygon, stored as WKT. The following example defines an aggregation area with ID &ldquo;1000&rdquo; having a box shape between -200;-200 and 200;200:
 
 ```1000;POLYGON((-200 -200, 200 -200, 200 200, -200 200, -200 -200))```
 
-Lines with a leading '#' are omitted.
+Lines with a leading &lsquo;#&rsquo; are omitted.
 
 Please note that no projection is applied to aggregation areas stored in .wkt files, thereby you should set __--epsg 0__.
 
@@ -146,7 +146,7 @@ An aggregation area is represented using the following attributes in a database:
 | Default Column Name | Type | Purpose |
 | ---- | ---- | ---- | 
 | gid | int/long | Names the area |
-| the_geom | PostGIS-Polygon | Defines the area's shape |
+| the_geom | PostGIS-Polygon | Defines the area&apos;s shape |
 
 Use __--from-agg jdbc:postgresql:_&lt;DB_HOST&gt;_;_&lt;SCHEMA&gt;_._&lt;TABLE&gt;_;_&lt;USER&gt;_;_&lt;PASSWORD&gt;___ to load origin aggregation areas from a database. See [Sources and Destinations](./InputDataFormats.md#/#origins-and-destinations) for an explanation.
 
@@ -179,7 +179,7 @@ The following attributes describe a road:
 * passenger: whether motorised vehicles may use this road;
 * speed: the maximum velocity allowed on this road in km/h;
 * length: the length of this road in meters;
-* geometry: a line strip defining this road's geometry.
+* geometry: a line strip defining this road&apos;s geometry.
 
 Roads are unidirectional. The geometry is a line strip (multiple line segments). The length should cover the length of the complete line strip.
 
@@ -193,11 +193,11 @@ We usually use road networks from [OpenStreetMap](http://www.openstreetmap.org).
 
 You may load networks from .csv-files. Within a network .csv-file, every road is stored in a single line. 
 
-The following example defines a road with the ID "10000" connecting nodes 0 and 1, where all modes are allowed. The maximum velocity is 50 km/h, the length is 500 m. The geometry simply spans between the connected nodes.
+The following example defines a road with the ID &ldquo;10000&rdquo; connecting nodes 0 and 1, where all modes are allowed. The maximum velocity is 50 km/h, the length is 500 m. The geometry simply spans between the connected nodes.
 
 ```10000;0;1;true;true;true;50;500;-250;0;250;0```
 
-The boolean values for "foot", "bicycle", and "passenger" may be encodes as "true" or "1" when the respective mode is allowed, "false" or "0" otherwise.
+The boolean values for &ldquo;foot&rdquo;, &ldquo;bicycle&rdquo;, and &ldquo;passenger&rdquo; may be encodes as &ldquo;true&rdquo; or &ldquo;1&rdquo; when the respective mode is allowed, &ldquo;false&rdquo; or &ldquo;0&rdquo; otherwise.
 
 Please note that no projection is applied to aggregation areas stored in .csv files, thereby you should set __--epsg 0__.
 
@@ -208,11 +208,11 @@ The file type is recognized by the extension, i.e. use __--net _&lt;MYFILE&gt;.c
 
 You may load networks from .wkt-files. Within a network .wkt-file, every road is stored in a single line. 
 
-The following example defines a road with the ID "10000" connecting nodes 0 and 1, where all modes are allowed. The maximum velocity is 50 km/h, the length is 500 m. The geometry simply spans between the connected nodes.
+The following example defines a road with the ID &ldquo;10000&rdquo; connecting nodes 0 and 1, where all modes are allowed. The maximum velocity is 50 km/h, the length is 500 m. The geometry simply spans between the connected nodes.
 
 ```10000;0;1;true;true;true;50;500;LINESTRING(-250 0, 250 0)```
 
-The boolean values for "foot", "bicycle", and "passenger" may be encodes as "true" or "1" when the respective mode is allowed, "false" or "0" otherwise.
+The boolean values for &ldquo;foot&rdquo;, &ldquo;bicycle&rdquo;, and &ldquo;passenger&rdquo; may be encodes as &ldquo;true&rdquo; or &ldquo;1&rdquo; when the respective mode is allowed, &ldquo;false&rdquo; or &ldquo;0&rdquo; otherwise.
 
 Please note that no projection is applied to aggregation areas stored in .wkt files, thereby you should set __--epsg 0__.
 
@@ -229,9 +229,9 @@ A road network is defined by the roads it consists of, and each road is represen
 | the_geom | PostGIS MultiLineString | The shape of the road | 
 | nodefrom | long | The ID of the node the road starts at | 
 | nodeto | long | The ID of the node the road ends at | 
-| mode_walk | boolean | Whether the road can be used by the mode "walking"/"foot" | 
-| mode_bike | boolean | Whether the road can be used by the mode "bicycling"/"bike" | 
-| mode_mit | boolean | Whether the road can be used by the mode "motorised individual traffic"/"passenger"/"car" | 
+| mode_walk | boolean | Whether the road can be used by the mode &ldquo;walking&rdquo;/&ldquo;foot&rdquo; | 
+| mode_bike | boolean | Whether the road can be used by the mode &ldquo;bicycling&rdquo;/&ldquo;bike&rdquo; | 
+| mode_mit | boolean | Whether the road can be used by the mode &ldquo;motorised individual traffic&rdquo;/&ldquo;passenger&rdquo;/&ldquo;car&rdquo; | 
 | vmax | double | The maximum speed allowed on this road in km/h | 
 | length | double | The length of this road | 
 
@@ -282,7 +282,7 @@ A speed time line entry consists of the following data in the database:
 | ---- | ---- | ---- |
 | ibegin | float | The begin of the time interval in s | 
 | iend | float | The end of the time interval in s | 
-| eid | String| The name of the road as defined in the "oid" field of the road network | 
+| eid | String| The name of the road as defined in the &ldquo;oid&rdquo; field of the road network | 
 | speed | float | The average/current/maximum speed at this road | 
 
 Use __--traveltimes jdbc:postgresql:_&lt;DB_HOST&gt;_;_&lt;SCHEMA&gt;_._&lt;TABLE&gt;_;_&lt;USER&gt;_;_&lt;PASSWORD&gt;___ to load speed time lines from a database. See [Sources and Destinations](./InputDataFormats.md#/#origins-and-destinations) for an explanation.
@@ -334,8 +334,8 @@ Use __--od-connections jdbc:postgresql:_&lt;DB_HOST&gt;_;_&lt;SCHEMA&gt;_._&lt;T
 
 There are different rules for entraining own mobility options within public transport. E.g., it is allowed to take a bike on board of a city rail (S-Bahn) and metro (U-Bahn) as well as of a tram in Berlin, but not allowed to take it into a bus. The entrainment table contains entrainment possibilities. Each allowed entrainment is defined by the following attributes:
 
-* carrier: the major UrMoAC mode, yet usually "pt" for public transport;
-* carrier_subtype: a __numeric__ ID of the pt carrier type, not necessarily as defined in the GTFS standard for the "route_type" attribute stored in "[routes.txt](https://gtfs.org/schedule/reference/#routestxt)";
+* carrier: the major UrMoAC mode, yet usually &ldquo;pt&rdquo; for public transport;
+* carrier_subtype: a __numeric__ ID of the pt carrier type, not necessarily as defined in the GTFS standard for the &ldquo;route_type&rdquo; attribute stored in &ldquo;[routes.txt](https://gtfs.org/schedule/reference/#routestxt)&rdquo;;
 * carried: the UrMoAC mode that may be entrained.
 
 The following options are used in combination with this data type:
@@ -346,7 +346,7 @@ Please note that we do not have much experience in using the entrainment table, 
 
 ### File (.csv) Format
 
-You may load entrainment definitions from .csv-files. Each entrainment definition is stored in a single line individually. The following example defines that a bike may be taken on board of a pt subcarrier 400 (i.e. city rail in Berlin's GTFS definition):
+You may load entrainment definitions from .csv-files. Each entrainment definition is stored in a single line individually. The following example defines that a bike may be taken on board of a pt subcarrier 400 (i.e. city rail in Berlin&apos;s GTFS definition):
 
 ```pt;400;bicycle```
 
@@ -361,7 +361,7 @@ The definition of an entrainment possibility consists of the following data in a
 | ---- | ---- | ---- |
 | carrier | string | The major mode name | 
 | carrier_subtype | string | The subtype as defined in GTFS | 
-| carried | string | The name of the entrained mode, e.g. "bike" | 
+| carried | string | The name of the entrained mode, e.g. &ldquo;bike&rdquo; | 
 
 Use __--entrainment jdbc:postgresql:_&lt;DB_HOST&gt;_;_&lt;SCHEMA&gt;_._&lt;TABLE&gt;_;_&lt;USER&gt;_;_&lt;PASSWORD&gt;___ to load entrainment definitions from a database. See [Sources and Destinations](./InputDataFormats.md#/#origins-and-destinations) for an explanation.
 

@@ -50,7 +50,7 @@ After finishing the build process, you will see a target directory in your proje
 
 Install m2e plugin for eclipse.
 Be sure that you have installed git and
-download the source code using "git clone https://github.com/DLR-VF/UrMoAC.git" on the command line in a folder of your choice.
+download the source code using &ldquo;git clone https://github.com/DLR-VF/UrMoAC.git&rdquo; on the command line in a folder of your choice.
 
 Open Eclipse and use File -> import. Click on Maven -> existing Maven Projects -> next
 
@@ -61,7 +61,7 @@ Now you should have an eclipse Maven project where you can run and debug the jav
 ## JetBrains IntelliJ import
 
 ### Start a new project with VCS
-Start a new project with the latest version of UrMoAC via the "get from VCS" option in IntelliJ. Select **Git** as version control and paste the following URL, if you are using SSH: 
+Start a new project with the latest version of UrMoAC via the &ldquo;get from VCS&rdquo; option in IntelliJ. Select **Git** as version control and paste the following URL, if you are using SSH: 
 `git@github.com:DLR-VF/UrMoAC.git`.
 Then continue with next. 
 
@@ -71,6 +71,6 @@ After that, the most recent version is downloaded and opened as a new project in
 
 ### Build using Maven
 
-In the new project, select File -> Project Structure. Under the section "Project settings" select your Project SDK. The recommended version is Java 8 (sometimes also referred to by the version name 1.8.0).
+In the new project, select File -> Project Structure. Under the section &ldquo;Project settings&rdquo; select your Project SDK. The recommended version is Java 8 (sometimes also referred to by the version name 1.8.0).
 
-To build the project using Maven, select View -> Tool Windows -> Maven. A new tool window should appear on the right side of your IDE. In the dropdown menu, select your project name -> Lifecycle. There, select `package` by double-clicking to build the project. This yields the same results as in Step 3 of "Install using Maven".
+To build the project using Maven, select View -> Tool Windows -> Maven. A new tool window should appear on the right side of your IDE. In the dropdown menu, select your project name -> Lifecycle. There, select `package` by double-clicking to build the project. This yields the same results as in Step 3 of &ldquo;Install using Maven&rdquo;.

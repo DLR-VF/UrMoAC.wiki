@@ -4,11 +4,11 @@
 * check whether docs are up to date
     * build docs as described at [Static Documentation](DeveloperStaticDocumentation)
     * disable incomplete docs
-    * compress it as "site.zip"
+    * compress it as &ldquo;site.zip&rdquo;
 
 * check whether the code is clean
     * The methods should be documented
-    * TODOs / "!!!" should be removed - maybe formulating them as github-Issues is an option
+    * TODOs / &ldquo;!!!&rdquo; should be removed &mdash; maybe formulating them as github-Issues is an option
     * formatting should be updated
 
 * build release zips
@@ -16,7 +16,7 @@
 
 * build the release on github
     * the tag should be the current semantic version (***&lt;VERSION&gt;***)
-    * the name should be "**UrMoAC-*&lt;VERSION&gt;***"
+    * the name should be &ldquo;**UrMoAC-*&lt;VERSION&gt;***&rdquo;
     * add some notes about what has been changed (see below)
     * add the compressed docs to the release
 

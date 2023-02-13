@@ -11,7 +11,7 @@ Importing shapefiles is done using the tools brought by PostgreSQL:
 ## Importing [OpenStreetMap](http://www.openstreetmap.org)
 We assume you have downloaded the area of your interest as a plain OSM XML file. Other formats are currently not supported.
 
-In a first step, you have to write this data into a database. This is done using the script "[osm2db.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osm/osm2db.py)". Then, you probably want to build a road network from this data. This is done using the script "[osmdb_buildWays.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osm/osmdb_buildWays.py)".
+In a first step, you have to write this data into a database. This is done using the script &ldquo;[osm2db.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osm/osm2db.py)&rdquo;. Then, you probably want to build a road network from this data. This is done using the script &ldquo;[osmdb_buildWays.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osm/osmdb_buildWays.py)&rdquo;.
 
 ### Importing [OpenStreetMap](http://www.openstreetmap.org) into the database
 The purpose of the [osm2db.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osm/osm2db.py) tool is to store the contents of a given OSM XML file into a PostGIS-enabled PostgreSQL database.
@@ -37,16 +37,16 @@ Where:
 
 The tool reads the OSM nodes, ways, and relations and stores them into generated database tables. The generated database tables are:
 
-* <b><i>&lt;PREFIX&gt;</i>_member</b>: an OSM relation member (rid - relation id, elemid - the element id, type - the element's type as text, role - the element's role as text, idx - the element's index)
-* <b><i>&lt;PREFIX&gt;</i>_node</b>: an OSM node (id, pos - the position in WGS84)
-* <b><i>&lt;PREFIX&gt;</i>_ntag</b>: a node attribute (id, k - key as text, v - value as text)
+* <b><i>&lt;PREFIX&gt;</i>_member</b>: an OSM relation member (rid &mdash; relation id, elemid &mdash; the element id, type &mdash; the element&apos;s type as text, role &mdash; the element&apos;s role as text, idx &mdash; the element&apos;s index)
+* <b><i>&lt;PREFIX&gt;</i>_node</b>: an OSM node (id, pos &mdash; the position in WGS84)
+* <b><i>&lt;PREFIX&gt;</i>_ntag</b>: a node attribute (id, k &mdash; key as text, v &mdash; value as text)
 * <b><i>&lt;PREFIX&gt;</i>_rel</b>: an OSM relation (id)
-* <b><i>&lt;PREFIX&gt;</i>_rtag</b>: a relation attribute (id, k - key as text, v - value as text)
-* <b><i>&lt;PREFIX&gt;</i>_way</b>: an OSM way (id, refs - list of geometry node ids)
-* <b><i>&lt;PREFIX&gt;</i>_wtag</b>: a way attribute (id, k - key as text, v - value as text)
+* <b><i>&lt;PREFIX&gt;</i>_rtag</b>: a relation attribute (id, k &mdash; key as text, v &mdash; value as text)
+* <b><i>&lt;PREFIX&gt;</i>_way</b>: an OSM way (id, refs &mdash; list of geometry node ids)
+* <b><i>&lt;PREFIX&gt;</i>_wtag</b>: a way attribute (id, k &mdash; key as text, v &mdash; value as text)
 
 ### Building the road network from [OpenStreetMap](http://www.openstreetmap.org) data
-After inserting the data into the database using [osm2db.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osm/osm2db.py), you may extract/build the transport network using this data. This is done using the [osmdb_buildWays.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osm/osmdb_buildWays.py) script. It reads the imported OSM data and builds a database table that matches the road network representation used by UrMoAC. The generated database table is called "<b><i>&lt;PREFIX</i>&gt;_network</b>".
+After inserting the data into the database using [osm2db.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osm/osm2db.py), you may extract/build the transport network using this data. This is done using the [osmdb_buildWays.py](https://github.com/DLR-VF/UrMoAC/blob/master/tools/osm/osmdb_buildWays.py) script. It reads the imported OSM data and builds a database table that matches the road network representation used by UrMoAC. The generated database table is called &ldquo;<b><i>&lt;PREFIX</i>&gt;_network</b>&rdquo;.
 
 The call is:
 
@@ -71,11 +71,11 @@ For this purpose, [osmdb_buildStructures.py](https://github.com/DLR-VF/UrMoAC/bl
 ```
 [<OSM_DATATYPE>]
 <FILTER>
-...
+&hellip;
 <FILTER>
 ```
 
-The _&lt;OSM_DATATYPE&gt;_ is one of "node", "way", and "relation". After this data type definition, the filtering options are given that describe which elements of this data type shall be included. Each line describes a single set and the sets will be merged. A ___&lt;FILTER&gt;___ includes one or more key/value pairs. If more than one is given, they are divided by a '&'. An element needs to match all of the key/value pairs within a line for being included.
+The _&lt;OSM_DATATYPE&gt;_ is one of &ldquo;node&rdquo;, &ldquo;way&rdquo;, and &ldquo;relation&rdquo;. After this data type definition, the filtering options are given that describe which elements of this data type shall be included. Each line describes a single set and the sets will be merged. A ___&lt;FILTER&gt;___ includes one or more key/value pairs. If more than one is given, they are divided by a &lsquo;&&rsquo;. An element needs to match all of the key/value pairs within a line for being included.
 
 Some examples:
 
@@ -84,7 +84,7 @@ Some examples:
 public_transport=stop_position
 ```
 
-All [OpenStreetMap](http://www.openstreetmap.org) nodes that have the combination key='public_transport' and value='stop_position' - all public transport stops - are included.
+All [OpenStreetMap](http://www.openstreetmap.org) nodes that have the combination key=&apos;public_transport&apos; and value=&apos;stop_position&apos; &mdash; all public transport stops &mdash; are included.
 
 
 ```
@@ -92,7 +92,7 @@ All [OpenStreetMap](http://www.openstreetmap.org) nodes that have the combinatio
 public_transport=stop_position&bus=yes
 ```
 
-All [OpenStreetMap](http://www.openstreetmap.org) nodes that have the combination key='public_transport' and value='stop_position' and the combination key='bus' and value='yes' - all public transport stops where busses stop - are included.
+All [OpenStreetMap](http://www.openstreetmap.org) nodes that have the combination key=&apos;public_transport&apos; and value=&apos;stop_position&apos; and the combination key=&apos;bus&apos; and value=&apos;yes&apos; &mdash; all public transport stops where busses stop &mdash; are included.
 
 Currently, the following definition files are available:
 

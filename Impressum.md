@@ -3,7 +3,7 @@
 Deutsches Zentrum für Luft- und Raumfahrt e. V. (DLR)  
 Linder Höhe  
 51147 Köln  
-Telefon: +49 2203 601-0  
+Telefon: +49 2203 601&ndash;0  
 Telefax: +49 2203 67310  
 E-Mail: daniel.krajzewicz [at] dlr.de  
 WWW: https://www.dlr.de/  
@@ -46,7 +46,7 @@ E-Mail: daniel.krajzewicz [at] dlr.de
 Nutzungsbedingungen für DLR-Bild- und Videomaterial:  
 Die Rechte aller auf dieser Website verwendeten Bilder und Videos liegen, sofern nicht anders angegeben, beim Deutschen Zentrum für Luft- und Raumfahrt e.V. (DLR).
 
-Sofern ausdrücklich angegeben (z.B. unter „Informationen“ zum jeweiligen Werk), stehen Bilder und Videos des DLR unter einer Creative Commons Namensnennung 3.0 Deutschland Lizenz. Das heißt, Sie dürfen das Werk bzw. den Inhalt vervielfältigen, verbreiten und öffentlich zugänglich machen, Abwandlungen und Bearbeitungen des Werkes bzw. Inhaltes anfertigen und das jeweilige Werk kommerziell nutzen, wenn Sie den Namen des DLR wie folgt ausdrücklich und gut lesbar nennen. Beispiele: "Bild: DLR, CC-BY 3.0", "Bilder: DLR, CC-BY 3.0", "Video: DLR, CC-BY 3.0".
+Sofern ausdrücklich angegeben (z.B. unter „Informationen“ zum jeweiligen Werk), stehen Bilder und Videos des DLR unter einer Creative Commons Namensnennung 3.0 Deutschland Lizenz. Das heißt, Sie dürfen das Werk bzw. den Inhalt vervielfältigen, verbreiten und öffentlich zugänglich machen, Abwandlungen und Bearbeitungen des Werkes bzw. Inhaltes anfertigen und das jeweilige Werk kommerziell nutzen, wenn Sie den Namen des DLR wie folgt ausdrücklich und gut lesbar nennen. Beispiele: &ldquo;Bild: DLR, CC-BY 3.0&rdquo;, &ldquo;Bilder: DLR, CC-BY 3.0&rdquo;, &ldquo;Video: DLR, CC-BY 3.0&rdquo;.
 
 Die Lizenz hat keinerlei Einfluss auf die folgenden Rechte:
 
@@ -54,13 +54,13 @@ Die Rechte, die jedermann wegen der Schranken des Urheberrechts oder aufgrund ge
 
 Hinweis: Im Falle einer Verbreitung müssen Sie anderen alle Lizenzbedingungen mitteilen, die für dieses Werk gelten. Ausführliche Informationen und den rechtsverbindlichen Lizenzvertrag finden Sie hier.
 
-Bilder und Videos des DLR, die keinen entsprechenden Hinweis auf CC-BY 3.0 besitzen und nur auf das DLR als Quelle hinweisen (Beispiele: "Bild: DLR", "Video: DLR"), stehen nicht unter CC-Lizenz. Diese Bilder dürfen bei Nennung des DLR wie folgt verwendet werden: Verbreitung in Presse und anderen Medien, sonstige nicht-kommerzielle Zwecke (Bildung, persönliche Information). Eine kommerzielle Nutzung ist zuvor beim DLR anzufragen.
+Bilder und Videos des DLR, die keinen entsprechenden Hinweis auf CC-BY 3.0 besitzen und nur auf das DLR als Quelle hinweisen (Beispiele: &ldquo;Bild: DLR&rdquo;, &ldquo;Video: DLR&rdquo;), stehen nicht unter CC-Lizenz. Diese Bilder dürfen bei Nennung des DLR wie folgt verwendet werden: Verbreitung in Presse und anderen Medien, sonstige nicht-kommerzielle Zwecke (Bildung, persönliche Information). Eine kommerzielle Nutzung ist zuvor beim DLR anzufragen.
 
 Bestimmte Bilder/Videos des DLR-Webportals stammen aus anderen Quellen. Bitte wenden Sie sich bezüglich der jeweiligen Nutzungsbedingungen dieser Bilder/Videos an den Rechteinhaber. Bestimmte Bilder/Videos haben mehrere Rechteinhaber.
 
 In diesem Fall gelten regelmäßig die Nutzungsbedingungen der in der Quellenangabe genannten Rechteinhaber. In Zweifelsfällen wenden Sie sich bitte an diesen. Diese Bilder/Videos sind entsprechend gekennzeichnet.
 
-Die Creative Commons-Lizenz erstreckt sich nicht auf das DLR-Logo und seine Bestandteile sowie weitere Elemente der DLR Corporate Identity wie beispielsweise die "Blaue Erde". Das DLR-Logo darf nicht von Personen, die keine DLR-Mitarbeiter sind oder denen keine Nutzungserlaubnis des DLR vorliegt, genutzt werden.
+Die Creative Commons-Lizenz erstreckt sich nicht auf das DLR-Logo und seine Bestandteile sowie weitere Elemente der DLR Corporate Identity wie beispielsweise die &ldquo;Blaue Erde&rdquo;. Das DLR-Logo darf nicht von Personen, die keine DLR-Mitarbeiter sind oder denen keine Nutzungserlaubnis des DLR vorliegt, genutzt werden.
 
 Bei Fragen zum DLR-Bildmaterial wenden Sie sich bitte an:
 
@@ -69,6 +69,6 @@ Abteilung Politikbeziehungen und Kommunikation
 Linder Höhe  
 51147 Köln  
 Postanschrift: 51170  
-Köln Telefon: +49 2203 601-2116  
-Telefax: +49 2203 601-3249  
+Köln Telefon: +49 2203 601&ndash;2116  
+Telefax: +49 2203 601&ndash;3249  
 E-Mail: bildredaktion [at] dlr.de  

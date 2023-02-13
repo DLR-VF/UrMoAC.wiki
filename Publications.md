@@ -1,10 +1,10 @@
 ## Please cite the tool as:
 
-<a name="1">[1]</a> Krajzewicz, Daniel and Heinrichs, Dirk and Cyganski, Rita (2017) [_Intermodal Contour Accessibility Measures Computation Using the 'UrMo Accessibility Computer'_](https://elib.dlr.de/118235/). International Journal On Advances in Systems and Measurements, 10 (3&4), pp. 111-123. IARIA.
+<a name="1">[1]</a> Krajzewicz, Daniel and Heinrichs, Dirk and Cyganski, Rita (2017) [_Intermodal Contour Accessibility Measures Computation Using the &lsquo;UrMo Accessibility Computer&rsquo;_](https://elib.dlr.de/118235/). International Journal On Advances in Systems and Measurements, 10 (3&4), pp. 111&ndash;123. IARIA.
 
 ## Other rather technical descriptions of UrMoAC
 
-<a name="2">[2]</a> Krajzewicz, Daniel and Heinrichs, Dirk (2016) [_UrMo Accessibility Computer - A tool for computing contour accessibility measures_](https://elib.dlr.de/106451/). In: SIMUL 2016, The Eighth International Conference on Advances in System Simulation, Seiten 56-60. SIMUL 2016 - The Eighth International Conference on Advances in System Simulation, 21.-25.08.2016, Rom, Italien. ISBN 978-1-61208-501-2 ISSN 2308-4537.
+<a name="2">[2]</a> Krajzewicz, Daniel and Heinrichs, Dirk (2016) [_UrMo Accessibility Computer &mdash; A tool for computing contour accessibility measures_](https://elib.dlr.de/106451/). In: SIMUL 2016, The Eighth International Conference on Advances in System Simulation, Seiten 56&ndash;60. SIMUL 2016 &mdash; The Eighth International Conference on Advances in System Simulation, 21.-25.08.2016, Rom, Italien. ISBN 978&ndash;1-61208&ndash;501-2 ISSN 2308-4537.
 
 ## Publications where UrMoAC has been used
 
@@ -16,11 +16,11 @@
 
 <a name="6">[6]</a> Heinrichs, Matthias und Cyganski, Rita und Krajzewicz, Daniel (2021) [_Address-based computation of intra-cell distances for travel demand models_](https://elib.dlr.de/141649/). Elsevier. The 12th International Conference on Ambient Systems, Networks and Technologies ANT2021, 23.-26. Mär. 2021, Warsaw, Poland.
 
-<a name="5">[5]</a> Oostendorp, Rebekka und Krajzewicz, Daniel und Gebhardt, Laura und Heinrichs, Dirk (2019) [_Intermodal mobility in cities and its contribution to accessibility_](https://elib.dlr.de/125836/). Applied Mobilities, Seiten 1-17. Taylor & Francis. doi: 10.1080/23800127.2018.1554293. ISSN 2380-0127.
+<a name="5">[5]</a> Oostendorp, Rebekka und Krajzewicz, Daniel und Gebhardt, Laura und Heinrichs, Dirk (2019) [_Intermodal mobility in cities and its contribution to accessibility_](https://elib.dlr.de/125836/). Applied Mobilities, Seiten 1&ndash;17. Taylor & Francis. doi: 10.1080/23800127.2018.1554293. ISSN 2380-0127.
 
-<a name="4">[4]</a> Krajzewicz, Daniel and Nieland, Simon and Narezo Balzaretti, Jorge and Heinrichs, Dirk (2018) [_Assessing Sustainable Development Goals: a transferable approach using contour accessibility measures at the example of Berlin and Mexico City_](https://elib.dlr.de/126610/). In: MOVICI-MOYCOT 2018: Joint Conference for Urban Mobility in the Smart City. IET Digital Library. MOVICI-MOYCOT 2018: Joint Conference for Urban Mobility in the Smart City, 18.-20. April 2018, Medellin, Kolumbien. DOI: 10.1049/ic.2018.0010 ISBN 978-1-78561-963-2.
+<a name="4">[4]</a> Krajzewicz, Daniel and Nieland, Simon and Narezo Balzaretti, Jorge and Heinrichs, Dirk (2018) [_Assessing Sustainable Development Goals: a transferable approach using contour accessibility measures at the example of Berlin and Mexico City_](https://elib.dlr.de/126610/). In: MOVICI-MOYCOT 2018: Joint Conference for Urban Mobility in the Smart City. IET Digital Library. MOVICI-MOYCOT 2018: Joint Conference for Urban Mobility in the Smart City, 18.-20. April 2018, Medellin, Kolumbien. DOI: 10.1049/ic.2018.0010 ISBN 978&ndash;1-78561&ndash;963-2.
 
-<a name="3">[3]</a> Krajzewicz, Daniel and Nieland, Simon and Balzaretti, Jorge Narezo and Heinrichs, Dirk (2018) [_Wo fehlt was? - Bestimmung unterversorgter Gebiete mittels Erreichbarkeitsmaßen_](https://elib.dlr.de/121811/). Internationales Verkehrswesen (3), Seiten 28-31. Deutscher Verkehrs Verlag Media Group, Hamburg. ISSN 0020-9511.
+<a name="3">[3]</a> Krajzewicz, Daniel and Nieland, Simon and Balzaretti, Jorge Narezo and Heinrichs, Dirk (2018) [_Wo fehlt was? &mdash; Bestimmung unterversorgter Gebiete mittels Erreichbarkeitsmaßen_](https://elib.dlr.de/121811/). Internationales Verkehrswesen (3), Seiten 28&ndash;31. Deutscher Verkehrs Verlag Media Group, Hamburg. ISSN 0020-9511.
 
 
 

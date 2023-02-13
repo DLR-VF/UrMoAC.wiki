@@ -12,7 +12,7 @@ UrMoAC generates the following types of results:
 
 Currently, writing to a [PostgreSQL](https://www.postgresql.org/) database or writing to a file is supported. It is respectively defined as follows:
 
-* when writing to a file, ___&lt;OUTPUT&gt;___ is defined as: ___&lt;FILENAME&gt;.csv___ (the extension must be __".csv"__)
+* when writing to a file, ___&lt;OUTPUT&gt;___ is defined as: ___&lt;FILENAME&gt;.csv___ (the extension must be __&ldquo;.csv&rdquo;__)
 * when generating a table, ___&lt;OUTPUT&gt;___ is defined as: __jdbc:postgresql:_&lt;DB_HOST&gt;_;_&lt;SCHEMA.TABLE&gt;_;_&lt;USER&gt;_;_&lt;PASSWORD&gt;___
 
 Some notes:
@@ -40,7 +40,7 @@ The generated database table has the following format:
 | avg_num | real| The average number of collected destinations |
 | avg_value | real| The average value of the collected destinations |
 
-When writing to a file, these attributes are stored in a single line, separated by ';'.
+When writing to a file, these attributes are stored in a single line, separated by &lsquo;;&rsquo;.
 
 
 
@@ -70,7 +70,7 @@ The generated database table has the following format:
 | avg_pt_interchange_time | real | The average time needed to change between different public transport lines |
 | modes | text | The used modes |
 
-When writing to a file, these attributes are stored in a single line, separated by ';'.
+When writing to a file, these attributes are stored in a single line, separated by &lsquo;;&rsquo;.
 
 
 
@@ -121,7 +121,7 @@ The generated database table has the following format:
 | p85_price | real | The 85 percentile of the prices of travelling from the origin(s) to the destination(s) |
 | p85_co2 | real | The 85 percentile of the CO2 emissions emitted when travelling from the origin(s) to the destination(s) |
 
-When writing to a file, these attributes are stored in a single line, separated by ';'.
+When writing to a file, these attributes are stored in a single line, separated by &lsquo;;&rsquo;.
 
 
 
@@ -150,7 +150,7 @@ The generated database table has the following format:
 | avg_num | real | The average number of collected destination(s) |
 | avg_value | real | The average value of the collected destination(s) |
 
-When writing to a file, these attributes are stored in a single line, separated by ';'.
+When writing to a file, these attributes are stored in a single line, separated by &lsquo;;&rsquo;.
 
 
 
@@ -169,7 +169,7 @@ The generated database table has the following format:
 | num | bigint | The number of interchanges of this type |
 | tt | real | The average travel time needed for these interchanges |
 
-When writing to a file, these attributes are stored in a single line, separated by ';'.
+When writing to a file, these attributes are stored in a single line, separated by &lsquo;;&rsquo;.
 
 
 
@@ -184,10 +184,10 @@ The generated database table has the following format:
 | sid | bigint | The ID of the destination object |
 | eid | text | The id of the described edge |
 | num | real | The number of times this edge was used |
-| srcweight | real | The sum of the weight(s) of the origin(s)' that used this road  |
-| normed | real | The number of times this edge was used normed by the origin(s)' weight(s) |
+| srcweight | real | The sum of the weight(s) of the origin(s)&apos; that used this road  |
+| normed | real | The number of times this edge was used normed by the origin(s)&apos; weight(s) |
 
-When writing to a file, these attributes are stored in a single line, separated by ';'.
+When writing to a file, these attributes are stored in a single line, separated by &lsquo;;&rsquo;.
 
 
 
@@ -208,7 +208,7 @@ The generated database table has the following format:
 | idx | text | The index of this element within this route |
 | geom | PostGIS LINESTRING | The shape of this edge |
 
-When writing to a file, these attributes are stored in a single line, separated by ';'.
+When writing to a file, these attributes are stored in a single line, separated by &lsquo;;&rsquo;.
 
 
 
@@ -225,8 +225,8 @@ The generated database table has the following format:
 | dist | real | The distance between the object and the edge |
 | conn | LINESTRING | A geometrical representation of the connection between the object and the position on the edge it is mapped to |
 
-The geometry always contains of a line between two points - the origin or respectively the destination position and the position on the network this origin / destination is mapped to.
+The geometry always contains of a line between two points &mdash; the origin or respectively the destination position and the position on the network this origin / destination is mapped to.
 
-When writing to a file, these attributes are stored in a single line, separated by ';'. The geometry is represented as `x1;y1;x2;y2` within the csv output.
+When writing to a file, these attributes are stored in a single line, separated by &lsquo;;&rsquo;. The geometry is represented as `x1;y1;x2;y2` within the csv output.
 
 
