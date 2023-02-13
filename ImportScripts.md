@@ -117,12 +117,6 @@ Where:
 * ___&lt;USER&gt;___: the name of the user who has access (can generate tables and write into them) the database;
 * ___&lt;PASSWD&gt;___: the password of the user.
 
-### Possible extensions
-
-* make extending stops by lines optional
-* import only necessary or only mandatory items
-* add functionality to build a shapes table where each shape is represented by a linestring
-* add a regional filter (import only within a certain area)
 
 
 
