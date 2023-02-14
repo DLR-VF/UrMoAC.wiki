@@ -30,6 +30,11 @@
 * improved mapping of objects to the network; it seems like we&apos;ve had a glitch which allocated some locations (<1 % in urban areas) to the wrong edge
 * extended handling of input errors, especially when reading files. Now, wrong / broken attributes of loaded artefacts should be reported. Let us know when not (when the application stops with an exception)&hellip;
 * [issue #24](https://github.com/DLR-VF/UrMoAC/issues/24) solved: Collecting results when aggregating them is now much faster
+* [issue #48](https://github.com/DLR-VF/UrMoAC/issues/48) solved: Better reporting of unconnected networks
+    * Option **--subnets** that keeps unconnected sub-networks was renamed to **--keep-subnets**
+    * Added the option **--subnets-summary** that lists (very verbose) all found subnets
+    * Added the option **--subnets-output *&lt;OUTPUT&gt;*** that writes the found subnets
+
 
 ### Tools
 * reorganised tools, tools are sorted by source type (osm, gtfs, sumo)
