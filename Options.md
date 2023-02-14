@@ -35,7 +35,7 @@ Please note that some options may be defined using an abbreviation; non-abbrevia
 | --to-agg.id _&lt;COLUMN_NAME&gt;_ | &ldquo;gid&rdquo; | Defines the column name of the destination aggregations&apos; ids. |
 | --to-agg.geom _&lt;COLUMN_NAME&gt;_ | &ldquo;the_geom&rdquo; | Defines the column name of the destination aggregations&apos; geometries. |
 | --net.vmax _&lt;COLUMN_NAME&gt;_ | &ldquo;vmax&rdquo; | Defines the column name of networks&apos;s vmax attribute. |
-| --subnets | N/A (optional) | When set, unconnected network parts are not removed. |
+| --keep-subnets | N/A (optional) | When set, unconnected network parts are not removed. |
 
 ## Weighting Options
 | Option  | Default | Explanation |
@@ -85,6 +85,7 @@ Please note that some options may be defined using an abbreviation; non-abbrevia
 | --direct-output _&lt;OUTPUT&gt;_<br>-d _&lt;OUTPUT&gt;_ | N/A (optional) | Defines the direct output. |
 | --origins-to-road-output _&lt;OUTPUT&gt;_ | N/A (optional) | Defines output of the mapping between from-objects to the road. |
 | --destinations-to-road-output _&lt;OUTPUT&gt;_ | N/A (optional) | Defines output of the mapping between to-objects to the road. |
+| --subnets-output _&lt;OUTPUT&gt;_ | N/A (optional) | Defines the output of subnets |
 | --dropprevious | N/A (optional) | When set, previous output with the same name is replaced. |
 | --precision _&lt;INTEGER&gt;_ | 2 | Defines the number of digits after the decimal point. |
 | --comment | N/A (optional) | Adds a comment with the used options into generated output dbs. |
@@ -94,6 +95,7 @@ Please note that some options may be defined using an abbreviation; non-abbrevia
 | ---- | ---- | ---- |
 | --threads _&lt;INTEGER&gt;_ | 1 | The number of threads to use. |
 | --verbose<br>-v | N/A (optional) | Prints what is being done. |
+| --subnets-summary | N/A (optional) | Prints a summary on found subnets |
 | --save-config _&lt;FILENAME&gt;_ | N/A (optional) | Saves the set options as a configuration file. |
 | --save-template _&lt;FILENAME&gt;_ | N/A (optional) | Saves a configuration template to add options to. |
 | --help<br>-? | N/A (optional) | Prints the help screen. |
