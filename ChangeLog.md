@@ -34,6 +34,7 @@
     * Option **--subnets** that keeps unconnected sub-networks was renamed to **--keep-subnets**
     * Added the option **--subnets-summary** that lists (very verbose) all found subnets
     * Added the option **--subnets-output *&lt;OUTPUT&gt;*** that writes the found subnets
+* [issue #42](https://github.com/DLR-VF/UrMoAC/issues/42) solved: GTFS files can now be loaded directly from disc
 
 
 ### Tools
