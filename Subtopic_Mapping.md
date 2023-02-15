@@ -1,6 +1,9 @@
 # Mapping objects to the network
+
 ## Subtask description
+
 UrMoAC routes from a set of origins to a set of destinations, bound by variable limits. Most often, origins and destinations are buildings. They are allocated at roads, with some distances to these. For routing over the road network, we have to determine at which road a building / structure is allocated. This is what we understand as &ldquo;mapping objects to the network&rdquo;.
+
 
 ## Current Assumptions
 The current approach is based on the assumptions that we have:
@@ -17,18 +20,6 @@ This is not necessarily true &mdash; e.g. a fence may hinder someone to get to t
 
 ### The nearest edge
 Of course, we try to get the tool as fast as possible. Thereby, given an object (origin / destination) to map, we do not compute the distance to all edges the network consists of but use a spatial index to get the nearest ones.
-
-The spatial index implementation we use  ([org/locationtech/jts/index/strtree/STRtree.java](https://github.com/locationtech/jts/blob/master/modules/core/src/main/java/org/locationtech/jts/index/strtree/STRtree.java)) stores objects by their envelope (a bounding box). As such, edges are stored in this spatial index using their bounding boxes.
-
-We now can retrieve the nearest edge by asking the STRtree to return the nearest bounding box to the given position. But as we ask for bounding boxes, it may happen that the returned corresponding edge is not the nearest one.
-
-![False next bounding box.](images/mapping_boundingbox1.png &ldquo;False next bounding box.&rdquo;)
-
-So what is done:
-
-* compute the distance to the edge (its line string geometry) that is represented by the &ldquo;nearest&rdquo; returned bounding box;
-* re-ask the index to give us all edges back that are in a range that is at least the current minimum distance times sqrt(2);
-* check which of the returned results represents the nearest edge.
 
 
 ### Allocating along bidirectional roads
